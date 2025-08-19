@@ -1,0 +1,6 @@
+testCases\MLLConsginmentCreationAndDeliveryTest.class
+testCases\OutBoundConsignmentCreationToDeliveryTest.class
+testCases\InboundPTLConsignmentflowTest.class
+testCases\InboundPickupRequestflowTest.class
+testCases\InboundFTLConsignmenflowTest.class
+testCases\ConsignmentCreationUsingUploadFile.class

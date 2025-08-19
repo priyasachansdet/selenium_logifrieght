@@ -1,0 +1,425 @@
+2025-08-19 09:50:50 [main] INFO  testCases.InboundFTLConsignmenflowTest - chrome browser launched.
+2025-08-19 09:50:57 [main] INFO  testCases.InboundFTLConsignmenflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 09:50:57 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 09:50:57 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 09:50:58 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 09:50:58 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 09:50:58 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 09:52:35 [main] INFO  testCases.InboundFTLConsignmenflowTest - Browser closed.
+2025-08-19 09:53:25 [main] INFO  testCases.InboundFTLConsignmenflowTest - chrome browser launched.
+2025-08-19 09:53:28 [main] INFO  testCases.InboundFTLConsignmenflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 09:53:28 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 09:53:28 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 09:53:28 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 09:53:28 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 09:53:28 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 09:54:22 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 09:54:22 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 09:54:22 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 09:54:32 [main] INFO  testCases.InboundFTLConsignmenflowTest - Switched company to: MLL M&M INBOUND
+2025-08-19 09:54:40 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Bookings page element
+2025-08-19 09:54:47 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Consignment button
+2025-08-19 09:54:47 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: INBOUND
+2025-08-19 09:54:56 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected 'Requested By' shipper: IUTN(IUTN)
+2025-08-19 09:55:00 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered invoice number: 391120
+2025-08-19 09:55:10 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignee: IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand
+2025-08-19 09:55:18 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan
+2025-08-19 09:55:36 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Description from suggestions: 0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK
+2025-08-19 09:55:40 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered reference: TestR123
+2025-08-19 09:55:52 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered weight: 600
+2025-08-19 09:56:02 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button for consignment
+2025-08-19 09:56:14 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 391120
+2025-08-19 09:56:16 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Planner button
+2025-08-19 09:56:18 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Delivery lane
+2025-08-19 09:56:24 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Shipper: IUTN(IUTN)
+2025-08-19 10:02:10 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched for LR and initiated trip creation: 391120
+2025-08-19 10:02:50 [main] INFO  testCases.InboundFTLConsignmenflowTest - Browser closed.
+2025-08-19 10:03:40 [main] INFO  testCases.InboundFTLConsignmenflowTest - chrome browser launched.
+2025-08-19 10:03:43 [main] INFO  testCases.InboundFTLConsignmenflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 10:03:43 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 10:03:43 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 10:03:43 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 10:03:43 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 10:03:43 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 10:04:26 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 10:04:26 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 10:04:26 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 10:04:34 [main] INFO  testCases.InboundFTLConsignmenflowTest - Switched company to: MLL M&M INBOUND
+2025-08-19 10:04:41 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Bookings page element
+2025-08-19 10:04:50 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Consignment button
+2025-08-19 10:04:51 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: INBOUND
+2025-08-19 10:04:59 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected 'Requested By' shipper: IUTN(IUTN)
+2025-08-19 10:05:03 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered invoice number: 398604
+2025-08-19 10:05:13 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignee: IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand
+2025-08-19 10:05:23 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan
+2025-08-19 10:05:41 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Description from suggestions: 0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK
+2025-08-19 10:05:45 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered reference: TestR123
+2025-08-19 10:05:56 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered weight: 100
+2025-08-19 10:06:05 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button for consignment
+2025-08-19 10:06:14 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 398604
+2025-08-19 10:06:15 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Planner button
+2025-08-19 10:06:16 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Delivery lane
+2025-08-19 10:06:20 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Shipper: IUTN(IUTN)
+2025-08-19 10:11:59 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched for LR and initiated trip creation: 398604
+2025-08-19 10:12:40 [main] INFO  testCases.InboundFTLConsignmenflowTest - Browser closed.
+2025-08-19 10:18:28 [main] INFO  testCases.InboundFTLConsignmenflowTest - chrome browser launched.
+2025-08-19 10:18:32 [main] INFO  testCases.InboundFTLConsignmenflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 10:18:32 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 10:18:32 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 10:18:32 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 10:18:32 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 10:18:32 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 10:19:28 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 10:19:28 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 10:19:29 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 10:19:41 [main] INFO  testCases.InboundFTLConsignmenflowTest - Switched company to: MLL M&M INBOUND
+2025-08-19 10:19:49 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Bookings page element
+2025-08-19 10:20:00 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Consignment button
+2025-08-19 10:20:00 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: INBOUND
+2025-08-19 10:20:09 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected 'Requested By' shipper: IUTN(IUTN)
+2025-08-19 10:20:13 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered invoice number: 787475
+2025-08-19 10:20:22 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignee: IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand
+2025-08-19 10:20:31 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan
+2025-08-19 10:20:48 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Description from suggestions: 0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK
+2025-08-19 10:20:53 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered reference: TestR123
+2025-08-19 10:21:04 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered weight: 700
+2025-08-19 10:21:14 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button for consignment
+2025-08-19 10:21:25 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 787475
+2025-08-19 10:31:22 [main] INFO  testCases.InboundFTLConsignmenflowTest - chrome browser launched.
+2025-08-19 10:31:26 [main] INFO  testCases.InboundFTLConsignmenflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 10:31:26 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 10:31:26 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 10:31:26 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 10:31:26 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 10:31:26 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 10:32:16 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 10:32:16 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 10:32:16 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 10:32:24 [main] INFO  testCases.InboundFTLConsignmenflowTest - Switched company to: MLL M&M INBOUND
+2025-08-19 10:32:31 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Bookings page element
+2025-08-19 10:32:38 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Consignment button
+2025-08-19 10:32:39 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: INBOUND
+2025-08-19 10:32:47 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected 'Requested By' shipper: IUTN(IUTN)
+2025-08-19 10:32:52 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered invoice number: 119793
+2025-08-19 10:33:01 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignee: IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand
+2025-08-19 10:33:09 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan
+2025-08-19 10:33:27 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Description from suggestions: 0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK
+2025-08-19 10:33:31 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered reference: TestR123
+2025-08-19 10:33:42 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered weight: 500
+2025-08-19 10:33:51 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button for consignment
+2025-08-19 10:34:00 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 119793
+2025-08-19 10:37:31 [main] INFO  testCases.InboundFTLConsignmenflowTest - chrome browser launched.
+2025-08-19 10:37:34 [main] INFO  testCases.InboundFTLConsignmenflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 10:37:34 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 10:37:34 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 10:37:34 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 10:37:34 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 10:37:34 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 10:38:28 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 10:38:28 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 10:38:28 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 10:38:35 [main] INFO  testCases.InboundFTLConsignmenflowTest - Switched company to: MLL M&M INBOUND
+2025-08-19 10:38:42 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Bookings page element
+2025-08-19 10:38:49 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Consignment button
+2025-08-19 10:38:49 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: INBOUND
+2025-08-19 10:38:57 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected 'Requested By' shipper: IUTN(IUTN)
+2025-08-19 10:39:02 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered invoice number: 630363
+2025-08-19 10:39:11 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignee: IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand
+2025-08-19 10:39:19 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan
+2025-08-19 10:39:37 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Description from suggestions: 0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK
+2025-08-19 10:39:41 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered reference: TestR123
+2025-08-19 10:39:52 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered weight: 600
+2025-08-19 10:40:01 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button for consignment
+2025-08-19 10:40:10 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 630363
+2025-08-19 10:57:29 [main] INFO  testCases.InboundFTLConsignmenflowTest - chrome browser launched.
+2025-08-19 10:57:35 [main] INFO  testCases.InboundFTLConsignmenflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 10:57:35 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 10:57:35 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 10:57:35 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 10:57:36 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 10:57:36 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 10:59:00 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 10:59:00 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 10:59:01 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 10:59:13 [main] INFO  testCases.InboundFTLConsignmenflowTest - Switched company to: MLL M&M INBOUND
+2025-08-19 10:59:20 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Bookings page element
+2025-08-19 10:59:27 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Consignment button
+2025-08-19 10:59:28 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: INBOUND
+2025-08-19 10:59:36 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected 'Requested By' shipper: IUTN(IUTN)
+2025-08-19 10:59:40 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered invoice number: 413118
+2025-08-19 10:59:50 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignee: IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand
+2025-08-19 10:59:59 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan
+2025-08-19 11:00:16 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Description from suggestions: 0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK
+2025-08-19 11:00:20 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered reference: TestR123
+2025-08-19 11:00:31 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered weight: 900
+2025-08-19 11:00:40 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button for consignment
+2025-08-19 11:00:49 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 413118
+2025-08-19 11:02:24 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Planner button
+2025-08-19 11:02:26 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Delivery lane
+2025-08-19 11:02:31 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Shipper: IUTN(IUTN)
+2025-08-19 11:02:59 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched for LR and initiated trip creation: 109691329
+2025-08-19 11:03:02 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Trip button in popup
+2025-08-19 11:03:10 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 109691329
+2025-08-19 11:03:10 [main] INFO  testCases.InboundFTLConsignmenflowTest - Fetched Trip Number text: M4088857
+2025-08-19 11:03:16 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Trip number link
+2025-08-19 11:04:08 [main] INFO  testCases.InboundFTLConsignmenflowTest - chrome browser launched.
+2025-08-19 11:04:11 [main] INFO  testCases.InboundFTLConsignmenflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 11:04:11 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 11:04:11 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 11:04:11 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 11:04:11 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 11:04:12 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 11:05:02 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 11:05:02 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 11:05:02 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 11:05:10 [main] INFO  testCases.InboundFTLConsignmenflowTest - Switched company to: MLL M&M INBOUND
+2025-08-19 11:05:17 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Bookings page element
+2025-08-19 11:05:24 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Consignment button
+2025-08-19 11:05:24 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: INBOUND
+2025-08-19 11:05:33 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected 'Requested By' shipper: IUTN(IUTN)
+2025-08-19 11:05:37 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered invoice number: 346707
+2025-08-19 11:05:46 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignee: IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand
+2025-08-19 11:05:55 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan
+2025-08-19 11:06:12 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Description from suggestions: 0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK
+2025-08-19 11:06:17 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered reference: TestR123
+2025-08-19 11:06:28 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered weight: 800
+2025-08-19 11:06:39 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button for consignment
+2025-08-19 11:06:46 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 346707
+2025-08-19 11:06:55 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Planner button
+2025-08-19 11:06:57 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Delivery lane
+2025-08-19 11:07:03 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Shipper: IUTN(IUTN)
+2025-08-19 11:07:32 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched for LR and initiated trip creation: 109691334
+2025-08-19 11:07:34 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Trip button in popup
+2025-08-19 11:07:40 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 109691334
+2025-08-19 11:07:42 [main] INFO  testCases.InboundFTLConsignmenflowTest - Fetched Trip Number text: M4088859
+2025-08-19 11:07:49 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Trip number link
+2025-08-19 11:08:05 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Edit Vehicle Category icon
+2025-08-19 11:08:10 [main] INFO  testCases.InboundFTLConsignmenflowTest - Vehicle category selected and saved: Pickup_1.2MT_6FT
+2025-08-19 11:08:38 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Challan icon
+2025-08-19 11:08:42 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected transporter: SHRI BALAJI ROADWAYS(100001745) (VARAGIRI/ 918422888809/ varagirianjaiah@gmail.com)
+2025-08-19 11:08:45 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered vehicle number: MH04MH6814
+2025-08-19 11:08:54 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected driver contact number: 919870383818
+2025-08-19 11:09:04 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button for challan
+2025-08-19 11:09:33 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Confirm Dispatch button using 
+2025-08-19 11:10:26 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on LR/VHC button
+2025-08-19 11:10:31 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on 'go back' link via img parent.
+2025-08-19 11:10:46 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Dispatch button after returning from charges page.
+2025-08-19 11:10:59 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered Reported By text: Automation Test
+2025-08-19 11:10:59 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Dispatch Trip Submit button
+2025-08-19 11:11:10 [main] INFO  testCases.InboundFTLConsignmenflowTest - Retrieved dispatched text: Trip delivery to customer M4088859 (Dispatched on 19-Aug-2025 11:10 AM)
+2025-08-19 11:11:20 [main] INFO  testCases.InboundFTLConsignmenflowTest - Updated delivery time by two minutes: 11:13 AM
+2025-08-19 11:11:24 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected checkbox for consignment
+2025-08-19 11:11:35 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button
+2025-08-19 11:11:35 [main] INFO  testCases.InboundFTLConsignmenflowTest - Consignment status text: Delivered
+2025-08-19 11:11:38 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on logout buton
+2025-08-19 11:11:50 [main] INFO  testCases.InboundFTLConsignmenflowTest - Browser closed.
+2025-08-19 11:12:02 [main] INFO  testCases.InboundPTLConsignmentflowTest - chrome browser launched.
+2025-08-19 11:12:04 [main] INFO  testCases.InboundPTLConsignmentflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 11:12:04 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 11:12:04 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 11:12:05 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 11:12:05 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 11:12:05 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 11:12:50 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 11:12:50 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 11:12:50 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 11:12:59 [main] INFO  testCases.InboundPTLConsignmentflowTest - Switched company to: MLL M&M INBOUND
+2025-08-19 11:13:07 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Bookings page element
+2025-08-19 11:13:14 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Create Consignment button
+2025-08-19 11:13:14 [main] INFO  testCases.InboundPTLConsignmentflowTest - Selected Consignor: INBOUND
+2025-08-19 11:13:23 [main] INFO  testCases.InboundPTLConsignmentflowTest - Selected 'Requested By' shipper: IUTN(IUTN)
+2025-08-19 11:13:27 [main] INFO  testCases.InboundPTLConsignmentflowTest - Entered invoice number: 360912
+2025-08-19 11:13:36 [main] INFO  testCases.InboundPTLConsignmentflowTest - Selected Consignee: IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand
+2025-08-19 11:13:45 [main] INFO  testCases.InboundPTLConsignmentflowTest - Selected Consignor: IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan
+2025-08-19 11:13:57 [main] INFO  testCases.InboundPTLConsignmentflowTest - Selected Description from suggestions: 0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK
+2025-08-19 11:14:01 [main] INFO  testCases.InboundPTLConsignmentflowTest - Entered reference: TestR123
+2025-08-19 11:14:12 [main] INFO  testCases.InboundPTLConsignmentflowTest - Entered weight: 300
+2025-08-19 11:14:22 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Submit button for consignment
+2025-08-19 11:14:32 [main] INFO  testCases.InboundPTLConsignmentflowTest - Searched using input: 360912
+2025-08-19 11:14:41 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Edit Charges button.
+2025-08-19 11:14:41 [main] INFO  testCases.InboundPTLConsignmentflowTest - Payment amount found: 7728.00
+2025-08-19 11:14:41 [main] INFO  testCases.InboundPTLConsignmentflowTest - Navigated back due to non-zero payable balance.
+2025-08-19 11:14:42 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Planner button
+2025-08-19 11:14:43 [main] INFO  testCases.InboundPTLConsignmentflowTest - Selected Delivery lane
+2025-08-19 11:14:49 [main] INFO  testCases.InboundPTLConsignmentflowTest - Selected Shipper: IUTN(IUTN)
+2025-08-19 11:16:57 [main] INFO  testCases.InboundPTLConsignmentflowTest - Searched for LR and initiated trip creation: 109691340
+2025-08-19 11:16:58 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Create Trip button in popup
+2025-08-19 11:17:05 [main] INFO  testCases.InboundPTLConsignmentflowTest - Searched using input: 109691340
+2025-08-19 11:17:06 [main] INFO  testCases.InboundPTLConsignmentflowTest - Fetched Trip Number text: M4088861
+2025-08-19 11:17:13 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Trip number link
+2025-08-19 11:17:30 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Edit Vehicle Category icon
+2025-08-19 11:17:36 [main] INFO  testCases.InboundPTLConsignmentflowTest - Vehicle category selected and saved: Pickup_1.2MT_6FT
+2025-08-19 11:18:08 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Create Challan icon
+2025-08-19 11:18:11 [main] INFO  testCases.InboundPTLConsignmentflowTest - Selected transporter: SHRI BALAJI ROADWAYS(100001745) (VARAGIRI/ 918422888809/ varagirianjaiah@gmail.com)
+2025-08-19 11:18:15 [main] INFO  testCases.InboundPTLConsignmentflowTest - Entered vehicle number: MH04MH8612
+2025-08-19 11:18:24 [main] INFO  testCases.InboundPTLConsignmentflowTest - Selected driver contact number: 919870383818
+2025-08-19 11:18:34 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Submit button for challan
+2025-08-19 11:19:00 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Confirm Dispatch button using 
+2025-08-19 11:19:56 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on LR/VHC button
+2025-08-19 11:20:03 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on 'go back' link via img parent.
+2025-08-19 11:20:17 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Dispatch button after returning from charges page.
+2025-08-19 11:20:30 [main] INFO  testCases.InboundPTLConsignmentflowTest - Entered Reported By text: Automation Test
+2025-08-19 11:20:30 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Dispatch Trip Submit button
+2025-08-19 11:20:42 [main] INFO  testCases.InboundPTLConsignmentflowTest - Retrieved dispatched text: Trip delivery to customer M4088861 (Dispatched on 19-Aug-2025 11:20 AM)
+2025-08-19 11:20:53 [main] INFO  testCases.InboundPTLConsignmentflowTest - Updated delivery time by two minutes: 11:22 AM
+2025-08-19 11:20:57 [main] INFO  testCases.InboundPTLConsignmentflowTest - Selected checkbox for consignment
+2025-08-19 11:21:10 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on Submit button
+2025-08-19 11:21:10 [main] INFO  testCases.InboundPTLConsignmentflowTest - Consignment status text: Delivered
+2025-08-19 11:21:14 [main] INFO  testCases.InboundPTLConsignmentflowTest - Clicked on logout buton
+2025-08-19 11:21:25 [main] INFO  testCases.InboundPTLConsignmentflowTest - Browser closed.
+2025-08-19 11:21:32 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - chrome browser launched.
+2025-08-19 11:21:36 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 11:21:36 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 11:21:36 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 11:21:36 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 11:21:36 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 11:21:36 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 11:23:04 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Browser closed.
+2025-08-19 11:23:11 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - chrome browser launched.
+2025-08-19 11:23:15 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 11:23:15 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 11:23:15 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 11:23:16 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 11:23:16 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 11:23:16 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 11:24:05 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 11:24:05 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 11:24:05 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 11:24:11 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Switched company to: MLL M&M OUTBOUND
+2025-08-19 11:24:16 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Bookings page element
+2025-08-19 11:24:31 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Create Consignment button
+2025-08-19 11:24:39 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-08-19 11:24:39 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Entered invoice number: 578390
+2025-08-19 11:24:48 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2025-08-19 11:25:01 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2025-08-19 11:25:01 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Service Option dropdown
+2025-08-19 11:25:05 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected service option: TRAILER-TRAILER
+2025-08-19 11:25:08 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2025-08-19 11:25:08 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Entered reference: TestR123
+2025-08-19 11:25:08 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Entered units: 3
+2025-08-19 11:25:10 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Submit button for consignment
+2025-08-19 11:25:12 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Bookings page element
+2025-08-19 11:25:13 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Planner button
+2025-08-19 11:25:14 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected Delivery lane
+2025-08-19 11:25:21 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected Shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-08-19 11:25:27 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected Origin: MLL M&M OUTBOUND(MLL M&M OUTBOUND): MLLB_ASOB_CK01, Chakan, Maharashtra
+2025-08-19 11:27:23 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Searched for LR and initiated trip creation: 109273848
+2025-08-19 11:27:29 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Create Trip button in popup
+2025-08-19 11:27:38 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Searched using input: 109273848
+2025-08-19 11:27:38 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Fetched Trip Number text: M4088862
+2025-08-19 11:27:41 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Trip number link
+2025-08-19 11:27:51 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Edit Vehicle Category icon
+2025-08-19 11:27:57 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2025-08-19 11:28:12 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Create Challan icon
+2025-08-19 11:28:16 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected transporter: DURGA LOGISTICS(100008226) (NA/ 919999999999/ yeshvi04042121@gmail.com)
+2025-08-19 11:28:19 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Entered vehicle number: MH12MH2346
+2025-08-19 11:28:29 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected driver contact number: 919870383818
+2025-08-19 11:28:35 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Submit button for challan
+2025-08-19 11:28:47 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Dispatch button using JavaScript
+2025-08-19 11:28:54 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Entered Reported By text: Automation Test
+2025-08-19 11:28:57 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Dispatch Trip Submit button
+2025-08-19 11:29:03 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Retrieved dispatched text: Trip delivery to customer M4088862 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 19-Aug-2025 11:28 AM)
+2025-08-19 11:29:12 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Updated delivery time by two minutes: 11:31 AM
+2025-08-19 11:29:17 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected checkbox for consignment
+2025-08-19 11:29:24 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Submit button
+2025-08-19 11:29:24 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Consignment status text: Delivered
+2025-08-19 11:29:27 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on logout buton
+2025-08-19 11:29:38 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Browser closed.
+2025-08-19 11:29:49 [main] INFO  testCases.InboundPickupRequestflowTest - chrome browser launched.
+2025-08-19 11:29:53 [main] INFO  testCases.InboundPickupRequestflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 11:29:53 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 11:29:53 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 11:29:53 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 11:29:54 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 11:29:54 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 11:30:43 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 11:30:43 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 11:30:44 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 11:30:56 [main] INFO  testCases.InboundPickupRequestflowTest - Switched company to: MLL M&M INBOUND
+2025-08-19 11:31:00 [main] INFO  testCases.InboundPickupRequestflowTest - Clicked on Bookings page element
+2025-08-19 11:32:10 [main] INFO  testCases.InboundPickupRequestflowTest - Browser closed.
+2025-08-19 11:32:21 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - chrome browser launched.
+2025-08-19 11:32:25 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 11:32:25 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 11:32:25 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 11:32:25 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 11:32:26 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 11:32:26 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 11:33:13 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 11:33:13 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 11:33:13 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 11:33:22 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Switched company to: MAHINDRA LOGISTICS LTD
+2025-08-19 11:33:29 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Clicked on Bookings page element
+2025-08-19 11:33:36 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Clicked on Create Consignment button
+2025-08-19 11:33:36 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Selected Consignor: OUTBOUND
+2025-08-19 11:33:45 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Selected 'Requested By' shipper: ELECTROLUX INDIA PRIVATE LIMITED(ELECTROLUX)
+2025-08-19 11:33:50 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Entered invoice number: 385660
+2025-08-19 11:33:59 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Selected Consignor: ELECTROLUX INDIA PRIVATE LIMITED(ELECTROLUX): Bhiwandi Branch(ELEC-MUM), Bhiwandi, Maharashtra
+2025-08-19 11:34:10 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Selected Consignee: ELECTROLUX SECONDARY(EIPL): IRL-SC/RJ/JAIPUR - GOPALP(50270538), Jaipur, Rajasthan
+2025-08-19 11:34:25 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Selected Consignor: 600
+2025-08-19 11:34:29 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Selected Description from suggestions: Spare Parts: Spare Parts
+2025-08-19 11:34:33 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Entered reference: TestRak363
+2025-08-19 11:34:45 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Entered weight: 600
+2025-08-19 11:34:54 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Clicked on Submit button for consignment
+2025-08-19 11:35:03 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Searched using input: 385660
+2025-08-19 11:35:09 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Clicked on Planner button
+2025-08-19 11:35:10 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Selected Delivery lane
+2025-08-19 11:35:18 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Selected Shipper: ELECTROLUX INDIA PRIVATE LIMITED(ELECTROLUX)
+2025-08-19 11:42:58 [main] INFO  testCases.MLLConsginmentCreationAndDeliveryTest - Browser closed.
+2025-08-19 13:11:59 [main] INFO  testCases.InboundFTLConsignmenflowTest - chrome browser launched.
+2025-08-19 13:12:07 [main] INFO  testCases.InboundFTLConsignmenflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 13:12:08 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 13:12:08 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 13:12:08 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 13:12:09 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 13:12:09 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 13:12:59 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-08-19 13:12:59 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-08-19 13:12:59 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-08-19 13:13:14 [main] INFO  testCases.InboundFTLConsignmenflowTest - Switched company to: MLL M&M INBOUND
+2025-08-19 13:13:22 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Bookings page element
+2025-08-19 13:13:32 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Consignment button
+2025-08-19 13:13:33 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: INBOUND
+2025-08-19 13:13:42 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected 'Requested By' shipper: IUTN(IUTN)
+2025-08-19 13:13:46 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered invoice number: 119132
+2025-08-19 13:13:56 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignee: IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand
+2025-08-19 13:14:05 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Consignor: IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan
+2025-08-19 13:14:25 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Description from suggestions: 0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK
+2025-08-19 13:14:29 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered reference: TestR123
+2025-08-19 13:14:41 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered weight: 400
+2025-08-19 13:14:53 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button for consignment
+2025-08-19 13:15:05 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 119132
+2025-08-19 13:15:11 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Planner button
+2025-08-19 13:15:14 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Delivery lane
+2025-08-19 13:15:21 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected Shipper: IUTN(IUTN)
+2025-08-19 13:15:53 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched for LR and initiated trip creation: 109691342
+2025-08-19 13:15:59 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Trip button in popup
+2025-08-19 13:16:10 [main] INFO  testCases.InboundFTLConsignmenflowTest - Searched using input: 109691342
+2025-08-19 13:16:11 [main] INFO  testCases.InboundFTLConsignmenflowTest - Fetched Trip Number text: M4088863
+2025-08-19 13:16:18 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Trip number link
+2025-08-19 13:16:34 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Edit Vehicle Category icon
+2025-08-19 13:16:40 [main] INFO  testCases.InboundFTLConsignmenflowTest - Vehicle category selected and saved: Pickup_1.2MT_6FT
+2025-08-19 13:17:12 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Create Challan icon
+2025-08-19 13:17:17 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected transporter: SHRI BALAJI ROADWAYS(100001745) (VARAGIRI/ 918422888809/ varagirianjaiah@gmail.com)
+2025-08-19 13:17:20 [main] INFO  testCases.InboundFTLConsignmenflowTest - Entered vehicle number: MH04MH4388
+2025-08-19 13:17:30 [main] INFO  testCases.InboundFTLConsignmenflowTest - Selected driver contact number: 919870383818
+2025-08-19 13:17:44 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Submit button for challan
+2025-08-19 13:18:12 [main] INFO  testCases.InboundFTLConsignmenflowTest - Clicked on Confirm Dispatch button using 
+2025-08-19 13:21:12 [main] INFO  testCases.InboundFTLConsignmenflowTest - Browser closed.
+2025-08-19 13:21:26 [main] INFO  testCases.InboundPTLConsignmentflowTest - chrome browser launched.
+2025-08-19 13:21:30 [main] INFO  testCases.InboundPTLConsignmentflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 13:21:30 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 13:21:30 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 13:21:30 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 13:21:31 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 13:21:31 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-08-19 13:23:16 [main] INFO  testCases.InboundPTLConsignmentflowTest - Browser closed.
+2025-08-19 13:23:29 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - chrome browser launched.
+2025-08-19 13:23:32 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 13:26:29 [main] INFO  testCases.InboundFTLConsignmenflowTest - chrome browser launched.
+2025-08-19 13:26:32 [main] INFO  testCases.InboundFTLConsignmenflowTest - Application URL launched: https://logifreight.mllqa.com/
+2025-08-19 13:26:32 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-08-19 13:26:32 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-08-19 13:26:33 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-08-19 13:26:33 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-08-19 13:26:34 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com

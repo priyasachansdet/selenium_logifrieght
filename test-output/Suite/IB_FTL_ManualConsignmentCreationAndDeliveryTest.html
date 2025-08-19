@@ -1,0 +1,204 @@
+<html>
+<head>
+<title>TestNG:  IB_FTL_ManualConsignmentCreationAndDeliveryTest</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>IB_FTL_ManualConsignmentCreationAndDeliveryTest</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>2/1/2</td>
+</tr><tr>
+<td>Started on:</td><td>Sun Aug 03 20:35:51 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>202 seconds (202571 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.InboundFTLConsignmenflowTest.createChallanForFTLtrip()'><b>createChallanForFTLtrip</b><br>Test class: testCases.InboundFTLConsignmenflowTest</td>
+<td><div><pre>org.testng.TestNGException: 
+Method public void testCases.InboundFTLConsignmenflowTest.createChallanForFTLtrip(java.util.Map) throws java.lang.InterruptedException requires a @DataProvider named : FTLChallanData in class utils.DataProviderManager
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 24 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1368568577", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1368568577'><pre>org.testng.TestNGException: 
+Method public void testCases.InboundFTLConsignmenflowTest.createChallanForFTLtrip(java.util.Map) throws java.lang.InterruptedException requires a @DataProvider named : FTLChallanData in class utils.DataProviderManager
+	at org.testng.internal.Parameters.findDataProvider(Parameters.java:526)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:763)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:728)
+	at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+	at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:924)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:829)
+	at org.testng.TestRunner.run(TestRunner.java:602)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+	at org.testng.TestNG.runSuites(TestNG.java:1099)
+	at org.testng.TestNG.run(TestNG.java:1067)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>0</td>
+<td>testCases.InboundFTLConsignmenflowTest@6c40365c</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.InboundFTLConsignmenflowTest.LoginAndConsignmentCreation()'><b>LoginAndConsignmentCreation</b><br>Test class: testCases.InboundFTLConsignmenflowTest<br>Parameters: {ConsignmentType=INBOUND, RequestBy=IUTN(IUTN), ConsigneeFacility=IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand, ConsignorFacility=IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan, Vehicle=Pickup_1.2MT_6FT, service=FTL-Normal, Description=0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK, Reference=TestR123}</td>
+<td></td>
+<td>92</td>
+<td>testCases.InboundFTLConsignmenflowTest@6c40365c</td></tr>
+<tr>
+<td title='testCases.InboundFTLConsignmenflowTest.createTripInPlannerLaneTest()'><b>createTripInPlannerLaneTest</b><br>Test class: testCases.InboundFTLConsignmenflowTest<br>Parameters: {shipper=IUTN(IUTN)}</td>
+<td></td>
+<td>48</td>
+<td>testCases.InboundFTLConsignmenflowTest@6c40365c</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.InboundFTLConsignmenflowTest.ptlRecordDeleiveryTest()'><b>ptlRecordDeleiveryTest</b><br>Test class: testCases.InboundFTLConsignmenflowTest</td>
+<td><div><pre>java.lang.Throwable: Method testCases.InboundFTLConsignmenflowTest.ptlRecordDeleiveryTest() on instance testCases.InboundFTLConsignmenflowTest@6c40365c depends on not successfully finished methods 
+[testCases.InboundFTLConsignmenflowTest.dispatchFTLTrip() on instance testCases.InboundFTLConsignmenflowTest@6c40365c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1972846458", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1972846458'><pre>java.lang.Throwable: Method testCases.InboundFTLConsignmenflowTest.ptlRecordDeleiveryTest() on instance testCases.InboundFTLConsignmenflowTest@6c40365c depends on not successfully finished methods 
+[testCases.InboundFTLConsignmenflowTest.dispatchFTLTrip() on instance testCases.InboundFTLConsignmenflowTest@6c40365c]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:150)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:829)
+	at org.testng.TestRunner.run(TestRunner.java:602)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+	at org.testng.TestNG.runSuites(TestNG.java:1099)
+	at org.testng.TestNG.run(TestNG.java:1067)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>0</td>
+<td>testCases.InboundFTLConsignmenflowTest@6c40365c</td></tr>
+<tr>
+<td title='testCases.InboundFTLConsignmenflowTest.dispatchFTLTrip()'><b>dispatchFTLTrip</b><br>Test class: testCases.InboundFTLConsignmenflowTest</td>
+<td><div><pre>java.lang.Throwable: Method testCases.InboundFTLConsignmenflowTest.dispatchFTLTrip() on instance testCases.InboundFTLConsignmenflowTest@6c40365c depends on not successfully finished methods 
+[testCases.InboundFTLConsignmenflowTest.createChallanForFTLtrip() on instance testCases.InboundFTLConsignmenflowTest@6c40365c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace422751532", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace422751532'><pre>java.lang.Throwable: Method testCases.InboundFTLConsignmenflowTest.dispatchFTLTrip() on instance testCases.InboundFTLConsignmenflowTest@6c40365c depends on not successfully finished methods 
+[testCases.InboundFTLConsignmenflowTest.createChallanForFTLtrip() on instance testCases.InboundFTLConsignmenflowTest@6c40365c]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:150)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:829)
+	at org.testng.TestRunner.run(TestRunner.java:602)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+	at org.testng.TestNG.runSuites(TestNG.java:1099)
+	at org.testng.TestNG.run(TestNG.java:1067)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</pre></div></td>
+<td>0</td>
+<td>testCases.InboundFTLConsignmenflowTest@6c40365c</td></tr>
+</table><p>
+</body>
+</html>

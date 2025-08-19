@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Logifrieght Regression Suite">
+
+	<listeners>
+
+		<listener class-name="utils.ExtentReportManager"></listener>
+	</listeners>
+
+	<test name="Inbound FTL Consignment Flow Test">
+
+		<classes>
+			<class name="testCases.InboundFTLConsignmenflowTest" />
+		</classes>
+
+	</test>
+
+	<test name="Inbound PTL Consignment Flow Test">
+
+		<classes>
+			<class name="testCases.InboundPTLConsignmentflowTest" />
+		</classes>
+
+	</test>
+
+	<test name="Consignment Creation Using Upload File">
+
+		<classes>
+			<class name="testCases.ConsignmentCreationUsingUploadFile" />
+		</classes>
+
+	</test>
+
+	<test name="OutBound Consignment Creation And Delivery Test">
+
+		<classes>
+			<class name="testCases.OutBoundConsignmentCreationToDeliveryTest" />
+		</classes>
+
+	</test>
+
+	<test name="Inbound Pickup Request Flow Test">
+
+		<classes>
+			<class name="testCases.InboundPickupRequestflowTest" />
+		</classes>
+
+	</test>
+
+	<test name="MLL Consignment Creation and Delivery Test">
+
+		<classes>
+			<class name="testCases.MLLConsginmentCreationAndDeliveryTest" />
+		</classes>
+
+	</test>
+
+</suite> 

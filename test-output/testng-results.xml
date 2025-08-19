@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="22" passed="17" failed="1" skipped="4">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-19T11:03:59 IST" name="Logifrieght Regression Suite" finished-at="2025-08-19T11:42:58 IST" duration-ms="2338862">
+    <groups>
+    </groups>
+    <test started-at="2025-08-19T11:03:59 IST" name="Inbound FTL Consignment Flow Test" finished-at="2025-08-19T11:11:50 IST" duration-ms="470900">
+      <class name="testCases.InboundFTLConsignmenflowTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.InboundFTLConsignmenflowTest@682b2fa]" started-at="2025-08-19T11:03:59 IST" name="setup" finished-at="2025-08-19T11:05:07 IST" duration-ms="68260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginAndConsignmentCreation(java.util.Map)[pri:0, instance:testCases.InboundFTLConsignmenflowTest@682b2fa]" started-at="2025-08-19T11:05:08 IST" name="LoginAndConsignmentCreation" data-provider="IBFTLconsignmentData" finished-at="2025-08-19T11:06:53 IST" duration-ms="104735" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{ConsignmentType=INBOUND, RequestBy=IUTN(IUTN), ConsigneeFacility=IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand, ConsignorFacility=IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan, Vehicle=Pickup_1.2MT_6FT, service=FTL-Normal, Description=0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK, Reference=TestR123}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginAndConsignmentCreation -->
+        <test-method signature="createTripInPlannerLaneTest(java.util.Map)[pri:0, instance:testCases.InboundFTLConsignmenflowTest@682b2fa]" started-at="2025-08-19T11:06:53 IST" name="createTripInPlannerLaneTest" data-provider="FTLPlannerData" finished-at="2025-08-19T11:07:49 IST" duration-ms="55470" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{shipper=IUTN(IUTN)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTripInPlannerLaneTest -->
+        <test-method signature="createChallanForFTLtrip(java.util.Map)[pri:0, instance:testCases.InboundFTLConsignmenflowTest@682b2fa]" started-at="2025-08-19T11:07:49 IST" name="createChallanForFTLtrip" data-provider="FTLChallanData" finished-at="2025-08-19T11:09:04 IST" depends-on-methods="testCases.InboundFTLConsignmenflowTest.createTripInPlannerLaneTest" duration-ms="75062" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{vehicleCategory=Pickup_1.2MT_6FT, Transporter=SHRI BALAJI ROADWAYS(100001745) (VARAGIRI/ 918422888809/ varagirianjaiah@gmail.com), vehicleNo=MH12MH2346, DriverNumber=919870383818}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createChallanForFTLtrip -->
+        <test-method signature="dispatchFTLTrip()[pri:0, instance:testCases.InboundFTLConsignmenflowTest@682b2fa]" started-at="2025-08-19T11:09:04 IST" name="dispatchFTLTrip" finished-at="2025-08-19T11:11:10 IST" depends-on-methods="testCases.InboundFTLConsignmenflowTest.createChallanForFTLtrip" duration-ms="126022" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dispatchFTLTrip -->
+        <test-method signature="FTLRecordDeleiveryTest()[pri:0, instance:testCases.InboundFTLConsignmenflowTest@682b2fa]" started-at="2025-08-19T11:11:10 IST" name="FTLRecordDeleiveryTest" finished-at="2025-08-19T11:11:38 IST" depends-on-methods="testCases.InboundFTLConsignmenflowTest.dispatchFTLTrip" duration-ms="28645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FTLRecordDeleiveryTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.InboundFTLConsignmenflowTest@682b2fa]" started-at="2025-08-19T11:11:38 IST" name="teardown" finished-at="2025-08-19T11:11:50 IST" duration-ms="11206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.InboundFTLConsignmenflowTest -->
+    </test> <!-- Inbound FTL Consignment Flow Test -->
+    <test started-at="2025-08-19T11:11:51 IST" name="Inbound PTL Consignment Flow Test" finished-at="2025-08-19T11:21:25 IST" duration-ms="573700">
+      <class name="testCases.InboundPTLConsignmentflowTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.InboundPTLConsignmentflowTest@7c9d8e2]" started-at="2025-08-19T11:11:51 IST" name="setup" finished-at="2025-08-19T11:12:56 IST" duration-ms="64484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginAndConsignmentCreation(java.util.Map)[pri:0, instance:testCases.InboundPTLConsignmentflowTest@7c9d8e2]" started-at="2025-08-19T11:12:56 IST" name="LoginAndConsignmentCreation" data-provider="IBPtlConsignmentData" finished-at="2025-08-19T11:14:41 IST" duration-ms="105033" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{ConsignmentType=INBOUND, RequestBy=IUTN(IUTN), ConsigneeFacility=IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand, ConsignorFacility=IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan, service=PTL-Normal, Description=0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK, Reference=TestR123}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginAndConsignmentCreation -->
+        <test-method signature="createTripInPlannerLaneTest(java.util.Map)[pri:0, instance:testCases.InboundPTLConsignmentflowTest@7c9d8e2]" started-at="2025-08-19T11:14:41 IST" name="createTripInPlannerLaneTest" data-provider="IBptlPlannerData" finished-at="2025-08-19T11:17:13 IST" duration-ms="152397" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{shipper=IUTN(IUTN)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTripInPlannerLaneTest -->
+        <test-method signature="createChallanForPTLtrip(java.util.Map)[pri:0, instance:testCases.InboundPTLConsignmentflowTest@7c9d8e2]" started-at="2025-08-19T11:17:13 IST" name="createChallanForPTLtrip" data-provider="IBPTLChallanData" finished-at="2025-08-19T11:18:34 IST" depends-on-methods="testCases.InboundPTLConsignmentflowTest.createTripInPlannerLaneTest" duration-ms="81029" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{vehicleCategory=Pickup_1.2MT_6FT, Transporter=SHRI BALAJI ROADWAYS(100001745) (VARAGIRI/ 918422888809/ varagirianjaiah@gmail.com), vehicleNo=MH12MH2346, DriverNumber=919870383818}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createChallanForPTLtrip -->
+        <test-method signature="dispatchPTLTrip()[pri:0, instance:testCases.InboundPTLConsignmentflowTest@7c9d8e2]" started-at="2025-08-19T11:18:34 IST" name="dispatchPTLTrip" finished-at="2025-08-19T11:20:42 IST" depends-on-methods="testCases.InboundPTLConsignmentflowTest.createChallanForPTLtrip" duration-ms="127429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dispatchPTLTrip -->
+        <test-method signature="FtlRecordDeleiveryTest()[pri:0, instance:testCases.InboundPTLConsignmentflowTest@7c9d8e2]" started-at="2025-08-19T11:20:42 IST" name="FtlRecordDeleiveryTest" finished-at="2025-08-19T11:21:14 IST" depends-on-methods="testCases.InboundPTLConsignmentflowTest.dispatchPTLTrip" duration-ms="31872" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FtlRecordDeleiveryTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.InboundPTLConsignmentflowTest@7c9d8e2]" started-at="2025-08-19T11:21:14 IST" name="teardown" finished-at="2025-08-19T11:21:25 IST" duration-ms="11148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.InboundPTLConsignmentflowTest -->
+    </test> <!-- Inbound PTL Consignment Flow Test -->
+    <test started-at="2025-08-19T11:21:25 IST" name="Consignment Creation Using Upload File" finished-at="2025-08-19T11:23:04 IST" duration-ms="98793">
+      <class name="testCases.ConsignmentCreationUsingUploadFile">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.ConsignmentCreationUsingUploadFile@6f4a47c7]" started-at="2025-08-19T11:21:25 IST" name="setup" finished-at="2025-08-19T11:22:53 IST" duration-ms="87519" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of all elements located by By.xpath: //div[@aria-label='Message list']//*[contains(@aria-label,'Unread ')] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\29005389\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60933}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60933/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef24b59ccd6c4f96d8f5d387d8473668]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.xpath: //div[@aria-label='Message list']//*[contains(@aria-label,'Unread ')] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\29005389\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60933}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60933/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef24b59ccd6c4f96d8f5d387d8473668
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at pageobjects.LoginPage.getOtpValueFromMail(LoginPage.java:209)
+at pageobjects.LoginPage.loginIntoApplication(LoginPage.java:153)
+at base.BaseTest.setup(BaseTest.java:39)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:361)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:296)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="uploadFileTest(java.util.Map)[pri:0, instance:testCases.ConsignmentCreationUsingUploadFile@6f4a47c7]" started-at="2025-08-19T11:22:53 IST" name="uploadFileTest" data-provider="AsobCCusingufData" finished-at="2025-08-19T11:22:53 IST" duration-ms="0" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Transaction=Create Consignment, shipper=AUTO SECTOR OUTBOUND(ASOB)}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of all elements located by By.xpath: //div[@aria-label='Message list']//*[contains(@aria-label,'Unread ')] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\29005389\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60933}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60933/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef24b59ccd6c4f96d8f5d387d8473668]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.xpath: //div[@aria-label='Message list']//*[contains(@aria-label,'Unread ')] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\29005389\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60933}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60933/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef24b59ccd6c4f96d8f5d387d8473668
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at pageobjects.LoginPage.getOtpValueFromMail(LoginPage.java:209)
+at pageobjects.LoginPage.loginIntoApplication(LoginPage.java:153)
+at base.BaseTest.setup(BaseTest.java:39)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:361)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:296)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- uploadFileTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.ConsignmentCreationUsingUploadFile@6f4a47c7]" started-at="2025-08-19T11:22:53 IST" name="teardown" finished-at="2025-08-19T11:23:04 IST" duration-ms="11174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.ConsignmentCreationUsingUploadFile -->
+    </test> <!-- Consignment Creation Using Upload File -->
+    <test started-at="2025-08-19T11:23:04 IST" name="OutBound Consignment Creation And Delivery Test" finished-at="2025-08-19T11:29:38 IST" duration-ms="394404">
+      <class name="testCases.OutBoundConsignmentCreationToDeliveryTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.OutBoundConsignmentCreationToDeliveryTest@c0c2f8d]" started-at="2025-08-19T11:23:04 IST" name="setup" finished-at="2025-08-19T11:24:11 IST" duration-ms="67138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginINtoApplicationAndCreateConsignmentTest(java.util.Map)[pri:0, instance:testCases.OutBoundConsignmentCreationToDeliveryTest@c0c2f8d]" started-at="2025-08-19T11:24:11 IST" name="LoginINtoApplicationAndCreateConsignmentTest" data-provider="ConsignmentData" finished-at="2025-08-19T11:25:10 IST" duration-ms="59225" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{RequestBy=AUTO SECTOR OUTBOUND(ASOB), ConsignorFacility=AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra, ConsigneeFacility=ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh, ServiceOption=TRAILER-TRAILER, DesSearchText=XUV, Description=AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND), Reference=TestR123, units=3, weight=800}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginINtoApplicationAndCreateConsignmentTest -->
+        <test-method signature="plannerLaneSelectionTest(java.util.Map)[pri:0, instance:testCases.OutBoundConsignmentCreationToDeliveryTest@c0c2f8d]" started-at="2025-08-19T11:25:10 IST" name="plannerLaneSelectionTest" data-provider="plannerData" finished-at="2025-08-19T11:27:41 IST" depends-on-methods="testCases.OutBoundConsignmentCreationToDeliveryTest.LoginINtoApplicationAndCreateConsignmentTest" duration-ms="150075" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{shipper=AUTO SECTOR OUTBOUND(ASOB), origin=MLL M&M OUTBOUND(MLL M&M OUTBOUND): MLLB_ASOB_CK01, Chakan, Maharashtra}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- plannerLaneSelectionTest -->
+        <test-method signature="createChallanForTheTripTest(java.util.Map)[pri:0, instance:testCases.OutBoundConsignmentCreationToDeliveryTest@c0c2f8d]" started-at="2025-08-19T11:27:41 IST" name="createChallanForTheTripTest" data-provider="challanData" finished-at="2025-08-19T11:28:35 IST" depends-on-methods="testCases.OutBoundConsignmentCreationToDeliveryTest.plannerLaneSelectionTest" duration-ms="54558" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{vehicleCategory=18.5MT_24FT_Full Body, Transporter=DURGA LOGISTICS(100008226) (NA/ 919999999999/ yeshvi04042121@gmail.com), vehicleNo=MH12MH2346, DriverNumber=919870383818}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createChallanForTheTripTest -->
+        <test-method signature="dispatchTripTest()[pri:0, instance:testCases.OutBoundConsignmentCreationToDeliveryTest@c0c2f8d]" started-at="2025-08-19T11:28:35 IST" name="dispatchTripTest" finished-at="2025-08-19T11:29:03 IST" depends-on-methods="testCases.OutBoundConsignmentCreationToDeliveryTest.createChallanForTheTripTest" duration-ms="27633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dispatchTripTest -->
+        <test-method signature="recordDeliveryTest()[pri:0, instance:testCases.OutBoundConsignmentCreationToDeliveryTest@c0c2f8d]" started-at="2025-08-19T11:29:03 IST" name="recordDeliveryTest" finished-at="2025-08-19T11:29:27 IST" depends-on-methods="testCases.OutBoundConsignmentCreationToDeliveryTest.dispatchTripTest" duration-ms="23922" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recordDeliveryTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.OutBoundConsignmentCreationToDeliveryTest@c0c2f8d]" started-at="2025-08-19T11:29:27 IST" name="teardown" finished-at="2025-08-19T11:29:38 IST" duration-ms="11539" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.OutBoundConsignmentCreationToDeliveryTest -->
+    </test> <!-- OutBound Consignment Creation And Delivery Test -->
+    <test started-at="2025-08-19T11:29:38 IST" name="Inbound Pickup Request Flow Test" finished-at="2025-08-19T11:32:10 IST" duration-ms="151464">
+      <class name="testCases.InboundPickupRequestflowTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.InboundPickupRequestflowTest@7d8704ef]" started-at="2025-08-19T11:29:38 IST" name="setup" finished-at="2025-08-19T11:30:50 IST" duration-ms="71873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginINtoApplicationAndCreatePickUpRequestTest(java.util.Map)[pri:0, instance:testCases.InboundPickupRequestflowTest@7d8704ef]" started-at="2025-08-19T11:30:50 IST" name="LoginINtoApplicationAndCreatePickUpRequestTest" data-provider="IBpickupRqData" finished-at="2025-08-19T11:31:58 IST" duration-ms="67889" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{RequestType=CONSIGNMENT (CONSIGNMENT||||), shipper=FES - JAIPUR(F007): IUTN-FES - RUDHRAPUR, Rudrapur, Uttarakhand, Consigneecode=F005, Consignee=FES - RUDHRAPUR(F005): F005(F005), Rudrapur, Uttarakhand, Consignorcode=F007, Consignor=FES - JAIPUR(F007): F007(F007), Jaipur, Rajasthan, Service=PTL-Normal, Descriptiontext=XUV, Description=0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginINtoApplicationAndCreatePickUpRequestTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.InboundPickupRequestflowTest@7d8704ef]" started-at="2025-08-19T11:31:58 IST" name="teardown" finished-at="2025-08-19T11:32:10 IST" duration-ms="11532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.InboundPickupRequestflowTest -->
+    </test> <!-- Inbound Pickup Request Flow Test -->
+    <test started-at="2025-08-19T11:32:10 IST" name="MLL Consignment Creation and Delivery Test" finished-at="2025-08-19T11:42:58 IST" duration-ms="647647">
+      <class name="testCases.MLLConsginmentCreationAndDeliveryTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]" started-at="2025-08-19T11:32:10 IST" name="setup" finished-at="2025-08-19T11:33:18 IST" duration-ms="68106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginAndConsignmentCreationTest(java.util.Map)[pri:0, instance:testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]" started-at="2025-08-19T11:33:18 IST" name="LoginAndConsignmentCreationTest" data-provider="MllConsignmentData" finished-at="2025-08-19T11:35:06 IST" duration-ms="107997" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{ConsignmentType=OUTBOUND, RequestBy=ELECTROLUX INDIA PRIVATE LIMITED(ELECTROLUX), ConsignorFacility=ELECTROLUX INDIA PRIVATE LIMITED(ELECTROLUX): Bhiwandi Branch(ELEC-MUM), Bhiwandi, Maharashtra, ConsigneeFacility=ELECTROLUX SECONDARY(EIPL): IRL-SC/RJ/JAIPUR - GOPALP(50270538), Jaipur, Rajasthan, service=FTL-Normal, Vehicle=6MT_20FT_Container, Description=Spare Parts: Spare Parts}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginAndConsignmentCreationTest -->
+        <test-method signature="createTripInPlannerLaneTest(java.util.Map)[pri:0, instance:testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]" started-at="2025-08-19T11:35:06 IST" name="createTripInPlannerLaneTest" data-provider="MllPlannerData" finished-at="2025-08-19T11:42:57 IST" depends-on-methods="testCases.MLLConsginmentCreationAndDeliveryTest.LoginAndConsignmentCreationTest" duration-ms="471117" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Shipper=ELECTROLUX INDIA PRIVATE LIMITED(ELECTROLUX)}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchSessionException">
+            <message>
+              <![CDATA[invalid session id
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a6440edca2eec9d3b00f84fe569a90f2, goBack {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\29005389\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50953}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50953/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a6440edca2eec9d3b00f84fe569a90f2]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a6440edca2eec9d3b00f84fe569a90f2, goBack {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: C:\Users\29005389\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50953}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50953/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a6440edca2eec9d3b00f84fe569a90f2
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:591)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:595)
+at org.openqa.selenium.remote.RemoteWebDriver$RemoteNavigation.back(RemoteWebDriver.java:1053)
+at utils.CommonUtils.searchAndCreateTrip(CommonUtils.java:265)
+at pageobjects.PlannerLanePageObjects.searchForLrandCreateTripInPlannerLane(PlannerLanePageObjects.java:146)
+at testCases.MLLConsginmentCreationAndDeliveryTest.createTripInPlannerLaneTest(MLLConsginmentCreationAndDeliveryTest.java:169)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchSessionException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTripInPlannerLaneTest -->
+        <test-method signature="createChallanForMLL_FTLtripTest(java.util.Map)[pri:0, instance:testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]" started-at="2025-08-19T11:42:58 IST" name="createChallanForMLL_FTLtripTest" finished-at="2025-08-19T11:42:58 IST" depends-on-methods="testCases.MLLConsginmentCreationAndDeliveryTest.createTripInPlannerLaneTest" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method testCases.MLLConsginmentCreationAndDeliveryTest.createChallanForMLL_FTLtripTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4 depends on not successfully finished methods 
+[testCases.MLLConsginmentCreationAndDeliveryTest.createTripInPlannerLaneTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method testCases.MLLConsginmentCreationAndDeliveryTest.createChallanForMLL_FTLtripTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4 depends on not successfully finished methods 
+[testCases.MLLConsginmentCreationAndDeliveryTest.createTripInPlannerLaneTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:150)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createChallanForMLL_FTLtripTest -->
+        <test-method signature="dispatchMLl_FTLTripTest()[pri:0, instance:testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]" started-at="2025-08-19T11:42:58 IST" name="dispatchMLl_FTLTripTest" finished-at="2025-08-19T11:42:58 IST" depends-on-methods="testCases.MLLConsginmentCreationAndDeliveryTest.createChallanForMLL_FTLtripTest" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method testCases.MLLConsginmentCreationAndDeliveryTest.dispatchMLl_FTLTripTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4 depends on not successfully finished methods 
+[testCases.MLLConsginmentCreationAndDeliveryTest.createChallanForMLL_FTLtripTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method testCases.MLLConsginmentCreationAndDeliveryTest.dispatchMLl_FTLTripTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4 depends on not successfully finished methods 
+[testCases.MLLConsginmentCreationAndDeliveryTest.createChallanForMLL_FTLtripTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:150)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dispatchMLl_FTLTripTest -->
+        <test-method signature="recordDeliveryForMLL_FTLTripTest()[pri:0, instance:testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]" started-at="2025-08-19T11:42:58 IST" name="recordDeliveryForMLL_FTLTripTest" finished-at="2025-08-19T11:42:58 IST" depends-on-methods="testCases.MLLConsginmentCreationAndDeliveryTest.dispatchMLl_FTLTripTest" duration-ms="1" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method testCases.MLLConsginmentCreationAndDeliveryTest.recordDeliveryForMLL_FTLTripTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4 depends on not successfully finished methods 
+[testCases.MLLConsginmentCreationAndDeliveryTest.dispatchMLl_FTLTripTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method testCases.MLLConsginmentCreationAndDeliveryTest.recordDeliveryForMLL_FTLTripTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4 depends on not successfully finished methods 
+[testCases.MLLConsginmentCreationAndDeliveryTest.dispatchMLl_FTLTripTest() on instance testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:150)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recordDeliveryForMLL_FTLTripTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.MLLConsginmentCreationAndDeliveryTest@71e9ddb4]" started-at="2025-08-19T11:42:58 IST" name="teardown" finished-at="2025-08-19T11:42:58 IST" duration-ms="70" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.MLLConsginmentCreationAndDeliveryTest -->
+    </test> <!-- MLL Consignment Creation and Delivery Test -->
+  </suite> <!-- Logifrieght Regression Suite -->
+</testng-results>
