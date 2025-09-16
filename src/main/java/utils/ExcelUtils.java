@@ -230,10 +230,100 @@ public class ExcelUtils {
 	
 	
 	
+	// "This is the updated method based on all company file uploads, mainly for invoice and delivery number updates."
 	
-	
-	
-	
+	    public static List<String> updateDeliveryAndInvoiceNumbersInPlace(String filePath) {
+	        List<String> invoiceNumbers = new ArrayList<>();
+
+	        try (FileInputStream fis = new FileInputStream(filePath);
+	             Workbook workbook = new XSSFWorkbook(fis)) {
+
+	            for (int s = 0; s < workbook.getNumberOfSheets(); s++) {
+	                Sheet sheet = workbook.getSheetAt(s);
+	                Row headerRow = sheet.getRow(0);
+	                if (headerRow == null) continue;
+
+	                int deliveryNumberCol = -1;
+	                int invoiceNumberCol = -1;
+
+	                for (Cell cell : headerRow) {
+	                    String normalized = normalizeHeader(cell.getStringCellValue());
+	                    if (normalized.equals("deliverynumber")) {
+	                        deliveryNumberCol = cell.getColumnIndex();
+	                    } else if (normalized.equals("invoicenumber")) {
+	                        invoiceNumberCol = cell.getColumnIndex();
+	                    }
+	                }
+
+	                if (deliveryNumberCol == -1 || invoiceNumberCol == -1) {
+	                    System.out.println("Skipping sheet '" + sheet.getSheetName() + "': Required headers not found.");
+	                    continue;
+	                }
+
+	                int physicalRows = sheet.getPhysicalNumberOfRows();
+	                System.out.println("Total physical rows in sheet " + sheet.getSheetName() + ": " + physicalRows);
+
+	                long baseNumber = 1001003200L; // starting number
+	                long counter = 0L;
+
+	                for (int i = 1; i < physicalRows; i++) {
+	                    Row row = sheet.getRow(i);
+	                    if (row == null) continue;
+
+	                    boolean hasData = false;
+	                    for (Cell cell : row) {
+	                        if (cell != null && cell.getCellType() != CellType.BLANK) {
+	                            hasData = true;
+	                            break;
+	                        }
+	                    }
+	                    if (!hasData) continue;
+
+	                    // Generate unique invoice and delivery numbers by incrementing counter
+	                    String newInvoiceNumber = "INV" + (baseNumber + counter);
+	                    String newDeliveryNumber = "DLV" + (baseNumber + counter);
+
+	                    // Update delivery number cell
+	                    Cell deliveryCell = row.getCell(deliveryNumberCol);
+	                    if (deliveryCell == null) deliveryCell = row.createCell(deliveryNumberCol);
+	                    deliveryCell.setCellValue(newDeliveryNumber);
+
+	                    // Update invoice number cell
+	                    Cell invoiceCell = row.getCell(invoiceNumberCol);
+	                    if (invoiceCell == null) invoiceCell = row.createCell(invoiceNumberCol);
+	                    invoiceCell.setCellValue(newInvoiceNumber);
+
+	                    // Store the invoice number
+	                    invoiceNumbers.add(newInvoiceNumber);
+
+	                    System.out.println("Row " + i + " updated with Invoice Number: " + newInvoiceNumber);
+
+	                    counter++; // increment counter for next row
+	                }
+
+	                System.out.println("Updated sheet: " + sheet.getSheetName());
+	            }
+
+	            try (FileOutputStream fos = new FileOutputStream(filePath)) {
+	                workbook.write(fos);
+	                System.out.println("File updated in-place: " + filePath);
+	            }
+
+	            System.out.println("All updated invoice numbers:");
+	            invoiceNumbers.forEach(System.out::println);
+
+	        } catch (IOException e) {
+	            System.err.println("Error processing the file: " + e.getMessage());
+	            e.printStackTrace();
+	        }
+
+	        return invoiceNumbers;
+	    }
+
+	    private static String normalizeHeader(String header) {
+	        return header == null ? "" : header.replaceAll("\\s+", "").toLowerCase();
+	    }
+
 }
 	
 

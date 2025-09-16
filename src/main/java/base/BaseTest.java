@@ -17,6 +17,7 @@ public class BaseTest {
 	  protected WebDriver driver;
 	  protected Logger logger;
 	  public LoginPage loginPage ;
+	  public String parentWindow;
         
 	   // @Parameters("browser")
 	    @BeforeClass
@@ -25,6 +26,7 @@ public class BaseTest {
 	       // System.setProperty("browser", browserParameter);
 
 	        driver = DriverInitialization.getDriver();
+	        parentWindow = driver.getWindowHandle();
 	    	loginPage=new LoginPage(driver);
 
 	        logger.info(DriverInitialization.getBrowser() + " browser launched.");
@@ -42,7 +44,7 @@ public class BaseTest {
 
 	    @AfterClass(alwaysRun = true)
 	    public void teardown() {
-	       DriverInitialization.quitDriver();
+	     //  DriverInitialization.quitDriver();
 	        logger.info("Browser closed.");
 	    }
 }

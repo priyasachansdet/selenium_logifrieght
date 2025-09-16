@@ -28,6 +28,13 @@ public Object[][] getConsignmentTestData() throws IOException {
     return ExcelUtils.getTestData(manualPath, "OBconsignmentData");
 }  
 
+//Dataprovider for Mll pfizer consignment creaation (MLL pfizer)
+@DataProvider(name = "pfizerConsignmentusingUpload")
+public Object[][] getpfizerConsignmentDataforUpload() throws IOException {
+    return ExcelUtils.getTestData(uploadpath, "pfizerConsignmentusingUpload");
+} 
+
+
 //Dataprovider for Planner Selection (ASOB)
 
 @DataProvider(name="plannerData")

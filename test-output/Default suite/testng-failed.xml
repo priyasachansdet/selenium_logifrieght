@@ -3,17 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testCases.InboundFTLConsignmenflowTest">
+      <class name="testCases.FileUploadForMllConsignmentCreation">
         <methods>
-          <include name="createChallanForFTLtrip"/>
           <include name="setup"/>
-          <include name="FTLRecordDeleiveryTest"/>
           <include name="teardown"/>
-          <include name="createTripInPlannerLaneTest" invocation-numbers="0"/>
-          <include name="dispatchFTLTrip"/>
-          <include name="LoginAndConsignmentCreation" invocation-numbers="0"/>
+          <include name="pfizerLrCreationUsinguploadFileTest"/>
         </methods>
-      </class> <!-- testCases.InboundFTLConsignmenflowTest -->
+      </class> <!-- testCases.FileUploadForMllConsignmentCreation -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

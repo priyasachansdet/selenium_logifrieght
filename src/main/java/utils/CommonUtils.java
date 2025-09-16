@@ -1,5 +1,7 @@
 package utils;
 
+import java.awt.Robot;
+import java.awt.event.KeyEvent;
 import java.io.File;
 import java.text.SimpleDateFormat;
 import java.time.Duration;
@@ -7,18 +9,22 @@ import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
 import java.util.Date;
+import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
 import java.util.Random;
+import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 import org.apache.commons.io.FileUtils;
+import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
 import org.openqa.selenium.By.ById;
 import org.openqa.selenium.ElementClickInterceptedException;
 import org.openqa.selenium.ElementNotInteractableException;
 import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.NoAlertPresentException;
 import org.openqa.selenium.NoSuchElementException;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
@@ -30,9 +36,10 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 
+import base.BaseTest;
 import base.DriverInitialization;
 
-public class CommonUtils {
+public class CommonUtils  {
 
 	public static String consignmentNumber;
 
@@ -567,7 +574,7 @@ public class CommonUtils {
 		    return false;
 		}
 
-	// wantedly Refresh out page use This method 
+	// wantedly Refresh o page use This method 
 	 public static void refreshPageNTimes(WebDriver driver, int refreshLimit) {
 		    for (int i = 0; i < refreshLimit; i++) {
 		        driver.navigate().refresh();
@@ -579,6 +586,97 @@ public class CommonUtils {
 		    }
 		}
 	 
+	 //Scroll the page using below methods
+	 public static void scrollToTop(WebDriver driver) {
+		    JavascriptExecutor js = (JavascriptExecutor) driver;
+		    js.executeScript("window.scrollTo(0, 0);");
+		}
+
+		public static void scrollToBottom(WebDriver driver) {
+		    JavascriptExecutor js = (JavascriptExecutor) driver;
+		    js.executeScript("window.scrollTo(0, document.body.scrollHeight);");
+		}
+
+		public static void scrollToElement(WebDriver driver, WebElement element) {
+		    JavascriptExecutor js = (JavascriptExecutor) driver;
+		    js.executeScript("arguments[0].scrollIntoView(true);", element);
+		}
 	 
-	 
-}
+		public static void hardRefreshMultipleTimes(int times) {
+		        try {
+		            Robot robot = new Robot();
+
+		            for (int i = 0; i < times; i++) {
+		                // Press Ctrl + F5
+		                robot.keyPress(KeyEvent.VK_CONTROL);
+		                robot.keyPress(KeyEvent.VK_F5);
+
+		                // Release keys
+		                robot.keyRelease(KeyEvent.VK_F5);
+		                robot.keyRelease(KeyEvent.VK_CONTROL);
+
+		                System.out.println("Performed hard refresh #" + (i + 1));
+
+		                // Wait between refreshes (adjust delay if needed)
+		                Thread.sleep(3000); // 3 seconds
+		            }
+
+		        } catch (Exception e) {
+		            System.err.println("Failed to perform hard refresh: " + e.getMessage());
+		        }
+		    }
+		
+		// window handling method
+		
+		public static void switchToChildWindow(WebDriver driver) {
+		    String parentWindow = driver.getWindowHandle();
+		    Set<String> allWindows = driver.getWindowHandles();
+
+		    for (String windowHandle : allWindows) {
+		        if (!windowHandle.equals(parentWindow)) {
+		            driver.switchTo().window(windowHandle);
+		            System.out.println("Switched to child window: " + driver.getTitle());
+		            return;
+		        }
+		    }
+
+		    System.out.println(" No child window found.");
+		}
+		 public static void switchToParentWindow(WebDriver driver, String parentWindowHandle) {
+		        driver.switchTo().window(parentWindowHandle);
+		        System.out.println(" Switched back to parent window: " + driver.getTitle());
+		    }
+		 
+		 public static boolean isAlertPresent(WebDriver driver) {
+		        try {
+		            driver.switchTo().alert();
+		            return true;
+		        } catch (NoAlertPresentException ex) {
+		            return false;
+		        }
+		    }
+
+		    public static  void acceptAlert(WebDriver driver) {
+		        
+		            Alert alert = driver.switchTo().alert();
+		            System.out.println("Accepting alert: " + alert.getText());
+		            alert.accept();
+		        } 
+		
+
+		    public void dismissAlert(WebDriver driver) {
+		       
+		            Alert alert = driver.switchTo().alert();
+		            System.out.println("Dismissing alert: " + alert.getText());
+		            alert.dismiss();
+		        } 
+		
+
+		    public String getAlertText(WebDriver driver) {
+		            return driver.switchTo().alert().getText();
+		        } 
+		    }
+
+		    
+		 
+

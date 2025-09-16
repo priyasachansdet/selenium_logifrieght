@@ -29,8 +29,11 @@ public class ConsignmentCreationUsingUploadFile extends BaseTest {
 	uploadpage.selectTransaction(data.get("Transaction"));
 	uploadpage.selectShipper(data.get("shipper"));
 	filepath=PropertiesFileReader.getProperty("upload.asob.consignments.creation.file.path");
-	ExcelUtils.updateExcel(filepath, filepath);
-	List<String> invoices = ExcelUtils.getGeneratedInvoiceNumbers();
+	
+	// comment the below becuase utility method is updated as per remaing comapnies test
+	//ExcelUtils.updateExcel(filepath, filepath);
+	//List<String> invoices = ExcelUtils.getGeneratedInvoiceNumbers();
+	ExcelUtils.updateDeliveryAndInvoiceNumbersInPlace(filepath);
 	uploadpage.fileUpload(filepath);
 	uploadpage.clickUploadBtn();
 	uploadpage.clickONstatusButton();

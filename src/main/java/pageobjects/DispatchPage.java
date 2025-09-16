@@ -52,16 +52,15 @@ public class DispatchPage {
 	}
 
 	public void clickOnDispatchButton() {
-		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
 
 		WebElement dispatchBtn = wait
 				.until(ExpectedConditions.presenceOfElementLocated(By.xpath("//a[./img[@title='Dispatch']]")));
-
+         
 		((JavascriptExecutor) driver).executeScript("arguments[0].click();", dispatchBtn);
 		logger.info("Clicked on Dispatch button using JavaScript");
 	}
 
-	public void clcikOnDispatchButton() {
+	public void clickingOnDispatchButton() {
 	    try {
 	        By dispatchLocator = By.xpath("//img[@alt='Dispatch' or @title='Dispatch' or @original-title='Dispatch']");
 
@@ -78,7 +77,6 @@ public class DispatchPage {
 	            logger.info("Clicked on Dispatch button directly after waiting.");
 	            System.out.println("Successfully clicked on the Dispatch button");
 	        } else {
-	            // Fallback logic if dispatch text not matched even after retries
 	            WebElement LrVhcbutton = wait.until(
 	                    ExpectedConditions.presenceOfElementLocated(By.xpath("//img[@title='See LR/VHC Generated']")));
 

@@ -233,7 +233,7 @@ public class InboundFTLConsignmenflowTest extends BaseTest{
 	        Thread.sleep(10000);
 	        driver.navigate().refresh();
 	        
-	        dispatchpage.clcikOnDispatchButton();
+	        dispatchpage.clickingOnDispatchButton();
 	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Dispatch Button");
 	        Thread.sleep(6000);
 

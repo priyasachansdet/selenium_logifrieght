@@ -26,7 +26,7 @@ public class DriverInitialization {
 	            }
 	            boolean headless = Boolean.parseBoolean(System.getProperty("headless",PropertiesFileReader.getProperty("headless")));
 
-	            switch (browser.toLowerCase()) {//.driverVersion("138.0.7204.168")
+	            switch (browser.toLowerCase()) {//.driverVersion("138.0.7204.168") .driverVersion("139.0.6252.0")
 	                case "chrome":
                    	WebDriverManager.chromedriver().setup();
 	                    ChromeOptions chromeOptions = new ChromeOptions();

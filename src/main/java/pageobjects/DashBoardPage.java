@@ -5,6 +5,7 @@ import java.util.List;
 
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -123,6 +124,37 @@ public boolean clickOnEditChargesButtonAndGetRatesOfLr() {
         return false;
     }
 }
+//a[@href[contains(., '/update_service_lane')]]/img[@title='Reassign service lane']
 
-	
+public void refreshTheServiceLane() {
+    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+
+    try {
+        By serviceLaneTextXpath = By.xpath("//tr[td/b[contains(text(), 'Service Lane')]]/td[2]/a[1]");
+
+        // Try finding the text first
+        WebElement serviceLaneText = wait.until(ExpectedConditions.presenceOfElementLocated(serviceLaneTextXpath));
+
+        if (serviceLaneText.isDisplayed() && !serviceLaneText.getText().trim().isEmpty()) {
+            System.out.println("Service Lane is: " + serviceLaneText.getText());
+        } else {
+            // If not found or empty, click the refresh icon
+            By refreshIconXpath = By.xpath("//a[contains(@href, '/update_service_lane')]/img[@title='Reassign service lane']");
+
+            WebElement refreshIcon = wait.until(ExpectedConditions.elementToBeClickable(refreshIconXpath));
+
+            // Use JavaScript click to avoid blocking issues
+            ((JavascriptExecutor) driver).executeScript("arguments[0].click();", refreshIcon);
+            System.out.println("Clicked on Reassign Service Lane icon.");
+
+            // Optional: Wait for service lane text to appear post-click
+            wait.until(ExpectedConditions.textToBePresentInElementLocated(serviceLaneTextXpath, "Lane"));
+        }
+
+    } catch (Exception e) {
+        System.err.println("Error while refreshing service lane: " + e.getMessage());
+    }
+}
+
+
 }

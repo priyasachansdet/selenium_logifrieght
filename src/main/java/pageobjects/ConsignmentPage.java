@@ -226,11 +226,18 @@ public class ConsignmentPage {
 	    }
 
 	    public String getTripNumberText() {
+	        if (tripNumber == null) {
+	            System.err.println("tripNumber WebElement is null!");
+	            return "";
+	        }
+
 	        String tripNum = tripNumber.getText().trim();
-	        System.out.println("Trip number: " + tripNum);
-	        logger.info("Fetched Trip Number text: " + tripNum);
+	        System.out.println("Trip number: '" + tripNum + "'");
+	        logger.info("Fetched Trip Number text: '" + tripNum + "'");
+
 	        return tripNum;
 	    }
+
 
 	    public void clickTripNumber() {
 	        tripNumber.click();
