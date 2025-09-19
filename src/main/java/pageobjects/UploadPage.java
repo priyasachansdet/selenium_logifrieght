@@ -8,6 +8,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
+import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import utils.CommonUtils;
@@ -65,6 +66,11 @@ public class UploadPage {
 	 
 	@FindBy(css = "button[type='submit']")
 	WebElement upload;
+
+	@FindBy(xpath = "//div[@class='notice flash']")
+	WebElement successFlashMsg;
+	@FindBy(xpath = "//div[@id='errorExplanation']//h2")
+	WebElement errorMsgBox;
 	
 	@FindBy(xpath="//span[normalize-space()='Status']")
 	WebElement statusButton;
@@ -125,6 +131,28 @@ public class UploadPage {
 	            return false;
 	        }
 	    }
+	public void validateUploadResult() {
+		try {
+			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+			// First check if success message is visible
+			wait.until(ExpectedConditions.or(
+					ExpectedConditions.visibilityOf(successFlashMsg),
+					ExpectedConditions.visibilityOf(errorMsgBox)
+			));
+
+			if (successFlashMsg.isDisplayed() && successFlashMsg.getText().contains("Successfully accepted file for processing")) {
+				logger.info("File upload successful: " + successFlashMsg.getText());
+				clickONstatusButton();
+			} else if (errorMsgBox.isDisplayed()) {
+				String errorText = errorMsgBox.getText();
+				logger.error("File upload failed. Error: " + errorText);
+				throw new RuntimeException("File upload failed: " + errorText);
+			}
+
+		} catch (Exception e) {
+			throw new RuntimeException("Neither success nor error message appeared. Upload validation failed.", e);
+		}
+	}
 	
 	
 	

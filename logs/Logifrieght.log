@@ -423,3 +423,171 @@
 2025-08-19 13:26:33 [main] INFO  pageobjects.LoginPage - Entering password.
 2025-08-19 13:26:33 [main] INFO  pageobjects.LoginPage - Clicking on login button.
 2025-08-19 13:26:34 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-09-19 14:23:31 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - chrome browser launched.
+2025-09-19 14:23:33 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Application URL launched: https://logifreight.mllqa.com/
+2025-09-19 14:23:33 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-19 14:23:33 [main] INFO  pageobjects.LoginPage - Entering username: 29601207@mahindralogistics.com
+2025-09-19 14:23:34 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-19 14:23:34 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-19 14:23:34 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601207@mahindralogistics.com
+2025-09-19 14:24:36 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Browser closed.
+2025-09-19 14:25:57 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - chrome browser launched.
+2025-09-19 14:25:59 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Application URL launched: https://logifreight.mllqa.com/
+2025-09-19 14:25:59 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-19 14:25:59 [main] INFO  pageobjects.LoginPage - Entering username: 29601207@mahindralogistics.com
+2025-09-19 14:26:00 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-19 14:26:00 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-19 14:26:00 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601207@mahindralogistics.com
+2025-09-19 14:26:28 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-09-19 14:26:28 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-09-19 14:26:28 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-09-19 14:26:32 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Switched company to: MLL M&M OUTBOUND
+2025-09-19 14:26:36 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Bookings page element
+2025-09-19 14:26:47 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Create Consignment button
+2025-09-19 14:26:56 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-09-19 14:26:56 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Entered invoice number: 826516
+2025-09-19 14:27:04 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2025-09-19 14:27:22 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2025-09-19 14:27:22 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Service Option dropdown
+2025-09-19 14:27:27 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected service option: TRAILER-TRAILER
+2025-09-19 14:27:30 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2025-09-19 14:27:30 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Entered reference: TestR123
+2025-09-19 14:27:30 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Entered units: 3
+2025-09-19 14:27:32 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Submit button for consignment
+2025-09-19 14:27:32 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Bookings page element
+2025-09-19 14:27:33 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Clicked on Planner button
+2025-09-19 14:27:34 [main] INFO  testCases.OutBoundConsignmentCreationToDeliveryTest - Selected Delivery lane
+2025-09-19 14:36:18 [main] INFO  testCases.TMSOutBoundFileUpload - chrome browser launched.
+2025-09-19 14:36:20 [main] INFO  testCases.TMSOutBoundFileUpload - Application URL launched: https://logifreight.mllqa.com/
+2025-09-19 14:36:20 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-19 14:36:20 [main] INFO  pageobjects.LoginPage - Entering username: 29601207@mahindralogistics.com
+2025-09-19 14:36:20 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-19 14:36:20 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-19 14:36:21 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601207@mahindralogistics.com
+2025-09-19 14:36:52 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-09-19 14:36:52 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-09-19 14:36:53 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-09-19 14:36:57 [main] INFO  testCases.TMSOutBoundFileUpload - Switched company to: MLL M&M OUTBOUND
+2025-09-19 14:37:01 [main] INFO  testCases.TMSOutBoundFileUpload - Clicked on Upload File icon
+2025-09-19 14:37:01 [main] INFO  testCases.TMSOutBoundFileUpload - Selecting transaction: Create Consignment
+2025-09-19 14:37:03 [main] INFO  testCases.TMSOutBoundFileUpload - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-09-19 14:37:04 [main] INFO  testCases.TMSOutBoundFileUpload - Uploading file: uploadFiles/ASOB_CREATE CONSIGNMENT 9 7.xlsx
+2025-09-19 14:37:04 [main] INFO  testCases.TMSOutBoundFileUpload - Clicking Upload button.
+2025-09-19 14:37:05 [main] INFO  testCases.TMSOutBoundFileUpload - File upload successful: Successfully accepted file for processing.
+2025-09-19 14:37:05 [main] INFO  testCases.TMSOutBoundFileUpload - Clicking Status button.
+2025-09-19 14:37:05 [main] INFO  testCases.TMSOutBoundFileUpload - Completed status is: Processing
+2025-09-19 14:37:13 [main] INFO  testCases.TMSOutBoundFileUpload - Completed status is: Completed
+2025-09-19 14:37:13 [main] INFO  testCases.TMSOutBoundFileUpload - No error file found. Upload successful.
+2025-09-19 14:37:14 [main] INFO  testCases.TMSOutBoundFileUpload - Browser closed.
+2025-09-19 14:37:16 [main] INFO  testCases.TMSPickupReqFileUpload - chrome browser launched.
+2025-09-19 14:37:17 [main] INFO  testCases.TMSPickupReqFileUpload - Application URL launched: https://logifreight.mllqa.com/
+2025-09-19 14:37:17 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-19 14:37:17 [main] INFO  pageobjects.LoginPage - Entering username: 29601207@mahindralogistics.com
+2025-09-19 14:37:18 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-19 14:37:18 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-19 14:37:18 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601207@mahindralogistics.com
+2025-09-19 14:37:46 [main] INFO  testCases.TMSPickupReqFileUpload - Browser closed.
+2025-09-19 14:38:25 [main] INFO  testCases.TMSPickupReqFileUpload - chrome browser launched.
+2025-09-19 14:38:27 [main] INFO  testCases.TMSPickupReqFileUpload - Application URL launched: https://logifreight.mllqa.com/
+2025-09-19 14:38:27 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-19 14:38:27 [main] INFO  pageobjects.LoginPage - Entering username: 29601207@mahindralogistics.com
+2025-09-19 14:38:27 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-19 14:38:27 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-19 14:38:28 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601207@mahindralogistics.com
+2025-09-19 14:38:56 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-09-19 14:38:56 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-09-19 14:38:56 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-09-19 14:39:01 [main] INFO  testCases.TMSPickupReqFileUpload - Switched company to: MLL M&M OUTBOUND
+2025-09-19 14:39:06 [main] INFO  testCases.TMSPickupReqFileUpload - Clicked on Upload File icon
+2025-09-19 14:39:06 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting transaction: Create Pickup Request
+2025-09-19 14:39:09 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-09-19 14:39:12 [main] INFO  testCases.TMSPickupReqFileUpload - Uploading file: uploadFiles/ASOB_OB_Create_Pickup_Request.xlsx
+2025-09-19 14:39:13 [main] INFO  testCases.TMSPickupReqFileUpload - Browser closed.
+2025-09-19 14:40:09 [main] INFO  testCases.TMSPickupReqFileUpload - chrome browser launched.
+2025-09-19 14:40:11 [main] INFO  testCases.TMSPickupReqFileUpload - Application URL launched: https://logifreight.mllqa.com/
+2025-09-19 14:40:11 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-19 14:40:11 [main] INFO  pageobjects.LoginPage - Entering username: 29601207@mahindralogistics.com
+2025-09-19 14:40:11 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-19 14:40:11 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-19 14:40:11 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601207@mahindralogistics.com
+2025-09-19 14:40:43 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-09-19 14:40:43 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-09-19 14:40:44 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-09-19 14:40:48 [main] INFO  testCases.TMSPickupReqFileUpload - Switched company to: MLL M&M OUTBOUND
+2025-09-19 14:40:52 [main] INFO  testCases.TMSPickupReqFileUpload - Clicked on Upload File icon
+2025-09-19 14:40:52 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting transaction: Create Pickup Request
+2025-09-19 14:40:55 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-09-19 14:40:58 [main] INFO  testCases.TMSPickupReqFileUpload - Uploading file: uploadFiles/ASOB_OB_Create_Pickup_Request.xlsx
+2025-09-19 14:40:59 [main] INFO  testCases.TMSPickupReqFileUpload - Browser closed.
+2025-09-19 14:42:22 [main] INFO  testCases.TMSPickupReqFileUpload - chrome browser launched.
+2025-09-19 14:42:24 [main] INFO  testCases.TMSPickupReqFileUpload - Application URL launched: https://logifreight.mllqa.com/
+2025-09-19 14:42:24 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-19 14:42:24 [main] INFO  pageobjects.LoginPage - Entering username: 29601207@mahindralogistics.com
+2025-09-19 14:42:24 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-19 14:42:24 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-19 14:42:24 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601207@mahindralogistics.com
+2025-09-19 14:42:53 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-09-19 14:42:53 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-09-19 14:42:53 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-09-19 14:42:58 [main] INFO  testCases.TMSPickupReqFileUpload - Switched company to: MLL M&M OUTBOUND
+2025-09-19 14:43:02 [main] INFO  testCases.TMSPickupReqFileUpload - Clicked on Upload File icon
+2025-09-19 14:43:02 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting transaction: Create Pickup Request
+2025-09-19 14:43:05 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-09-19 14:43:08 [main] INFO  testCases.TMSPickupReqFileUpload - Uploading file: uploadFiles/ASOB_Create_Pickup_Request1.xlsx
+2025-09-19 14:43:09 [main] INFO  testCases.TMSPickupReqFileUpload - Browser closed.
+2025-09-19 14:55:34 [main] INFO  testCases.TMSPickupReqFileUpload - chrome browser launched.
+2025-09-19 14:55:37 [main] INFO  testCases.TMSPickupReqFileUpload - Application URL launched: https://logifreight.mllqa.com/
+2025-09-19 14:55:37 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-19 14:55:37 [main] INFO  pageobjects.LoginPage - Entering username: 29601207@mahindralogistics.com
+2025-09-19 14:55:37 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-19 14:55:37 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-19 14:55:37 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601207@mahindralogistics.com
+2025-09-19 14:56:07 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-09-19 14:56:07 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-09-19 14:56:07 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-09-19 14:56:11 [main] INFO  testCases.TMSPickupReqFileUpload - Switched company to: MLL M&M OUTBOUND
+2025-09-19 14:56:16 [main] INFO  testCases.TMSPickupReqFileUpload - Clicked on Upload File icon
+2025-09-19 14:56:16 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting transaction: Create Pickup Request
+2025-09-19 14:56:18 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-09-19 14:56:25 [main] INFO  testCases.TMSPickupReqFileUpload - Uploading file: uploadFiles/ASOB_Create_Pickup_Request1.xlsx
+2025-09-19 14:56:27 [main] INFO  testCases.TMSPickupReqFileUpload - Clicking Upload button.
+2025-09-19 14:56:29 [main] INFO  testCases.TMSPickupReqFileUpload - Browser closed.
+2025-09-19 15:05:22 [main] INFO  testCases.TMSPickupReqFileUpload - chrome browser launched.
+2025-09-19 15:05:24 [main] INFO  testCases.TMSPickupReqFileUpload - Application URL launched: https://logifreight.mllqa.com/
+2025-09-19 15:05:24 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-19 15:05:24 [main] INFO  pageobjects.LoginPage - Entering username: 29601207@mahindralogistics.com
+2025-09-19 15:05:24 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-19 15:05:25 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-19 15:05:25 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601207@mahindralogistics.com
+2025-09-19 15:05:59 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-09-19 15:05:59 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-09-19 15:05:59 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-09-19 15:06:04 [main] INFO  testCases.TMSPickupReqFileUpload - Switched company to: MLL M&M OUTBOUND
+2025-09-19 15:06:09 [main] INFO  testCases.TMSPickupReqFileUpload - Clicked on Upload File icon
+2025-09-19 15:06:09 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting transaction: Create Pickup Request
+2025-09-19 15:06:11 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-09-19 15:06:18 [main] INFO  testCases.TMSPickupReqFileUpload - Uploading file: uploadFiles/ASOB_Create_Pickup_Request1.xlsx
+2025-09-19 15:06:20 [main] INFO  testCases.TMSPickupReqFileUpload - Clicking Upload button.
+2025-09-19 15:06:22 [main] INFO  testCases.TMSPickupReqFileUpload - Browser closed.
+2025-09-19 15:10:09 [main] INFO  testCases.TMSPickupReqFileUpload - chrome browser launched.
+2025-09-19 15:10:11 [main] INFO  testCases.TMSPickupReqFileUpload - Application URL launched: https://logifreight.mllqa.com/
+2025-09-19 15:10:11 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-19 15:10:11 [main] INFO  pageobjects.LoginPage - Entering username: 29601207@mahindralogistics.com
+2025-09-19 15:10:11 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-19 15:10:11 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-19 15:10:11 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601207@mahindralogistics.com
+2025-09-19 15:10:45 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-09-19 15:10:45 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-09-19 15:10:45 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-09-19 15:10:50 [main] INFO  testCases.TMSPickupReqFileUpload - Switched company to: MLL M&M OUTBOUND
+2025-09-19 15:10:55 [main] INFO  testCases.TMSPickupReqFileUpload - Clicked on Upload File icon
+2025-09-19 15:10:55 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting transaction: Create Pickup Request
+2025-09-19 15:10:57 [main] INFO  testCases.TMSPickupReqFileUpload - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-09-19 15:11:04 [main] INFO  testCases.TMSPickupReqFileUpload - Uploading file: uploadFiles/ASOB_Create_Pickup_Request2.xlsx
+2025-09-19 15:11:06 [main] INFO  testCases.TMSPickupReqFileUpload - Clicking Upload button.
+2025-09-19 15:11:07 [main] INFO  testCases.TMSPickupReqFileUpload - File upload successful: Successfully accepted file for processing.
+2025-09-19 15:11:07 [main] INFO  testCases.TMSPickupReqFileUpload - Clicking Status button.
+2025-09-19 15:11:07 [main] INFO  testCases.TMSPickupReqFileUpload - Completed status is: Completed
+2025-09-19 15:11:12 [main] INFO  testCases.TMSPickupReqFileUpload - Completed status is: Completed
+2025-09-19 15:11:12 [main] INFO  testCases.TMSPickupReqFileUpload - No error file found. Upload successful.
+2025-09-19 15:11:13 [main] INFO  testCases.TMSPickupReqFileUpload - Browser closed.

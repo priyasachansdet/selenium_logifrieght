@@ -8,6 +8,7 @@ import java.util.Date;
 import java.util.HashMap;
 import java.util.Map;
 
+import configproperties.PropertiesFileReader;
 import org.openqa.selenium.WebDriver;
 import org.testng.ISuite;
 import org.testng.ISuiteListener;
@@ -57,7 +58,7 @@ public class ExtentReportManager implements ITestListener, ISuiteListener {
 
             report.setSystemInfo("Application", "LogiFrieght");
             report.setSystemInfo("Environment", "QA");
-            report.setSystemInfo("User", System.getProperty("user.name") + " - P.Rakesh");
+            report.setSystemInfo("User", System.getProperty("user.name") + " " + PropertiesFileReader.getProperty("email.username"));
         }
     }
 

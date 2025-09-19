@@ -103,6 +103,9 @@ public class PlannerLanePageObjects {
     @FindBy(xpath="//div[@class='modal-footer']//button[text()='Close']")
     public WebElement popUpcloseElement;
 
+    @FindBy(xpath = "//a[contains(text(), 'ASOB_CK01_TRAILER_OB New')]")
+    public WebElement laneName;
+
     
 
     public void clickOnPlannerButton() {
@@ -140,6 +143,11 @@ public class PlannerLanePageObjects {
         Thread.sleep(4000);
         CommonUtils.selectDropDownbySerchingwithSomeINputText(driver, origindropDownElement, originInputFiled, originOptions, origin);
         logger.info("Selected Origin: " + origin);
+    }
+    public void selectLane(String lane) throws InterruptedException{
+        Thread.sleep(2000);
+        wait.until(ExpectedConditions.elementToBeClickable(laneName)).click();
+        logger.info("Selected Lane: " + lane);
     }
 
     public void searchForLrandCreateTripInPlannerLane(String lrNumber) throws InterruptedException {

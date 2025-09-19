@@ -251,8 +251,9 @@ public class OutBoundConsignmentCreationToDeliveryTest extends BaseTest {
         recorddeliverypage = new RecordDeliveryPage(driver,logger);
   	   dashboardpage=new DashBoardPage(driver, logger);
 
-        Thread.sleep(8000);
-        test.log(Status.INFO, "<b><span style='color:green;'>Starting OutBound_recordDeliveryTest</span></b>");
+       Thread.sleep(18000);
+       test.log(Status.INFO, "<b><span style='color:green;'>Starting OutBound_recordDeliveryTest</span></b>");
+       driver.navigate().refresh();
 
         recorddeliverypage.clickOnRecordDeliveryButton();
         ExtentTestManager.getTest().log(Status.INFO, "Clicked on Record Delivery button");

@@ -84,7 +84,7 @@ public class CommonUtils {
 		}
 	}
 
-	// used for Consignor and Consignee Selection, RequesrType
+	// used for Consignor and Consignee Selection, RequestType
 
 	public static void selectDropDownbySerchingwithSomeINputText(WebDriver driver, WebElement dropdownTrigger,
 			WebElement searchInput, List<WebElement> dropdownOptions, String shipperName) {

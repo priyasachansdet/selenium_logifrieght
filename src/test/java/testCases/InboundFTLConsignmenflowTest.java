@@ -259,7 +259,9 @@ public class InboundFTLConsignmenflowTest extends BaseTest{
 	     	   
 	     	   recorddeliverypage = new RecordDeliveryPage(driver,logger);
 	     	   dashboardpage=new DashBoardPage(driver, logger);
-	            Thread.sleep(8000);
+			   Thread.sleep(20000);
+			   driver.navigate().refresh();
+			   Thread.sleep(5000);
 
 	            recorddeliverypage.clickOnRecordDeliveryButton();
 	            ExtentTestManager.getTest().log(Status.INFO, "Clicked on Record Delivery button");
