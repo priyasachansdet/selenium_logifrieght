@@ -575,16 +575,27 @@ public class CommonUtils  {
 		}
 
 	// wantedly Refresh o page use This method 
-	 public static void refreshPageNTimes(WebDriver driver, int refreshLimit) {
-		    for (int i = 0; i < refreshLimit; i++) {
+	  public static void refreshUntilElementHasText(WebDriver driver) {
+		    while (true) {
+		        try {
+		            WebElement element = driver.findElement(By.xpath("(//table//tr//td[5])[1]"));
+		            String text = element.getText().trim();
+		            if (!text.isEmpty() && text.equalsIgnoreCase("Completed")) {
+		                System.out.println("✅ Element text found: " + text);
+		                break;
+		            }
+		        } catch (Exception e) {
+		            // Ignore and try again
+		        }
+
 		        driver.navigate().refresh();
 		        try {
-		            Thread.sleep(1000); // Optional: wait 1 sec between refreshes
+		            Thread.sleep(1000); // Wait 1 second between refreshes
 		        } catch (InterruptedException e) {
 		            e.printStackTrace();
 		        }
 		    }
-		}
+	
 	 
 	 //Scroll the page using below methods
 	 public static void scrollToTop(WebDriver driver) {
@@ -675,8 +686,22 @@ public class CommonUtils  {
 		    public String getAlertText(WebDriver driver) {
 		            return driver.switchTo().alert().getText();
 		        } 
-		    }
-
+		    
+	 public static boolean clickElementByTextMatch(List<WebElement> elements, String expectedText) {
+	        for (WebElement element : elements) {
+	            if (element != null) {
+	                String actualText = element.getText().trim();
+	                if (actualText.equalsIgnoreCase(expectedText.trim())) {
+	                    element.click();
+	                    System.out.println("Clicked on element with text: " + actualText);
+	                    return true;
+	                }
+	            }
+	        }
+	        System.out.println("No element found with text: " + expectedText);
+	        return false;
+	    }
+}
 		    
 		 
 

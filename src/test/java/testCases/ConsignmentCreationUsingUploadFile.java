@@ -42,7 +42,7 @@ public class ConsignmentCreationUsingUploadFile extends BaseTest {
 	System.out.println(Intialstatus);
 	Thread.sleep(5000);
 	if(!Intialstatus.equals("Completed")) {
-		CommonUtils.refreshPageNTimes(driver, 3);
+		CommonUtils.refreshUntilElementHasText(driver);
 	}
 	String status = uploadpage.getCompletedStatus();
 	Assert.assertEquals(status, "Completed", "Status mismatch");

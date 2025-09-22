@@ -263,8 +263,10 @@ public class ExcelUtils {
 	                int physicalRows = sheet.getPhysicalNumberOfRows();
 	                System.out.println("Total physical rows in sheet " + sheet.getSheetName() + ": " + physicalRows);
 
-	                long baseNumber = 1001003200L; // starting number
-	                long counter = 0L;
+	                Random random = new Random();
+
+	                long baseNumber = 100000 + random.nextInt(900000); 
+	                long counter = random.nextInt(10); 
 
 	                for (int i = 1; i < physicalRows; i++) {
 	                    Row row = sheet.getRow(i);

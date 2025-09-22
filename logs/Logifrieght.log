@@ -1,180 +1,20 @@
-2025-09-16 12:22:04 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - chrome browser launched.
-2025-09-16 12:22:11 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Application URL launched: https://logifreight.mllqa.com/
-2025-09-16 12:22:11 [main] INFO  pageobjects.LoginPage - Starting login process...
-2025-09-16 12:22:11 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
-2025-09-16 12:22:12 [main] INFO  pageobjects.LoginPage - Entering password.
-2025-09-16 12:22:12 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2025-09-16 12:22:12 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
-2025-09-16 12:23:10 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2025-09-16 12:23:10 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2025-09-16 12:23:11 [main] INFO  pageobjects.LoginPage - Login process completed.
-2025-09-16 12:23:20 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicked on Upload File icon
-2025-09-16 12:23:20 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Selecting transaction: Create Consignment
-2025-09-16 12:23:20 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2025-09-16 12:23:21 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Uploading file: uploadFiles/ASOB_CREATE CONSIGNMENT 9 7.xlsx
-2025-09-16 12:23:21 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicking Upload button.
-2025-09-16 12:23:22 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicking Status button.
-2025-09-16 12:23:46 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Completed status is: Completed
-2025-09-16 12:23:51 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Completed status is: Completed
-2025-09-16 12:23:51 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - No error file found. Upload successful.
-2025-09-16 12:23:51 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Browser closed.
-2025-09-16 12:58:58 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - chrome browser launched.
-2025-09-16 12:59:07 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Application URL launched: https://logifreight.mllqa.com/
-2025-09-16 12:59:07 [main] INFO  pageobjects.LoginPage - Starting login process...
-2025-09-16 12:59:07 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
-2025-09-16 12:59:07 [main] INFO  pageobjects.LoginPage - Entering password.
-2025-09-16 12:59:08 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2025-09-16 12:59:08 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
-2025-09-16 13:00:12 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2025-09-16 13:00:12 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2025-09-16 13:00:12 [main] INFO  pageobjects.LoginPage - Login process completed.
-2025-09-16 13:00:26 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicked on Upload File icon
-2025-09-16 13:00:26 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Selecting transaction: Create Consignment
-2025-09-16 13:00:26 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2025-09-16 13:00:27 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Uploading file: uploadFiles/ASOB_CREATE CONSIGNMENT 9 7.xlsx
-2025-09-16 13:00:27 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicking Upload button.
-2025-09-16 13:00:28 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicking Status button.
-2025-09-16 13:00:28 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Completed status is: Processing
-2025-09-16 13:00:40 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Completed status is: Completed
-2025-09-16 13:00:40 [main] WARN  testCases.ConsignmentCreationUsingUploadFile - Error file found. Upload not successful.
-2025-09-16 13:00:41 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicked on Error File link.
-2025-09-16 13:00:41 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Browser closed.
-2025-09-16 13:05:17 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - chrome browser launched.
-2025-09-16 13:05:27 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Application URL launched: https://logifreight.mllqa.com/
-2025-09-16 13:05:27 [main] INFO  pageobjects.LoginPage - Starting login process...
-2025-09-16 13:05:27 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
-2025-09-16 13:05:28 [main] INFO  pageobjects.LoginPage - Entering password.
-2025-09-16 13:05:28 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2025-09-16 13:05:29 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
-2025-09-16 13:06:27 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2025-09-16 13:06:27 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2025-09-16 13:06:27 [main] INFO  pageobjects.LoginPage - Login process completed.
-2025-09-16 13:06:42 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicked on Upload File icon
-2025-09-16 13:06:42 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Selecting transaction: Create Consignment
-2025-09-16 13:06:43 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2025-09-16 13:06:46 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Uploading file: uploadFiles/ASOB_CREATE CONSIGNMENT 9 7.xlsx
-2025-09-16 13:06:46 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicking Upload button.
-2025-09-16 13:06:48 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicking Status button.
-2025-09-16 13:06:50 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Completed status is: Processing
-2025-09-16 13:07:02 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Completed status is: Completed
-2025-09-16 13:07:02 [main] WARN  testCases.ConsignmentCreationUsingUploadFile - Error file found. Upload not successful.
-2025-09-16 13:07:04 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicked on Error File link.
-2025-09-16 13:07:04 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Browser closed.
-2025-09-16 13:16:11 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - chrome browser launched.
-2025-09-16 13:16:20 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Application URL launched: https://logifreight.mllqa.com/
-2025-09-16 13:16:20 [main] INFO  pageobjects.LoginPage - Starting login process...
-2025-09-16 13:16:20 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
-2025-09-16 13:16:21 [main] INFO  pageobjects.LoginPage - Entering password.
-2025-09-16 13:16:21 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2025-09-16 13:16:22 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
-2025-09-16 13:17:21 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2025-09-16 13:17:21 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2025-09-16 13:17:22 [main] INFO  pageobjects.LoginPage - Login process completed.
-2025-09-16 13:17:37 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicked on Upload File icon
-2025-09-16 13:17:37 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Selecting transaction: Create Consignment
-2025-09-16 13:17:38 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2025-09-16 13:17:40 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Uploading file: uploadFiles/ASOB_CREATE CONSIGNMENT 9 7.xlsx
-2025-09-16 13:17:40 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicking Upload button.
-2025-09-16 13:17:42 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicking Status button.
-2025-09-16 13:17:43 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Completed status is: Processing
-2025-09-16 13:17:54 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Completed status is: Completed
-2025-09-16 13:17:54 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - No error file found. Upload successful.
-2025-09-16 13:17:54 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Browser closed.
-2025-09-16 13:35:47 [main] INFO  testCases.FileUploadForMllConsignmentCreation - chrome browser launched.
-2025-09-16 13:35:56 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Application URL launched: https://logifreight.mllqa.com/
-2025-09-16 13:35:56 [main] INFO  pageobjects.LoginPage - Starting login process...
-2025-09-16 13:35:56 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
-2025-09-16 13:35:57 [main] INFO  pageobjects.LoginPage - Entering password.
-2025-09-16 13:35:57 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2025-09-16 13:35:58 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
-2025-09-16 13:37:37 [main] INFO  testCases.FileUploadForMllConsignmentCreation - chrome browser launched.
-2025-09-16 13:37:39 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Browser closed.
-2025-09-16 13:37:41 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Application URL launched: https://logifreight.mllqa.com/
-2025-09-16 13:37:41 [main] INFO  pageobjects.LoginPage - Starting login process...
-2025-09-16 13:37:41 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
-2025-09-16 13:37:42 [main] INFO  pageobjects.LoginPage - Entering password.
-2025-09-16 13:37:42 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2025-09-16 13:37:43 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
-2025-09-16 13:38:31 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2025-09-16 13:38:31 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2025-09-16 13:38:32 [main] INFO  pageobjects.LoginPage - Login process completed.
-2025-09-16 13:38:47 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicked on Upload File icon
-2025-09-16 13:38:47 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Selecting transaction: Create Consignment
-2025-09-16 13:38:49 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Selecting shipper: PFIZER LTD(PFIZER LTD)
-2025-09-16 13:38:51 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Uploading file: uploadFiles/PFIZER LTD_Create_Consignment MLL 1.xlsx   
-2025-09-16 13:38:52 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicking Upload button.
-2025-09-16 13:38:53 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicking Status button.
-2025-09-16 13:38:54 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Completed status is: Completed
-2025-09-16 13:38:59 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Completed status is: Completed
-2025-09-16 13:38:59 [main] INFO  testCases.FileUploadForMllConsignmentCreation - No error file found. Upload successful.
-2025-09-16 13:38:59 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Browser closed.
-2025-09-16 13:40:55 [main] INFO  testCases.FileUploadForMllConsignmentCreation - chrome browser launched.
-2025-09-16 13:41:03 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Application URL launched: https://logifreight.mllqa.com/
-2025-09-16 13:41:03 [main] INFO  pageobjects.LoginPage - Starting login process...
-2025-09-16 13:41:03 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
-2025-09-16 13:41:04 [main] INFO  pageobjects.LoginPage - Entering password.
-2025-09-16 13:41:04 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2025-09-16 13:41:05 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
-2025-09-16 13:42:54 [main] INFO  testCases.FileUploadForMllConsignmentCreation - chrome browser launched.
-2025-09-16 13:42:57 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Application URL launched: https://logifreight.mllqa.com/
-2025-09-16 13:42:57 [main] INFO  pageobjects.LoginPage - Starting login process...
-2025-09-16 13:42:57 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
-2025-09-16 13:42:58 [main] INFO  pageobjects.LoginPage - Entering password.
-2025-09-16 13:42:58 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2025-09-16 13:42:59 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
-2025-09-16 13:44:04 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2025-09-16 13:44:04 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2025-09-16 13:44:04 [main] INFO  pageobjects.LoginPage - Login process completed.
-2025-09-16 13:44:21 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Switched company to: MAHINDRA LOGISTICS LTD
-2025-09-16 13:44:23 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicked on Upload File icon
-2025-09-16 13:44:23 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Selecting transaction: Create Consignment
-2025-09-16 13:44:24 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Selecting shipper: PFIZER LTD(PFIZER LTD)
-2025-09-16 13:44:26 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Uploading file: uploadFiles/PFIZER LTD_Create_Consignment MLL 1.xlsx   
-2025-09-16 13:44:27 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicking Upload button.
-2025-09-16 13:44:29 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicking Status button.
-2025-09-16 13:44:30 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Completed status is: Processing
-2025-09-16 13:44:39 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Completed status is: Completed
-2025-09-16 13:44:39 [main] INFO  testCases.FileUploadForMllConsignmentCreation - No error file found. Upload successful.
-2025-09-16 13:44:39 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Browser closed.
-2025-09-16 14:35:00 [main] INFO  testCases.FileUploadForMllConsignmentCreation - chrome browser launched.
-2025-09-16 14:35:11 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Application URL launched: https://logifreight.mllqa.com/
-2025-09-16 14:35:11 [main] INFO  pageobjects.LoginPage - Starting login process...
-2025-09-16 14:35:11 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
-2025-09-16 14:35:12 [main] INFO  pageobjects.LoginPage - Entering password.
-2025-09-16 14:35:12 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2025-09-16 14:35:13 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
-2025-09-16 14:36:06 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2025-09-16 14:36:06 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2025-09-16 14:36:07 [main] INFO  pageobjects.LoginPage - Login process completed.
-2025-09-16 14:36:20 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Switched company to: MAHINDRA LOGISTICS LTD
-2025-09-16 14:36:23 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicked on Upload File icon
-2025-09-16 14:36:23 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Selecting transaction: Create Consignment
-2025-09-16 14:36:23 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Selecting shipper: PFIZER LTD(PFIZER LTD)
-2025-09-16 14:36:26 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Uploading file: uploadFiles/PFIZER LTD_Create_Consignment MLL 1.xlsx   
-2025-09-16 14:36:27 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicking Upload button.
-2025-09-16 14:36:29 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicking Status button.
-2025-09-16 14:36:29 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Completed status is: Processing
-2025-09-16 14:36:41 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Completed status is: Completed
-2025-09-16 14:36:41 [main] INFO  testCases.FileUploadForMllConsignmentCreation - No error file found. Upload successful.
-2025-09-16 14:36:41 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Browser closed.
-2025-09-16 14:43:40 [main] INFO  testCases.FileUploadForMllConsignmentCreation - chrome browser launched.
-2025-09-16 14:43:50 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Application URL launched: https://logifreight.mllqa.com/
-2025-09-16 14:43:50 [main] INFO  pageobjects.LoginPage - Starting login process...
-2025-09-16 14:43:50 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
-2025-09-16 14:43:51 [main] INFO  pageobjects.LoginPage - Entering password.
-2025-09-16 14:43:51 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2025-09-16 14:43:52 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
-2025-09-16 14:44:45 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2025-09-16 14:44:45 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2025-09-16 14:44:46 [main] INFO  pageobjects.LoginPage - Login process completed.
-2025-09-16 14:45:03 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Switched company to: MAHINDRA LOGISTICS LTD
-2025-09-16 14:45:07 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicked on Upload File icon
-2025-09-16 14:45:07 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Selecting transaction: Create Consignment
-2025-09-16 14:45:08 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Selecting shipper: PFIZER LTD(PFIZER LTD)
-2025-09-16 14:45:11 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Uploading file: uploadFiles/PFIZER LTD_Create_Consignment MLL 1.xlsx   
-2025-09-16 14:45:12 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicking Upload button.
-2025-09-16 14:45:14 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Clicking Status button.
-2025-09-16 14:45:16 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Completed status is: Processing
-2025-09-16 14:45:26 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Completed status is: Completed
-2025-09-16 14:45:27 [main] INFO  testCases.FileUploadForMllConsignmentCreation - No error file found. Upload successful.
-2025-09-16 14:45:27 [main] INFO  testCases.FileUploadForMllConsignmentCreation - Browser closed.
+2025-09-18 12:28:18 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - chrome browser launched.
+2025-09-18 12:28:26 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Application URL launched: https://logifreight.mllqa.com/
+2025-09-18 12:28:26 [main] INFO  pageobjects.LoginPage - Starting login process...
+2025-09-18 12:28:26 [main] INFO  pageobjects.LoginPage - Entering username: 29005389@mahindralogistics.com
+2025-09-18 12:28:27 [main] INFO  pageobjects.LoginPage - Entering password.
+2025-09-18 12:28:27 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2025-09-18 12:28:28 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29005389@mahindralogistics.com
+2025-09-18 12:29:21 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2025-09-18 12:29:21 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2025-09-18 12:29:21 [main] INFO  pageobjects.LoginPage - Login process completed.
+2025-09-18 12:29:37 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicked on Upload File icon
+2025-09-18 12:29:37 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Selecting transaction: Create Consignment
+2025-09-18 12:29:38 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2025-09-18 12:29:40 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Uploading file: uploadFiles/ASOB_CREATE CONSIGNMENT 9 7.xlsx
+2025-09-18 12:29:40 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicking Upload button.
+2025-09-18 12:29:41 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Clicking Status button.
+2025-09-18 12:29:42 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Completed status is: Processing
+2025-09-18 12:29:53 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Completed status is: Completed
+2025-09-18 12:29:53 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - No error file found. Upload successful.
+2025-09-18 12:29:53 [main] INFO  testCases.ConsignmentCreationUsingUploadFile - Browser closed.
