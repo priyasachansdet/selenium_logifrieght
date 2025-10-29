@@ -70,8 +70,8 @@ public class LoginPage {
 	private WebElement checkBox;
 	
 //	 @FindBy(xpath="//div[@id='threeColumnRollupContainer']")
-	@FindBy(xpath = "//div[@data-folder-name='noreply']//span[text()='NoReply']")
-	 private WebElement otherEmails;
+@FindBy(xpath="//div[@data-folder-name='logipace' and @role='treeitem' ]//span[text()='logipace']")
+private WebElement otherEmails;
 	
     @FindBy(xpath = "//div[@aria-label='Message list']//*[contains(@aria-label,'Unread ')]")
     private List<WebElement> unreadEmails;  

@@ -58,8 +58,14 @@ WebElement LogoutButton;
 
 @FindBy(xpath="//img[@original-title='Edit Charges']//parent::a")
 WebElement editChargesButton;
+    @FindBy(xpath="//div[@id='shipx-menu']/ul[1]/li[1]/a[1]")
+    WebElement homeMenu;
 
-
+    public void clickOnHomeMenu() {
+        wait.until(ExpectedConditions.elementToBeClickable(homeMenu));
+        homeMenu.click();
+        logger.info("Clicked on Home Menu");
+    }
 
 public void clickOnbookings() {
     wait.until(ExpectedConditions.elementToBeClickable(bookingsPageElement));

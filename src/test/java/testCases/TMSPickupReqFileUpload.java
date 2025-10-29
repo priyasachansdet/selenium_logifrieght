@@ -26,7 +26,7 @@ public class TMSPickupReqFileUpload extends BaseTest {
     public void uploadFileTest(Map<String, String> data) throws IOException, InterruptedException {
         dashboardpage=new DashBoardPage(driver,logger);
         dashboardpage.switchCompany(PropertiesFileReader.getProperty("outbound"));
-        ExtentTestManager.getTest().log(Status.INFO, "Switched company to: " + PropertiesFileReader.getProperty("outbound"));
+       // ExtentTestManager.getTest().log(Status.INFO, "Switched company to: " + PropertiesFileReader.getProperty("outbound"));
         Thread.sleep(4000);
         uploadpage=new UploadPage(driver, logger);
         dashboardpage.clickOnuploadFileIcon();

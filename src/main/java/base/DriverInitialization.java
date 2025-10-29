@@ -11,13 +11,13 @@ import configproperties.PropertiesFileReader;
 import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class DriverInitialization {
-	
+
 
 	//ThreadLocal<WebDriver> to avoid conflicts during parallel test execution And Cross BrowserExecution.
 	// For Avoiding Synchronization issues.
-	
+
 	 private static ThreadLocal<WebDriver> threadDriver = new ThreadLocal<>();
-	    
+
 	    public static WebDriver getDriver() {
 	        if (threadDriver.get() == null) {
 	            String browser = System.getProperty("browser");
@@ -26,10 +26,11 @@ public class DriverInitialization {
 	            }
 	            boolean headless = Boolean.parseBoolean(System.getProperty("headless",PropertiesFileReader.getProperty("headless")));
 
-	            switch (browser.toLowerCase()) {//.driverVersion("138.0.7204.168")
+	            switch (browser.toLowerCase()) {//.driverVersion("141.0.7390.123")
 	                case "chrome":
-                   	WebDriverManager.chromedriver().setup();
-	                    ChromeOptions chromeOptions = new ChromeOptions();
+						WebDriverManager.chromedriver().driverVersion("141.0.7390.123").setup();
+
+						ChromeOptions chromeOptions = new ChromeOptions();
 	                    if (headless) {
 	                        chromeOptions.addArguments("--headless","--window-size=1920,1080");
 	                    }

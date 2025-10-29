@@ -551,6 +551,9 @@ public class CommonUtils {
 	        int randomNumber = random.nextInt(1000); // 0 to 999
 	        return String.format("TestRak%03d", randomNumber);
 	    }
+	public static String extractNumbers(String text) {
+		return text.replaceAll("[^0-9]", "");
+	}
 	
     // Page Refresh Method
 	 public static boolean waitForDispatchText(By locator, String expectedText, int maxAttempts) throws InterruptedException {

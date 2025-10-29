@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Random;
 
+import configproperties.PropertiesFileReader;
 import org.apache.poi.ss.usermodel.Cell;
 import org.apache.poi.ss.usermodel.CellType;
 import org.apache.poi.ss.usermodel.Row;
@@ -227,13 +228,74 @@ public class ExcelUtils {
 	    private interface Generator {
 	        String generate();
 	    }
-	
-	
-	
-	
-	
-	
-	
+
+	public static void updateConsignmentNumber(String consignmentValue) {
+		String filePath = PropertiesFileReader.getProperty("upload.consignments.assign.invoice.file.path");
+		String sheetName = "Sheet1";
+		String columnName = "Consignment Number";
+
+		try (FileInputStream fis = new FileInputStream(filePath);
+			 XSSFWorkbook workbook = new XSSFWorkbook(fis)) {
+
+			Sheet sheet = workbook.getSheet(sheetName);
+			if (sheet == null) {
+				System.out.println("❌ Sheet not found: " + sheetName);
+				return;
+			}
+
+			Row headerRow = sheet.getRow(0);
+			if (headerRow == null) {
+				System.out.println("❌ Header row missing!");
+				return;
+			}
+
+			// 🔍 Find column index for "Consignment Number"
+			int columnIndex = -1;
+			for (Cell cell : headerRow) {
+				if (cell.getStringCellValue().trim().equalsIgnoreCase(columnName)) {
+					columnIndex = cell.getColumnIndex();
+					break;
+				}
+			}
+
+			if (columnIndex == -1) {
+				System.out.println("❌ Column not found: " + columnName);
+				return;
+			}
+
+			// ✅ Always overwrite the same data row (e.g., row 1 — right below header)
+			int targetRowIndex = 1;
+			Row targetRow = sheet.getRow(targetRowIndex);
+			if (targetRow == null) {
+				targetRow = sheet.createRow(targetRowIndex);
+			}
+
+			Cell targetCell = targetRow.getCell(columnIndex);
+			if (targetCell == null) {
+				targetCell = targetRow.createCell(columnIndex, CellType.STRING);
+			}
+
+			targetCell.setCellValue(consignmentValue);
+
+			// ✅ Save changes
+			try (FileOutputStream fos = new FileOutputStream(filePath)) {
+				workbook.write(fos);
+			}
+
+			System.out.println("✅ Consignment Number updated successfully (same row overwrite): " + consignmentValue);
+
+		} catch (Exception e) {
+			e.printStackTrace();
+			System.out.println(" Error updating Consignment Number: " + e.getMessage());
+		}
+	}
+
 }
+
+
+
+
+
+
 	
 
