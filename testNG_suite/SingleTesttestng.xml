@@ -11,7 +11,7 @@
       <!--      <class name="testCases.OutBoundConsignmentCreationToDeliveryTest"/>-->
       <!--      <class name="testCases.ConsignmentCreationUsingUploadFile"/>-->
 <!--            <class name="testCases.TMSOutBoundFileUpload"/>-->
-            <class name="testCases.AssignInvoiceFileUploadFile"/>
+            <class name="testCases.TMSAssignInvoiceFileUploadTest_TestCase"/>
       <!--      <class name="testCases.InboundFTLConsignmenflowTest"/>-->
 <!--      <class name="testCases.OutBoundConsignmentCreationToDeliveryTest"/>-->
     </classes>
