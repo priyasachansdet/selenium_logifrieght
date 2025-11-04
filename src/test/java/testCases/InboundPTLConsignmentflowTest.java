@@ -153,8 +153,10 @@ public class InboundPTLConsignmentflowTest extends BaseTest{
 	        trippage = new TripPage(driver,logger);
 
 	       // PTLPlannerData
+		  dashboardpage.clickOnbookings();
+		  ExtentTestManager.getTest().log(Status.INFO, "Clicked on Bookings");
 
-	        plannerpage.clickOnPlannerButton();
+		plannerpage.clickOnPlannerButton();
 	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Planner button");
 
 	        plannerpage.selectDeliveryLane();

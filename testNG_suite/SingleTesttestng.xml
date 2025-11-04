@@ -3,7 +3,7 @@
 <suite name="Suite">
 
 <listeners>
-    <listener class-name="utils.ExtentReportManager"></listener>
+    <listener class-name="utils.ExtentReportManager"/>
 </listeners>
 
   <test thread-count="5" name="Test">
@@ -11,7 +11,7 @@
       <!--      <class name="testCases.OutBoundConsignmentCreationToDeliveryTest"/>-->
       <!--      <class name="testCases.ConsignmentCreationUsingUploadFile"/>-->
 <!--            <class name="testCases.TMSOutBoundFileUpload"/>-->
-            <class name="testCases.TMSPickupReqFileUpload"/>
+            <class name="testCases.AssignInvoiceFileUploadFile"/>
       <!--      <class name="testCases.InboundFTLConsignmenflowTest"/>-->
 <!--      <class name="testCases.OutBoundConsignmentCreationToDeliveryTest"/>-->
     </classes>
