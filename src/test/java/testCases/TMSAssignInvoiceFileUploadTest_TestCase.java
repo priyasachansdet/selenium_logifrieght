@@ -3,7 +3,7 @@ package testCases;
 import java.io.File;
 import java.time.Duration;
 import java.util.Map;
-
+import org.testng.annotations.Test;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.Listeners;
@@ -78,6 +78,11 @@ public class TMSAssignInvoiceFileUploadTest_TestCase extends BaseTest {
         consignmentpage.selectRequestedBy(data.get("RequestBy"));
         ExtentTestManager.getTest().log(Status.INFO, "Selected Requested By: " + data.get("RequestBy"));
         Assert.assertNotNull(data.get("RequestBy"), "Requested By field is null.");
+//        invoiceNumber = CommonUtils.generateSixDigitNumber();
+//        consignmentpage.enterInvoiceInput(invoiceNumber);
+//        ExtentTestManager.getTest().log(Status.INFO, "Entered Invoice Number: <b><span style='color:green;'>" + invoiceNumber + "</span></b>");
+
+        Thread.sleep(4000);
 
         // (Invoice step intentionally skipped — as per your request)
         ExtentTestManager.getTest().log(Status.INFO, "<b><span style='color:orange;'>Skipped entering Invoice Number</span></b>");
@@ -159,7 +164,7 @@ public class TMSAssignInvoiceFileUploadTest_TestCase extends BaseTest {
         Thread.sleep(3000);
 
         // ✅ Generate new invoice number
-        String invoiceNumber = String.valueOf(CommonUtils.generateSixDigitNumber());
+        String invoiceNumber = "INV" + CommonUtils.generateSixDigitNumber();
         ExtentTestManager.getTest().log(Status.INFO,
                 "Generated Invoice Number: <b><span style='color:green;'>" + invoiceNumber + "</span></b>");
 

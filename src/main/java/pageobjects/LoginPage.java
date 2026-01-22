@@ -74,12 +74,12 @@ public class LoginPage {
 private WebElement otherEmails;
 	
     @FindBy(xpath = "//div[@aria-label='Message list']//*[contains(@aria-label,'Unread ')]")
-    private List<WebElement> unreadEmails;  
+    private List<WebElement> unreadEmails;
 
-    @FindBy(xpath = "//div[@id='UniqueMessageBody_2']")
-    private WebElement emailBody;   
-    
-    @FindBy(xpath="//button[@id='loginOtpButton' and @type='submit']")
+	@FindBy(xpath = "//div[contains(@id, 'UniqueMessageBody')]")
+	private WebElement emailBody;
+
+	@FindBy(xpath="//button[@id='loginOtpButton' and @type='submit']")
    	private WebElement otpsubmitandverifyBtn; 
     
     

@@ -7,6 +7,7 @@ import org.testng.annotations.Parameters;
 
 import configproperties.PropertiesFileReader;
 import pageobjects.LoginPage;
+import pageobjects.LoginPage2;
 
 import java.time.Duration;
 
