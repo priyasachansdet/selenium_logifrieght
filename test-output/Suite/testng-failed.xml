@@ -6,17 +6,14 @@
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="testCases.OutBoundConsignmentCreationTest">
+      <class name="testCases.InboundFTLConsignmenflowTest100times">
         <methods>
           <include name="setup"/>
-          <include name="teardown"/>
-          <include name="createChallanForTheTripTest"/>
-          <include name="recordDeliveryTest"/>
-          <include name="plannerLaneSelectionTest"/>
-          <include name="LoginINtoApplicationAndCreateConsignmentTest"/>
-          <include name="dispatchTripTest"/>
+          <include name="closeBrowser"/>
+          <include name="fullFTLFlow" invocation-numbers="0"/>
+          <include name="beforeClass"/>
         </methods>
-      </class> <!-- testCases.OutBoundConsignmentCreationTest -->
+      </class> <!-- testCases.InboundFTLConsignmenflowTest100times -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

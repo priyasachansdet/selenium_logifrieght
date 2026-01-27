@@ -105,6 +105,7 @@ public class TripPage {
 	}
 
 	public void clickOntheChallan() {
+		
 	      driver.findElement(By.xpath("//img[@alt='Create Challan']")).click();
 		  logger.info("Clicked on Create Challan icon");
 

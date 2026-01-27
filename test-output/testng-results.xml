@@ -1,32 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-18T12:27:55 IST" name="Default suite" finished-at="2025-09-18T12:29:53 IST" duration-ms="118241">
+  <suite started-at="2026-01-27T20:07:03 IST" name="Default suite" finished-at="2026-01-27T20:14:07 IST" duration-ms="424935">
     <groups>
     </groups>
-    <test started-at="2025-09-18T12:27:55 IST" name="Default test" finished-at="2025-09-18T12:29:53 IST" duration-ms="118241">
-      <class name="testCases.ConsignmentCreationUsingUploadFile">
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.ConsignmentCreationUsingUploadFile@7dcf94f8]" started-at="2025-09-18T12:27:55 IST" name="setup" finished-at="2025-09-18T12:29:31 IST" duration-ms="96153" status="PASS">
+    <test started-at="2026-01-27T20:07:03 IST" name="Default test" finished-at="2026-01-27T20:14:07 IST" duration-ms="424935">
+      <class name="testCases.InboundFTLConsignmenflowTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.InboundFTLConsignmenflowTest@179ece50]" started-at="2026-01-27T20:07:03 IST" name="setup" finished-at="2026-01-27T20:08:03 IST" duration-ms="60485" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="uploadFileTest(java.util.Map)[pri:0, instance:testCases.ConsignmentCreationUsingUploadFile@7dcf94f8]" started-at="2025-09-18T12:29:34 IST" name="uploadFileTest" data-provider="AsobCCusingufData" finished-at="2025-09-18T12:29:53 IST" duration-ms="19131" status="PASS">
+        <test-method signature="LoginAndConsignmentCreation(java.util.Map)[pri:0, instance:testCases.InboundFTLConsignmenflowTest@179ece50]" started-at="2026-01-27T20:08:04 IST" name="LoginAndConsignmentCreation" data-provider="IBFTLconsignmentData" finished-at="2026-01-27T20:09:52 IST" duration-ms="107733" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{Transaction=Create Consignment, shipper=AUTO SECTOR OUTBOUND(ASOB)}]]>
+                <![CDATA[{ConsignmentType=INBOUND, RequestBy=IUTN(IUTN), ConsigneeFacility=IUTN-F005(F005-IUTN): IUTN-F005(RUDRAPUR_F005), Rudrapur, Uttarakhand, ConsignorFacility=IUTN(IUTN): FES - JAIPUR(F007), Jaipur, Rajasthan, Vehicle=Pickup_1.2MT_6FT, service=FTL-Normal, Description=0003AAW00610N: OWNERS MANUAL XUV500 MT TECH PACK, Reference=TestR123}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- uploadFileTest -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.ConsignmentCreationUsingUploadFile@7dcf94f8]" started-at="2025-09-18T12:29:53 IST" name="teardown" finished-at="2025-09-18T12:29:53 IST" duration-ms="16" status="PASS">
+        </test-method> <!-- LoginAndConsignmentCreation -->
+        <test-method signature="createTripInPlannerLaneTest(java.util.Map)[pri:0, instance:testCases.InboundFTLConsignmenflowTest@179ece50]" started-at="2026-01-27T20:09:52 IST" name="createTripInPlannerLaneTest" data-provider="FTLPlannerData" finished-at="2026-01-27T20:10:47 IST" duration-ms="54615" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{shipper=IUTN(IUTN)}]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- teardown -->
-      </class> <!-- testCases.ConsignmentCreationUsingUploadFile -->
+        </test-method> <!-- createTripInPlannerLaneTest -->
+        <test-method signature="createChallanForFTLtrip(java.util.Map)[pri:0, instance:testCases.InboundFTLConsignmenflowTest@179ece50]" started-at="2026-01-27T20:10:47 IST" name="createChallanForFTLtrip" data-provider="FTLChallanData" finished-at="2026-01-27T20:12:03 IST" depends-on-methods="testCases.InboundFTLConsignmenflowTest.createTripInPlannerLaneTest" duration-ms="75651" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{vehicleCategory=Pickup_1.2MT_6FT, Transporter=SHRI BALAJI ROADWAYS(100001745) (VARAGIRI/ 918422888809/ varagirianjaiah@gmail.com), vehicleNo=MH12MH2346, DriverNumber=919870383818}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createChallanForFTLtrip -->
+        <test-method signature="dispatchFTLTrip()[pri:0, instance:testCases.InboundFTLConsignmenflowTest@179ece50]" started-at="2026-01-27T20:12:03 IST" name="dispatchFTLTrip" finished-at="2026-01-27T20:13:22 IST" depends-on-methods="testCases.InboundFTLConsignmenflowTest.createChallanForFTLtrip" duration-ms="79657" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dispatchFTLTrip -->
+        <test-method signature="FTLRecordDeleiveryTest()[pri:0, instance:testCases.InboundFTLConsignmenflowTest@179ece50]" started-at="2026-01-27T20:13:22 IST" name="FTLRecordDeleiveryTest" finished-at="2026-01-27T20:13:56 IST" depends-on-methods="testCases.InboundFTLConsignmenflowTest.dispatchFTLTrip" duration-ms="33859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FTLRecordDeleiveryTest -->
+        <test-method is-config="true" signature="afterClass2()[pri:0, instance:testCases.InboundFTLConsignmenflowTest@179ece50]" started-at="2026-01-27T20:13:56 IST" name="afterClass2" finished-at="2026-01-27T20:14:07 IST" duration-ms="11425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass2 -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testCases.InboundFTLConsignmenflowTest@179ece50]" started-at="2026-01-27T20:14:08 IST" name="closeBrowser" finished-at="2026-01-27T20:14:08 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testCases.InboundFTLConsignmenflowTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

@@ -51,9 +51,10 @@ public class RecordDeliveryPage {
 	}
 	
 	
-	 public void updateDeliveryTimeByTwoMinutes() {
+	 public void updateDeliveryTimeByTwoMinutes() throws InterruptedException {
 	      
-		 String currentTime = driver.findElement(By.xpath("//input[@id='default_delivery_time']")).getAttribute("value");
+		 Thread.sleep(2000);
+		 String currentTime = driver.findElement(By.id("default_delivery_time")).getAttribute("value");
 		 String updatedTime = CommonUtils.addMinutesToTime(currentTime, 2);
 
 		 WebElement inputBox = driver.findElement(By.xpath("//input[@id='default_delivery_time']"));

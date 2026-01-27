@@ -73,21 +73,21 @@ public Object[][] getPickupRequestData() throws IOException{
 
 
 @DataProvider(name="IBFTLconsignmentData")
-public Object[][] getIbConsignmentData() throws IOException{
+public static Object[][] getIbConsignmentData() throws IOException{
 	
 	return ExcelUtils.getTestData(InBoundConsignmentDatapath, "IBFTLConsignmentData");
 
 }
 
 @DataProvider(name="FTLPlannerData")
-public Object[][] getFTLPlannerData() throws IOException{
+public static Object[][] getFTLPlannerData() throws IOException{
 	
 	return ExcelUtils.getTestData(InBoundConsignmentDatapath, "FTLPlannerData");
 
 }
 
 @DataProvider(name="FTLChallanData")
-public Object[][] getFTLChallanData() throws IOException{
+public static Object[][] getFTLChallanData() throws IOException{
 	
 	return ExcelUtils.getTestData(InBoundConsignmentDatapath, "FTLChallanData");
 

@@ -39,6 +39,9 @@ public class ExtentReportManager implements ITestListener, ISuiteListener {
         }
         return instance;
     }
+    
+    
+  
 
     @Override
     public void onStart(ISuite suite) {
@@ -169,4 +172,28 @@ public class ExtentReportManager implements ITestListener, ISuiteListener {
     public static String getReportFilePath() {
         return System.getProperty("user.dir") + File.separator + "TestExecutionReports" + File.separator + reportName;
     }
+    
+    
+    public ExtentReports getExtentReports() {
+        if (report == null) {
+            // initialize report same as onStart(ISuite)
+            String timestamp = new SimpleDateFormat("yyyy.MM.dd.HH.mm.ss").format(new Date());
+            reportName = "Logifrieght Test--" + timestamp + ".html";
+
+            String reportPath = System.getProperty("user.dir") + File.separator + "TestExecutionReports" + File.separator + reportName;
+            sparkReporter = new ExtentSparkReporter(reportPath);
+            sparkReporter.config().setDocumentTitle("Logifrieght Automation TestReport");
+            sparkReporter.config().setReportName("Logifrieght Automation TestReport");
+            sparkReporter.config().setTheme(Theme.STANDARD);
+
+            report = new ExtentReports();
+            report.attachReporter(sparkReporter);
+
+            report.setSystemInfo("Application", "LogiFrieght");
+            report.setSystemInfo("Environment", "QA");
+            report.setSystemInfo("User", System.getProperty("user.name") + " - P.Rakesh");
+        }
+        return report;
+    }
+
 }

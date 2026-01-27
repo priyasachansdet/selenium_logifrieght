@@ -22,6 +22,7 @@ import pageobjects.FTLchallanPage;
 import pageobjects.LRpage;
 import pageobjects.LrInvoicePage;
 import pageobjects.PlannerLanePageObjects;
+import pageobjects.PtlChallanPage;
 import pageobjects.RecordDeliveryPage;
 import pageobjects.TripPage;
 import utils.CommonUtils;
@@ -64,6 +65,7 @@ public class InboundPTLConsignment_ProvisionsAndInvoiceValidation extends BaseTe
     public String summaryBalanceRecivable;
     public String invoiceSubmittedStatus;
     public String billingLifeCyclevalue;
+    public PtlChallanPage ptlchallanpage;
     
     @Test(dataProvider = "IBPtlConsignmentData", dataProviderClass = DataProviderManager.class)
     public void LoginAndConsignmentCreation(Map<String, String> data) throws InterruptedException {
@@ -206,41 +208,59 @@ public class InboundPTLConsignment_ProvisionsAndInvoiceValidation extends BaseTe
 	public void createChallanForPTLtrip(Map<String, String> data) throws InterruptedException {
 		 trippage = new TripPage(driver,logger);
 	        ftlchallanPage = new FTLchallanPage(driver,logger);
-
+	        ptlchallanpage = new PtlChallanPage(driver,logger);
 	        driver.navigate().refresh();
 	        
-	        Thread.sleep(10000);
-
-	        trippage.clickOnEditVehicleCategory();
-	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Edit Vehicle Category");
-
-	        trippage.selectVechileCatogory(data.get("vehicleCategory"));
-	        ExtentTestManager.getTest().log(Status.INFO, "Selected Vehicle Category: " + data.get("vehicleCategory"));
-
 	        Thread.sleep(10000);
 
 	        trippage.clickOntheChallan();
 	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on the Challan");
 
 	        Thread.sleep(3000);
+	        ptlchallanpage.selectTransporter(data.get("Transporter"), data.get("ExpectedTransporter"));
+	        
+	        
+	        ptlchallanpage.enterVHCLr(CommonUtils.generateRandomSixDigitNumber());
+	        
+	        ptlchallanpage.clickOnSubmitButton();
+	        
+	        
+	        
+	        
+	        
+	        
+	        
+	        
+	        
+	        
+	        
+	        
+	        
+	        
+	        
 
-	        ftlchallanPage.selectTransporter(data.get("Transporter"));
-	        ExtentTestManager.getTest().log(Status.INFO, "Selected Transporter: " + data.get("Transporter"));
-
-	        Thread.sleep(3000);
-
-	        ftlchallanPage.enterVehicleNumber(CommonUtils.generateRandomVehicleNumber());
-	        ExtentTestManager.getTest().log(Status.INFO, "Entered Vehicle Number: " + data.get("vehicleNo"));
-
-	        Thread.sleep(6000);
-
-	        ftlchallanPage.selectDriverNumber(data.get("DriverNumber"));
-	        ExtentTestManager.getTest().log(Status.INFO, "Selected Driver Number: " + data.get("DriverNumber"));
-
-	        Thread.sleep(3000);
-
-	        ftlchallanPage.clickONSubmitButton();
-	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Submit Button");
+			/*
+			 * ftlchallanPage.selectTransporter(data.get("Transporter"));
+			 * ExtentTestManager.getTest().log(Status.INFO, "Selected Transporter: " +
+			 * data.get("Transporter"));
+			 * 
+			 * Thread.sleep(3000);
+			 * 
+			 * ftlchallanPage.enterVehicleNumber(CommonUtils.generateRandomVehicleNumber());
+			 * ExtentTestManager.getTest().log(Status.INFO, "Entered Vehicle Number: " +
+			 * data.get("vehicleNo"));
+			 * 
+			 * Thread.sleep(6000);
+			 * 
+			 * ftlchallanPage.selectDriverNumber(data.get("DriverNumber"));
+			 * ExtentTestManager.getTest().log(Status.INFO, "Selected Driver Number: " +
+			 * data.get("DriverNumber"));
+			 * 
+			 * Thread.sleep(3000);
+			 * 
+			 * ftlchallanPage.clickONSubmitButton();
+			 * ExtentTestManager.getTest().log(Status.INFO, "Clicked on Submit Button");
+			 */
 	}
 	
 	@Test(dependsOnMethods = "createChallanForPTLtrip")
@@ -285,7 +305,7 @@ public class InboundPTLConsignment_ProvisionsAndInvoiceValidation extends BaseTe
 	            driver.navigate().refresh();
 	            recorddeliverypage.clickOnRecordDeliveryButton();
 	            ExtentTestManager.getTest().log(Status.INFO, "Clicked on Record Delivery button");
-
+	            Thread.sleep(3000);
 	            recorddeliverypage.updateDeliveryTimeByTwoMinutes();
 	            ExtentTestManager.getTest().log(Status.INFO, "Updated delivery time by two minutes");
 
@@ -373,7 +393,7 @@ public class InboundPTLConsignment_ProvisionsAndInvoiceValidation extends BaseTe
              double expected = Double.parseDouble(TotalrecivableBalance.replaceAll("[^0-9.]", "").trim());
              double actual = Double.parseDouble(summaryBalanceRecivable.replaceAll("[^0-9.]", "").trim());
 
-
+ 
              ExtentTestManager.getTest().log(Status.INFO, "<span style='color:green;'>Expected Balance (from Edit Charges): " + expected + "</span>");
              ExtentTestManager.getTest().log(Status.INFO, "<span style='color:blue;'>Actual Balance (from Invoice Page): " + actual + "</span>");
 
@@ -388,7 +408,7 @@ public class InboundPTLConsignment_ProvisionsAndInvoiceValidation extends BaseTe
              if (billingLifeCyclevalue.contains("Monthly")) {
                  ExtentTestManager.getTest().log(Status.INFO, "Billing Cycle contains 'Monthly', proceeding with invoice preparation.");
 
-                 CommonUtils.refreshPageNTimes(driver, 5);
+                 CommonUtils.refreshUntilElementHasText(driver);
 
                  lrInvoicepage.clickOnThePrepareInvoicebutton();
                  ExtentTestManager.getTest().log(Status.INFO, "Clicked on the Prepare Invoice button.");

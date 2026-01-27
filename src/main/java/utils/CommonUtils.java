@@ -454,6 +454,11 @@ public class CommonUtils  {
 		}
 	}
 	
+	public static String generateRandomSixDigitNumber() {
+	    int number = 100000 + new java.util.Random().nextInt(900000);
+	    return String.valueOf(number);
+	}
+	
 	
 	//used for the select Consignorcode and service
 	public static void selectDropDownBySearchingWithInputText(WebDriver driver,By dropdownLocator, By inputLocator, By suggestionLocator,
@@ -575,7 +580,7 @@ public class CommonUtils  {
 		}
 
 	// wantedly Refresh o page use This method 
-	  public static void refreshUntilElementHasText(WebDriver driver) {
+	 public static void refreshUntilElementHasText(WebDriver driver) {
 		    while (true) {
 		        try {
 		            WebElement element = driver.findElement(By.xpath("(//table//tr//td[5])[1]"));
@@ -594,6 +599,8 @@ public class CommonUtils  {
 		        } catch (InterruptedException e) {
 		            e.printStackTrace();
 		        }
+		        
+		    }
 		    }
 	
 	 
