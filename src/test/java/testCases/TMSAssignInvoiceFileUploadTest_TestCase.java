@@ -227,15 +227,50 @@ public class TMSAssignInvoiceFileUploadTest_TestCase extends BaseTest {
 
         plannerpage.selectDeliveryLane();
         ExtentTestManager.getTest().log(Status.INFO, "Selected Delivery Lane");
+        //search with lane else go to manual lane selection
+        String searchValue = PropertiesFileReader.getProperty("searchValue");
 
-        plannerpage.selectShipper(data.get("shipper"));
-        ExtentTestManager.getTest().log(Status.INFO, "Selected Shipper: " + data.get("shipper"));
+        if (searchValue != null && !searchValue.trim().isEmpty()) {
 
-        plannerpage.selectOrigin(data.get("origin"));
-        ExtentTestManager.getTest().log(Status.INFO, "Selected Origin: " + data.get("origin"));
+            // Use search value in search box
+            plannerpage.searchForLr(searchValue);
 
-        plannerpage.searchForLrandCreateTripInPlannerLane(lrvalue);
-        ExtentTestManager.getTest().log(Status.INFO, "Searched for LR and created trip in Planner Lane using LR: <b><span style='color:green;'>" + lrvalue + "</span></b>");
+            ExtentTestManager.getTest().log(Status.INFO,
+                    "Searched using Search Value from config: <b><span style='color:green;'>"
+                            + searchValue + "</span></b>");
+
+            // After search, create trip using lrvalue
+            plannerpage.searchForLrandCreateTripInPlannerLane(lrvalue);
+
+            ExtentTestManager.getTest().log(Status.INFO,
+                    "Created Trip using LR: <b><span style='color:green;'>"
+                            + lrvalue + "</span></b>");
+
+        } else {
+
+            plannerpage.selectShipper(data.get("shipper"));
+            ExtentTestManager.getTest().log(Status.INFO,
+                    "Selected Shipper: " + data.get("shipper"));
+
+            plannerpage.selectOrigin(data.get("origin"));
+            ExtentTestManager.getTest().log(Status.INFO,
+                    "Selected Origin: " + data.get("origin"));
+
+            plannerpage.searchForLrandCreateTripInPlannerLane(lrvalue);
+            ExtentTestManager.getTest().log(Status.INFO,
+                    "Searched for LR and created trip in Planner Lane using LR: <b><span style='color:green;'>"
+                            + lrvalue + "</span></b>");
+        }
+
+
+//        plannerpage.selectShipper(data.get("shipper"));
+//        ExtentTestManager.getTest().log(Status.INFO, "Selected Shipper: " + data.get("shipper"));
+//
+//        plannerpage.selectOrigin(data.get("origin"));
+//        ExtentTestManager.getTest().log(Status.INFO, "Selected Origin: " + data.get("origin"));
+//
+//        plannerpage.searchForLrandCreateTripInPlannerLane(lrvalue);
+//        ExtentTestManager.getTest().log(Status.INFO, "Searched for LR and created trip in Planner Lane using LR: <b><span style='color:green;'>" + lrvalue + "</span></b>");
 
         plannerpage.clikOnCreateTripInPopup();
         ExtentTestManager.getTest().log(Status.INFO, "Clicked on Create Trip in Popup");

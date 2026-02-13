@@ -19,7 +19,7 @@ public class PlannerLanePageObjects {
      WebDriver driver;
      WebDriverWait wait;
      Logger logger;
-    
+
     public PlannerLanePageObjects(WebDriver driver,Logger logger) {
     	this.driver=driver;
     	this.logger=logger;
@@ -105,8 +105,11 @@ public class PlannerLanePageObjects {
 
     @FindBy(xpath = "//a[contains(text(), 'ASOB_CK01_TRAILER_OB New')]")
     public WebElement laneName;
+            @FindBy(xpath = "/html/body/div/div[3]/div/div[2]/div[2]/form[1]/input[3]")
+       public WebElement searchTextBox;
+            @FindBy(xpath = "/html/body/div/div[3]/div/div[2]/div[2]/form[1]/input[4]")
+            public WebElement searchButton2;
 
-    
 
     public void clickOnPlannerButton() {
         wait.until(ExpectedConditions.elementToBeClickable(plannerButton)).click();
@@ -160,6 +163,16 @@ public class PlannerLanePageObjects {
         logger.info("Clicked on Create Trip button in popup");
     }
 
-    
-    
-}
+    public void searchForLr(String searchValue) {
+
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+
+        searchTextBox.clear();
+        searchTextBox.sendKeys(searchValue);
+
+        wait.until(ExpectedConditions.elementToBeClickable(searchButton));
+        searchButton2.click();
+    }
+    }
+
+

@@ -28,7 +28,7 @@ public class DriverInitialization {
 
 	            switch (browser.toLowerCase()) {//.driverVersion("141.0.7390.123")
 	                case "chrome":
-						WebDriverManager.chromedriver().driverVersion("143.0.7499.109").setup();
+						WebDriverManager.chromedriver().driverVersion(" 145.0.7632.45").setup();
 
 						ChromeOptions chromeOptions = new ChromeOptions();
 	                    if (headless) {
