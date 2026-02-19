@@ -340,6 +340,7 @@ public class TMSAssignInvoiceFileUploadTest_TestCase extends BaseTest {
 
         driver.navigate().refresh();
         ExtentTestManager.getTest().log(Status.INFO, "Page refreshed");
+        dispatchpage.clickonConfirmToDispatch();
 
         dispatchpage.clickOnDispatchButton();
         ExtentTestManager.getTest().log(Status.INFO, "Clicked on Dispatch Button");

@@ -232,10 +232,10 @@ public class InboundFTLConsignmenflowTest extends BaseTest{
 	        dispatchpage. clickonConfirmToDispatch();	        
 	        Thread.sleep(10000);
 	        driver.navigate().refresh();
-	        
-	        dispatchpage.clcikOnDispatchButton();
-	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Dispatch Button");
-	        Thread.sleep(6000);
+//
+//	        dispatchpage.clcikOnDispatchButton();
+//	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Dispatch Button");
+//	        Thread.sleep(6000);
 
 	        dispatchpage.enterReportedByText("Automation Test");
 	        ExtentTestManager.getTest().log(Status.INFO, "Entered Reported By text: Automation Test");
