@@ -86,4 +86,6 @@ public class FTLchallanPage {
 	    logger.info("Clicked on Submit button for challan");
 	}
 
+    public void waitForChallanPopup() {
+    }
 }

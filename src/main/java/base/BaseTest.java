@@ -7,19 +7,15 @@ import java.util.List;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
-import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeClass;
 
-import com.aventstack.extentreports.Status;
-
 import configproperties.PropertiesFileReader;
 import pageobjects.LoginPage;
-import utils.ExtentTestManager;
 
 public class BaseTest {
 
-    protected static WebDriver driver;     // shared across all Factory runs
+    protected static WebDriver driver;   // shared across all Factory runs
     protected static String parentWindow;
     protected Logger logger;
     protected LoginPage loginPage;
@@ -29,7 +25,8 @@ public class BaseTest {
     // ✅ Centralized list to store all LR numbers across all tests
     public static List<String> allLRValues = new ArrayList<>();
 
-    @BeforeClass
+    // -------------------- SETUP --------------------
+    @BeforeClass(alwaysRun = true)
     public void setup() throws InterruptedException {
 
         logger = LogManager.getLogger(this.getClass());
@@ -43,43 +40,28 @@ public class BaseTest {
             parentWindow = driver.getWindowHandle();
         }
 
-        // Initialize page object
-        loginPage = new LoginPage(driver);
-
         // Login ONLY once
         if (!isLoggedIn) {
+            loginPage = new LoginPage(driver);
             loginPage.loginIntoApplication();
             isLoggedIn = true;
             logger.info("Login successful (single login for all executions)");
         }
     }
 
-    @AfterClass(alwaysRun = true)
-    public void afterClass2() {
-    	 if (driver != null) {
-             driver.quit();
-         }    }
-    
-    
-    
+    // -------------------- SUITE CLEANUP --------------------
     @AfterSuite(alwaysRun = true)
     public void closeBrowser() {
-        // Log all LR numbers to ExtentReport before closing browser
-        if (ExtentTestManager.getTest() != null && !allLRValues.isEmpty()) {
-            String allLRs = "";
-            for (int i = 0; i < allLRValues.size(); i++) {
-                allLRs += allLRValues.get(i);
-                if (i != allLRValues.size() - 1) {
-                    allLRs += ", ";
-                }
-            }
-            ExtentTestManager.getTest().log(Status.INFO, "All LR numbers generated in this suite: " + allLRs);
+
+        // Print LR numbers to console only (safe at suite level)
+        if (!allLRValues.isEmpty()) {
+            String allLRs = String.join(", ", allLRValues);
             System.out.println("All LR numbers generated in this suite: " + allLRs);
         }
 
-        // Close the browser
         if (driver != null) {
             driver.quit();
+            driver = null;
         }
     }
 }

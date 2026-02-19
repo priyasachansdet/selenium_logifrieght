@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="INFO">
+    
+    <!-- Define reusable properties -->
+    <Properties>
+        <Property name="logPath">./logs</Property>
+        <Property name="logFileName">Logifrieght.log</Property>
+        <Property name="rollingPattern">Logifrieght-%d{yyyy-MM-dd}-%i.log.gz</Property>
+    </Properties>
+
+    <Appenders>
+
+        <!-- Console Appender (for development/debugging) -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+
+        <!-- Rolling File Appender (Time + Size based) -->
+        <RollingFile name="RollingFileAppender"
+                     fileName="${logPath}/${logFileName}"
+                     filePattern="${logPath}/${rollingPattern}">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+        </RollingFile>
+
+    </Appenders>
+
+    <Loggers>
+<!-- FATAL > ERROR > WARN > INFO > DEBUG > TRACE-->
+        <!-- Logger for Selenium (optional) -->
+        <Logger name="org.openqa.selenium" level="INFO" additivity="false">
+            <AppenderRef ref="RollingFileAppender"/>
+        </Logger>
+
+        <!-- Root Logger -->
+        <Root level="info">
+            <!-- <AppenderRef ref="Console"/>   -->             
+            <AppenderRef ref="RollingFileAppender"/>
+        </Root>
+
+    </Loggers>
+</Configuration>

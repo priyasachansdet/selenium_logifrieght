@@ -5,6 +5,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 import org.testng.Assert;
+import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
@@ -26,21 +27,23 @@ import utils.CommonUtils;
 import utils.DataProviderManager;
 import utils.ExtentTestManager;
 
-public class InboundFTLConsignmentFlowTest100Times extends BaseTest {
+public class InboundFTLConsignmentFlow100Times extends BaseTest {
 
-    private int runCount;
+    private final int runCount;
 
-    public InboundFTLConsignmentFlowTest100Times(int runCount) {
+    // ✔ Constructor used ONLY by Factory
+    public InboundFTLConsignmentFlow100Times(int runCount) {
         this.runCount = runCount;
     }
 
     @BeforeClass
     public void beforeClass() {
         System.out.println("Starting Run #: " + runCount);
-        if (ExtentTestManager.getTest() != null) {
-            ExtentTestManager.getTest().log(Status.INFO, "Starting Run #: " + runCount);
-        }
+//        ExtentTestManager.getTest()
+//                .log(Status.INFO, "Starting Run #: " + runCount);
     }
+
+
 
     // -------------------- PAGE OBJECTS --------------------
     private DashBoardPage dashboardpage;
@@ -58,7 +61,7 @@ public class InboundFTLConsignmentFlowTest100Times extends BaseTest {
     private String lrvalue;
     private String dispatchConfirmationtext;
     private String tripStatus;
-    private String deliveryStatus;  
+    private String deliveryStatus;
 
     // -------------------- COMBINED DATA PROVIDER --------------------
     @DataProvider(name = "fullFTLData")
@@ -183,25 +186,36 @@ public class InboundFTLConsignmentFlowTest100Times extends BaseTest {
 
         dispatchpage.clickonConfirmToDispatch();
         dispatchpage.clickingOnDispatchButton();
-        dispatchpage.enterReportedByText("Automation Test");
+        dispatchpage.enterReportedByTextSafe("Automation");
+
         dispatchpage.clickOnDispatchTripSubmitButton();
 
-        dispatchConfirmationtext = dispatchpage.getDispatchedText();
-        Assert.assertTrue(dispatchConfirmationtext.contains("Dispatched"));
+        String dispatchText = dispatchpage.getDispatchedTextSafe();
+
+        Assert.assertTrue(dispatchText.contains("Dispatched"));
     }
 
     private void FTLRecordDelivery(Map<String, String> data) throws InterruptedException {
         recorddeliverypage = new RecordDeliveryPage(driver, logger);
         dashboardpage = new DashBoardPage(driver, logger);
+        dashboardpage.searchinputField(lrvalue);
+        String tripNumber = consignmentpage.getTripNumberText();
+
+        Assert.assertNotNull(tripNumber);
+        Assert.assertFalse(tripNumber.isEmpty());
+        Assert.assertTrue(tripNumber.matches("M\\d+"));
+
+        consignmentpage.clickTripNumber();
+        Thread.sleep(30000);
         driver.navigate().refresh();
-        Thread.sleep(5000);
+        Thread.sleep(30000);
         recorddeliverypage.clickOnRecordDeliveryButton();
         Thread.sleep(3000);
         recorddeliverypage.updateDeliveryTimeByTwoMinutes();
         recorddeliverypage.selectCheckBox();
         recorddeliverypage.clickOnSubmitButton();
 
-        Assert.assertTrue(recorddeliverypage.isConsignmentDelivered(driver));
+        Assert.assertTrue(recorddeliverypage.isConsignmentDelivered());
 
         deliveryStatus = recorddeliverypage.getStatusText();
         tripStatus = recorddeliverypage.getTripColsedText();

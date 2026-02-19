@@ -4,10 +4,7 @@ import java.time.Duration;
 import java.time.LocalTime;
 import org.apache.logging.log4j.Logger;
 
-import org.openqa.selenium.By;
-import org.openqa.selenium.JavascriptExecutor;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
+import org.openqa.selenium.*;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -52,70 +49,72 @@ public class DispatchPage {
 	}
 
 	public void clickOnDispatchButton() {
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
 
 		WebElement dispatchBtn = wait
 				.until(ExpectedConditions.presenceOfElementLocated(By.xpath("//a[./img[@title='Dispatch']]")));
-         
+
 		((JavascriptExecutor) driver).executeScript("arguments[0].click();", dispatchBtn);
 		logger.info("Clicked on Dispatch button using JavaScript");
 	}
 
-	public void clickingOnDispatchButton() {
-	    try {
-	        By dispatchLocator = By.xpath("//img[@alt='Dispatch' or @title='Dispatch' or @original-title='Dispatch']");
+	public void clcikOnDispatchButton() {
+		try {
+			By dispatchLocator = By.xpath("//img[@alt='Dispatch' or @title='Dispatch' or @original-title='Dispatch']");
 
-	        boolean isDispatchReady = false;
+			boolean isDispatchReady = false;
 			try {
 				isDispatchReady = CommonUtils.waitForDispatchText(dispatchLocator, "Dispatch", 3);
 			} catch (Exception e) {
-			    logger.error("Failed while waiting for Dispatch text", e);
+				logger.error("Failed while waiting for Dispatch text", e);
 			}
 
-	        if (isDispatchReady) {
-	            WebElement ptldispatchBtn = wait.until(ExpectedConditions.presenceOfElementLocated(dispatchLocator));
-	            ((JavascriptExecutor) driver).executeScript("arguments[0].click();", ptldispatchBtn);
-	            logger.info("Clicked on Dispatch button directly after waiting.");
-	            System.out.println("Successfully clicked on the Dispatch button");
-	        } else {
-	            WebElement LrVhcbutton = wait.until(
-	                    ExpectedConditions.presenceOfElementLocated(By.xpath("//img[@title='See LR/VHC Generated']")));
+			if (isDispatchReady) {
+				WebElement ptldispatchBtn = wait.until(ExpectedConditions.presenceOfElementLocated(dispatchLocator));
+				((JavascriptExecutor) driver).executeScript("arguments[0].click();", ptldispatchBtn);
+				logger.info("Clicked on Dispatch button directly after waiting.");
+				System.out.println("Successfully clicked on the Dispatch button");
+			} else {
+				// Fallback logic if dispatch text not matched even after retries
+				WebElement LrVhcbutton = wait.until(
+						ExpectedConditions.presenceOfElementLocated(By.xpath("//img[@title='See LR/VHC Generated']")));
 
-	            Thread.sleep(4000);
-	            ((JavascriptExecutor) driver).executeScript("arguments[0].click();", LrVhcbutton);
-	            logger.info("Clicked on LR/VHC button");
+				Thread.sleep(4000);
+				((JavascriptExecutor) driver).executeScript("arguments[0].click();", LrVhcbutton);
+				logger.info("Clicked on LR/VHC button");
 
-	            WebElement rupeesymbolbutton = wait.until(
-	                    ExpectedConditions.presenceOfElementLocated(By.xpath("//img[@title='Edit Charges']")));
-	            Thread.sleep(4000);
-	            rupeesymbolbutton.click();
+				WebElement rupeesymbolbutton = wait.until(
+						ExpectedConditions.presenceOfElementLocated(By.xpath("//img[@title='Edit Charges']")));
+				Thread.sleep(4000);
+				rupeesymbolbutton.click();
 
-	            WebElement paymentText = wait.until(ExpectedConditions.presenceOfElementLocated(
-	                    By.xpath("//form[@id='edit_transport_order']//tr//td//span[@id='total_balance_payable_visible']")));
+				WebElement paymentText = wait.until(ExpectedConditions.presenceOfElementLocated(
+						By.xpath("//form[@id='edit_transport_order']//tr//td//span[@id='total_balance_payable_visible']")));
 
-	            System.out.println("Payment showing like---" + paymentText.getText());
+				System.out.println("Payment showing like---" + paymentText.getText());
 
-	            if (!paymentText.getText().equalsIgnoreCase("0.00")) {
-	                driver.navigate().back();
-	                logger.info("Clicked on 'go back' link via img parent.");
+				if (!paymentText.getText().equalsIgnoreCase("0.00")) {
+					driver.navigate().back();
+					logger.info("Clicked on 'go back' link via img parent.");
 
-	                WebElement tripNumberLink = wait.until(ExpectedConditions
-	                        .elementToBeClickable(By.xpath("//p[strong[contains(text(), 'Trip #:')]]/a")));
-	                Thread.sleep(4000);
-	                tripNumberLink.click();
+					WebElement tripNumberLink = wait.until(ExpectedConditions
+							.elementToBeClickable(By.xpath("//p[strong[contains(text(), 'Trip #:')]]/a")));
+					Thread.sleep(4000);
+					tripNumberLink.click();
 
-	                WebElement dispatchBtn = wait
-	                        .until(ExpectedConditions.presenceOfElementLocated(dispatchLocator));
-	                Thread.sleep(4000);
-	                ((JavascriptExecutor) driver).executeScript("arguments[0].click();", dispatchBtn);
+					WebElement dispatchBtn = wait
+							.until(ExpectedConditions.presenceOfElementLocated(dispatchLocator));
+					Thread.sleep(4000);
+					((JavascriptExecutor) driver).executeScript("arguments[0].click();", dispatchBtn);
 
-	                logger.info("Clicked on Dispatch button after returning from charges page.");
-	                System.out.println("Successfully clicked on the Dispatch button after returning from charges");
-	            }
-	        }
+					logger.info("Clicked on Dispatch button after returning from charges page.");
+					System.out.println("Successfully clicked on the Dispatch button after returning from charges");
+				}
+			}
 
-	    } catch (Exception e) {
-	        logger.error("Exception occurred while clicking on Dispatch or related actions", e);
-	    }
+		} catch (Exception e) {
+			logger.error("Exception occurred while clicking on Dispatch or related actions", e);
+		}
 	}
 
 
@@ -214,5 +213,123 @@ public class DispatchPage {
 		logger.info("Retrieved dispatched text: " + dispatchedText);
 		return dispatchedText;
 	}
+
+
+	public void clickingOnDispatchButton() {
+		try {
+			By dispatchLocator = By.xpath("//img[@alt='Dispatch' or @title='Dispatch' or @original-title='Dispatch']");
+
+			boolean isDispatchReady = false;
+			try {
+				isDispatchReady = CommonUtils.waitForDispatchText(dispatchLocator, "Dispatch", 3);
+			} catch (Exception e) {
+				logger.error("Failed while waiting for Dispatch text", e);
+			}
+
+			if (isDispatchReady) {
+				WebElement ptldispatchBtn = wait.until(ExpectedConditions.presenceOfElementLocated(dispatchLocator));
+				((JavascriptExecutor) driver).executeScript("arguments[0].click();", ptldispatchBtn);
+				logger.info("Clicked on Dispatch button directly after waiting.");
+				System.out.println("Successfully clicked on the Dispatch button");
+			} else {
+				WebElement LrVhcbutton = wait.until(
+						ExpectedConditions.presenceOfElementLocated(By.xpath("//img[@title='See LR/VHC Generated']")));
+
+				Thread.sleep(4000);
+				((JavascriptExecutor) driver).executeScript("arguments[0].click();", LrVhcbutton);
+				logger.info("Clicked on LR/VHC button");
+
+				WebElement rupeesymbolbutton = wait.until(
+						ExpectedConditions.presenceOfElementLocated(By.xpath("//img[@title='Edit Charges']")));
+				Thread.sleep(4000);
+				rupeesymbolbutton.click();
+
+				WebElement paymentText = wait.until(ExpectedConditions.presenceOfElementLocated(
+						By.xpath("//form[@id='edit_transport_order']//tr//td//span[@id='total_balance_payable_visible']")));
+
+				System.out.println("Payment showing like---" + paymentText.getText());
+
+				if (!paymentText.getText().equalsIgnoreCase("0.00")) {
+					driver.navigate().back();
+					logger.info("Clicked on 'go back' link via img parent.");
+
+					WebElement tripNumberLink = wait.until(ExpectedConditions
+							.elementToBeClickable(By.xpath("//p[strong[contains(text(), 'Trip #:')]]/a")));
+					Thread.sleep(4000);
+					tripNumberLink.click();
+
+					WebElement dispatchBtn = wait
+							.until(ExpectedConditions.presenceOfElementLocated(dispatchLocator));
+					Thread.sleep(4000);
+					((JavascriptExecutor) driver).executeScript("arguments[0].click();", dispatchBtn);
+
+					logger.info("Clicked on Dispatch button after returning from charges page.");
+					System.out.println("Successfully clicked on the Dispatch button after returning from charges");
+				}
+			}
+
+		} catch (Exception e) {
+			logger.error("Exception occurred while clicking on Dispatch or related actions", e);
+		}
+	}
+	public String getDispatchedTextSafe() {
+
+		By headerBy = By.xpath("//div[@class='primary']//h3");
+		By headerImgBy = By.xpath("//div[@class='primary']//h3/img");
+
+		WebDriverWait localWait = new WebDriverWait(driver, Duration.ofSeconds(40));
+
+		for (int attempt = 1; attempt <= 3; attempt++) {
+			try {
+				WebElement header =
+						localWait.until(ExpectedConditions.presenceOfElementLocated(headerBy));
+
+				String mainText = header.getText().trim();
+				String imgAlt = "";
+
+				if (driver.findElements(headerImgBy).size() > 0) {
+					imgAlt = driver.findElement(headerImgBy).getAttribute("alt");
+				}
+
+				String finalText = imgAlt.isEmpty()
+						? mainText
+						: mainText.replace("Trip", "Trip " + imgAlt);
+
+				logger.info("Dispatch status text (safe): " + finalText);
+				return finalText;
+
+			} catch (org.openqa.selenium.StaleElementReferenceException e) {
+				logger.warn("Stale dispatch text detected. Retrying attempt " + attempt);
+			}
+		}
+
+		throw new RuntimeException("Unable to read dispatched text after retries");
+	}
+	public void enterReportedByTextSafe(String reporter) {
+		By reportedByBy = By.id("event_reported_by");
+
+		for (int attempt = 1; attempt <= 3; attempt++) {
+			try {
+				WebElement reportedBy =
+						wait.until(ExpectedConditions.presenceOfElementLocated(reportedByBy));
+
+				wait.until(ExpectedConditions.visibilityOf(reportedBy));
+
+				reportedBy.clear();
+				reportedBy.sendKeys(reporter);
+
+				logger.info("Entered Reported By text safely: " + reporter);
+				return;
+
+			} catch (StaleElementReferenceException | TimeoutException e) {
+				logger.warn("Retrying enterReportedByTextSafe (attempt " + attempt + ")");
+				CommonUtils.sleep(2000);
+			}
+		}
+
+		throw new TimeoutException(
+				"event_reported_by input not found after retries");
+	}
+
 
 }

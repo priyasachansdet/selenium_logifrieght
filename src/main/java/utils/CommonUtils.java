@@ -1,7 +1,5 @@
 package utils;
 
-import java.awt.Robot;
-import java.awt.event.KeyEvent;
 import java.io.File;
 import java.text.SimpleDateFormat;
 import java.time.Duration;
@@ -9,22 +7,18 @@ import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
 import java.util.Date;
-import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
 import java.util.Random;
-import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 import org.apache.commons.io.FileUtils;
-import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
 import org.openqa.selenium.By.ById;
 import org.openqa.selenium.ElementClickInterceptedException;
 import org.openqa.selenium.ElementNotInteractableException;
 import org.openqa.selenium.JavascriptExecutor;
-import org.openqa.selenium.NoAlertPresentException;
 import org.openqa.selenium.NoSuchElementException;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
@@ -36,14 +30,13 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 
-import base.BaseTest;
 import base.DriverInitialization;
 
-public class CommonUtils  {
+public class CommonUtils {
 
 	public static String consignmentNumber;
 
-	
+
 	// Screenshot method
 	public static String captureScreenshot(WebDriver driver, String testName) {
 		if (driver == null) {
@@ -76,8 +69,8 @@ public class CommonUtils  {
 
 	// used for Description Selection
 	public static void selectFromAutocompleteSuggestions(WebDriver driver, WebElement inputElement,
-			By suggestionLocator, String textToSelect, String completeSuggestionElement) {
-		
+														 By suggestionLocator, String textToSelect, String completeSuggestionElement) {
+
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 		inputElement.clear();
 		inputElement.sendKeys(textToSelect);
@@ -91,10 +84,10 @@ public class CommonUtils  {
 		}
 	}
 
-	// used for Consignor and Consignee Selection, RequesrType
+	// used for Consignor and Consignee Selection, RequestType
 
 	public static void selectDropDownbySerchingwithSomeINputText(WebDriver driver, WebElement dropdownTrigger,
-			WebElement searchInput, List<WebElement> dropdownOptions, String shipperName) {
+																 WebElement searchInput, List<WebElement> dropdownOptions, String shipperName) {
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
 
@@ -126,7 +119,7 @@ public class CommonUtils  {
 	// dropdown Handling by without any input searching
 
 	public static void selectDropdownOptionWithoutSearch(WebDriver driver, WebElement dropdownTrigger,
-			List<WebElement> optionsList, String textToSelect) {
+														 List<WebElement> optionsList, String textToSelect) {
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
@@ -166,7 +159,7 @@ public class CommonUtils  {
 	}
 
 	public static void selectDropdownOptionByText(WebElement shipxUserMenu, List<WebElement> shipxUserMenuList,
-			String textToSelect) {
+												  String textToSelect) {
 		shipxUserMenu.click();
 		for (WebElement option : shipxUserMenuList) {
 			if (option.getText().trim().contains(textToSelect)) {
@@ -209,8 +202,8 @@ public class CommonUtils  {
 	// search for the Lr and Create the Trip
 
 	public static void searchAndCreateTrip(WebDriver driver, List<WebElement> laneElements, WebElement goWithNewTrip,
-			WebElement lrRadio, WebElement textarea, WebElement searchButton, WebElement createTripButton,
-			String lrText) {
+										   WebElement lrRadio, WebElement textarea, WebElement searchButton, WebElement createTripButton,
+										   String lrText) {
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
@@ -289,7 +282,7 @@ public class CommonUtils  {
 	// used at vehicle category selection
 
 	public static void selectOptionFromAutoSuggest(WebDriver driver, By dropdownLocator, By suggestionsLocator,
-			String optionText, int timeoutSeconds) {
+												   String optionText, int timeoutSeconds) {
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeoutSeconds));
 		WebElement dropdown = wait.until(ExpectedConditions.elementToBeClickable(dropdownLocator));
 		// dropdown.click();
@@ -309,7 +302,7 @@ public class CommonUtils  {
 	}
 
 	public static void selectDropDownBySearchingWithPartialAndFullMatch(WebDriver driver, WebElement dropdownTrigger,
-			WebElement searchInput, List<WebElement> dropdownOptions, String partialText, String fullText) {
+																		WebElement searchInput, List<WebElement> dropdownOptions, String partialText, String fullText) {
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
 		try {
 			dropdownTrigger.click();
@@ -376,7 +369,7 @@ public class CommonUtils  {
 
 	// driver Number selection
 	public static void selectFirstSuggestion(WebDriver driver, By inputBoxLocator, String textToType,
-			By suggestionsLocator) {
+											 By suggestionsLocator) {
 		WebElement inputBox = driver.findElement(inputBoxLocator);
 		inputBox.clear();
 		inputBox.sendKeys(textToType);
@@ -395,7 +388,7 @@ public class CommonUtils  {
 	// Transport selection at Dispatch
 
 	public static void selectFirstSuggestionFromDropdown(WebDriver driver, By dropdownLocator, By inputBoxLocator,
-			String textToType, By suggestionLocator) {
+														 String textToType, By suggestionLocator) {
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
 		WebElement dropdown = wait.until(ExpectedConditions.elementToBeClickable(dropdownLocator));
@@ -453,16 +446,11 @@ public class CommonUtils  {
 			throw new RuntimeException("Upload failed", e);
 		}
 	}
-	
-	public static String generateRandomSixDigitNumber() {
-	    int number = 100000 + new java.util.Random().nextInt(900000);
-	    return String.valueOf(number);
-	}
-	
-	
+
+
 	//used for the select Consignorcode and service
 	public static void selectDropDownBySearchingWithInputText(WebDriver driver,By dropdownLocator, By inputLocator, By suggestionLocator,
-			String searchText, String expectedOption) {
+															  String searchText, String expectedOption) {
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
 
 		try {
@@ -470,15 +458,15 @@ public class CommonUtils  {
 			try {
 				dropdown.click();
 			} catch (ElementClickInterceptedException e) {
-			//waitForOverlayToDisappear();
+				//waitForOverlayToDisappear();
 				try {
 					wait.until(ExpectedConditions.invisibilityOfElementLocated(
 							By.xpath("//ul[contains(@class,'ui-autocomplete') and contains(@style,'display: none')]")));
 				} catch (TimeoutException ignored) {
 				}
-				
-				
-				
+
+
+
 				((JavascriptExecutor) driver).executeScript("arguments[0].click();", dropdown);
 			}
 		} catch (TimeoutException e) {
@@ -516,19 +504,19 @@ public class CommonUtils  {
 
 
 
-//random method for the units   
+	//random method for the units
 	public static String getRandomUnitValue() {
 		int random = (int) (Math.random() * 9) + 1;
 		return String.valueOf(random);
 	}
 
-// random method for the weight
+	// random method for the weight
 	public static String getRandomWeightValue() {
 		int multiplier = (int) (Math.random() * 9) + 1;
 		return String.valueOf(multiplier * 100);
 	}
 
-// Utility method for the Pickup Request Number Getting	
+	// Utility method for the Pickup Request Number Getting
 	public static String getRequestNumber(WebDriver driver, String textelement) {
 		try {
 
@@ -556,159 +544,45 @@ public class CommonUtils  {
 		int randomDigits = (int) (Math.random() * 9000) + 1000;
 		return prefix + randomDigits;
 	}
-	
+
 	// Method for Generating Reference Number
-	 public static String generateReferenceNumber() {
-	        Random random = new Random();
-	        int randomNumber = random.nextInt(1000); // 0 to 999
-	        return String.format("TestRak%03d", randomNumber);
-	    }
-	
-    // Page Refresh Method
-	 public static boolean waitForDispatchText(By locator, String expectedText, int maxAttempts) throws InterruptedException {
-		    for (int i = 0; i < maxAttempts; i++) {
-		    	WebDriverWait wait=new WebDriverWait(DriverInitialization.getDriver(), Duration.ofSeconds(30));
-		        WebElement btn = wait.until(ExpectedConditions.presenceOfElementLocated(locator));
-		        String text = btn.getAttribute("title"); // or alt/original-title
-		        if (text != null && text.equalsIgnoreCase(expectedText)) {
-		            return true;
-		        }
-		        DriverInitialization.getDriver().navigate().refresh();
-		        Thread.sleep(3000);
-		    }
-		    return false;
+	public static String generateReferenceNumber() {
+		Random random = new Random();
+		int randomNumber = random.nextInt(1000); // 0 to 999
+		return String.format("TestRak%03d", randomNumber);
+	}
+	public static String extractNumbers(String text) {
+		return text.replaceAll("[^0-9]", "");
+	}
+
+	// Page Refresh Method
+	public static boolean waitForDispatchText(By locator, String expectedText, int maxAttempts) throws InterruptedException {
+		for (int i = 0; i < maxAttempts; i++) {
+			WebDriverWait wait=new WebDriverWait(DriverInitialization.getDriver(), Duration.ofSeconds(30));
+			WebElement btn = wait.until(ExpectedConditions.presenceOfElementLocated(locator));
+			String text = btn.getAttribute("title"); // or alt/original-title
+			if (text != null && text.equalsIgnoreCase(expectedText)) {
+				return true;
+			}
+			DriverInitialization.getDriver().navigate().refresh();
+			Thread.sleep(3000);
 		}
+		return false;
+	}
 
-	// wantedly Refresh o page use This method 
-	 public static void refreshUntilElementHasText(WebDriver driver) {
-		    while (true) {
-		        try {
-		            WebElement element = driver.findElement(By.xpath("(//table//tr//td[5])[1]"));
-		            String text = element.getText().trim();
-		            if (!text.isEmpty() && text.equalsIgnoreCase("Completed")) {
-		                System.out.println("✅ Element text found: " + text);
-		                break;
-		            }
-		        } catch (Exception e) {
-		            // Ignore and try again
-		        }
-
-		        driver.navigate().refresh();
-		        try {
-		            Thread.sleep(1000); // Wait 1 second between refreshes
-		        } catch (InterruptedException e) {
-		            e.printStackTrace();
-		        }
-		        
-		    }
-		    }
-	
-	 
-	 //Scroll the page using below methods
-	 public static void scrollToTop(WebDriver driver) {
-		    JavascriptExecutor js = (JavascriptExecutor) driver;
-		    js.executeScript("window.scrollTo(0, 0);");
+	// wantedly Refresh out page use This method
+	public static void refreshPageNTimes(WebDriver driver, int refreshLimit) {
+		for (int i = 0; i < refreshLimit; i++) {
+			driver.navigate().refresh();
+			try {
+				Thread.sleep(1000); // Optional: wait 1 sec between refreshes
+			} catch (InterruptedException e) {
+				e.printStackTrace();
+			}
 		}
+	}
 
-		public static void scrollToBottom(WebDriver driver) {
-		    JavascriptExecutor js = (JavascriptExecutor) driver;
-		    js.executeScript("window.scrollTo(0, document.body.scrollHeight);");
-		}
 
-		public static void scrollToElement(WebDriver driver, WebElement element) {
-		    JavascriptExecutor js = (JavascriptExecutor) driver;
-		    js.executeScript("arguments[0].scrollIntoView(true);", element);
-		}
-	 
-		public static void hardRefreshMultipleTimes(int times) {
-		        try {
-		            Robot robot = new Robot();
-
-		            for (int i = 0; i < times; i++) {
-		                // Press Ctrl + F5
-		                robot.keyPress(KeyEvent.VK_CONTROL);
-		                robot.keyPress(KeyEvent.VK_F5);
-
-		                // Release keys
-		                robot.keyRelease(KeyEvent.VK_F5);
-		                robot.keyRelease(KeyEvent.VK_CONTROL);
-
-		                System.out.println("Performed hard refresh #" + (i + 1));
-
-		                // Wait between refreshes (adjust delay if needed)
-		                Thread.sleep(3000); // 3 seconds
-		            }
-
-		        } catch (Exception e) {
-		            System.err.println("Failed to perform hard refresh: " + e.getMessage());
-		        }
-		    }
-		
-		// window handling method
-		
-		public static void switchToChildWindow(WebDriver driver) {
-		    String parentWindow = driver.getWindowHandle();
-		    Set<String> allWindows = driver.getWindowHandles();
-
-		    for (String windowHandle : allWindows) {
-		        if (!windowHandle.equals(parentWindow)) {
-		            driver.switchTo().window(windowHandle);
-		            System.out.println("Switched to child window: " + driver.getTitle());
-		            return;
-		        }
-		    }
-
-		    System.out.println(" No child window found.");
-		}
-		 public static void switchToParentWindow(WebDriver driver, String parentWindowHandle) {
-		        driver.switchTo().window(parentWindowHandle);
-		        System.out.println(" Switched back to parent window: " + driver.getTitle());
-		    }
-		 
-		 public static boolean isAlertPresent(WebDriver driver) {
-		        try {
-		            driver.switchTo().alert();
-		            return true;
-		        } catch (NoAlertPresentException ex) {
-		            return false;
-		        }
-		    }
-
-		    public static  void acceptAlert(WebDriver driver) {
-		        
-		            Alert alert = driver.switchTo().alert();
-		            System.out.println("Accepting alert: " + alert.getText());
-		            alert.accept();
-		        } 
-		
-
-		    public void dismissAlert(WebDriver driver) {
-		       
-		            Alert alert = driver.switchTo().alert();
-		            System.out.println("Dismissing alert: " + alert.getText());
-		            alert.dismiss();
-		        } 
-		
-
-		    public String getAlertText(WebDriver driver) {
-		            return driver.switchTo().alert().getText();
-		        } 
-		    
-	 public static boolean clickElementByTextMatch(List<WebElement> elements, String expectedText) {
-	        for (WebElement element : elements) {
-	            if (element != null) {
-	                String actualText = element.getText().trim();
-	                if (actualText.equalsIgnoreCase(expectedText.trim())) {
-	                    element.click();
-	                    System.out.println("Clicked on element with text: " + actualText);
-	                    return true;
-	                }
-	            }
-	        }
-	        System.out.println("No element found with text: " + expectedText);
-	        return false;
-	    }
+	public static void sleep(int i) {
+	}
 }
-		    
-		 
-

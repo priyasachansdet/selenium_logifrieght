@@ -69,7 +69,8 @@ public class LoginPage {
 	@FindBy(xpath="//input[@id='KmsiCheckboxField']")
 	private WebElement checkBox;
 	
-	 @FindBy(xpath="//div[@id='threeColumnRollupContainer']")
+	// @FindBy(xpath="//div[@id='threeColumnRollupContainer']")
+	@FindBy(xpath="//div[@data-folder-name='logipace' and @role='treeitem' ]//span[text()='logipace']")
 	 private WebElement otherEmails;
 	
     @FindBy(xpath = "//div[@aria-label='Message list']//*[contains(@aria-label,'Unread ')]")
