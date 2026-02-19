@@ -158,7 +158,8 @@ public class PlannerLanePageObjects {
         logger.info("Searched for LR and initiated trip creation: " + lrNumber);
     }
 
-    public void clikOnCreateTripInPopup() {
+    public void clikOnCreateTripInPopup() throws InterruptedException {
+        Thread.sleep(8000);
         wait.until(ExpectedConditions.elementToBeClickable(createTripButtonInpopup)).click();
         logger.info("Clicked on Create Trip button in popup");
     }
@@ -170,7 +171,7 @@ public class PlannerLanePageObjects {
         searchTextBox.clear();
         searchTextBox.sendKeys(searchValue);
 
-        wait.until(ExpectedConditions.elementToBeClickable(searchButton));
+        wait.until(ExpectedConditions.elementToBeClickable(searchButton2));
         searchButton2.click();
     }
     }
