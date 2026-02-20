@@ -315,4 +315,80 @@ public class ExcelUtils {
 			System.out.println("❌ Error while updating Excel: " + e.getMessage());
 		}
 	}
+	//Revise Customer Charge file
+
+	public static void updateLRandCharges(String consignmentValue) {
+			String filePath = PropertiesFileReader
+					.getProperty("upload.bulk.recompute.customer.file.path");
+			String sheetName = "Sheet1";
+
+			if (consignmentValue == null || consignmentValue.trim().isEmpty()) {
+				System.out.println("Number is empty — skipping update.");
+				return;
+			}
+
+			File file = new File(filePath);
+			if (!file.exists()) {
+				throw new RuntimeException("Excel file not found at: " + filePath);
+			}
+
+			try (FileInputStream fis = new FileInputStream(file);
+				 XSSFWorkbook workbook = new XSSFWorkbook(fis)) {
+
+				Sheet sheet = workbook.getSheet(sheetName);
+				if (sheet == null) {
+					throw new RuntimeException("Sheet not found: " + sheetName);
+				}
+
+				Row headerRow = sheet.getRow(0);
+				if (headerRow == null) {
+					throw new RuntimeException("Header row missing in Excel!");
+				}
+
+				// 🔍 Find "Number" column index
+				int numberCol = -1;
+
+				for (Cell cell : headerRow) {
+					if (cell != null && cell.getCellType() == CellType.STRING) {
+						String header = cell.getStringCellValue().trim();
+
+						if (header.equalsIgnoreCase("Number")) {
+							numberCol = cell.getColumnIndex();
+							break;
+						}
+					}
+				}
+
+				if (numberCol == -1) {
+					throw new RuntimeException("'Number' column not found in Excel!");
+				}
+
+				// ✅ Target row (Row 2)
+				int targetRowIndex = 1;
+				Row targetRow = sheet.getRow(targetRowIndex);
+				if (targetRow == null) {
+					targetRow = sheet.createRow(targetRowIndex);
+				}
+
+				// ✅ Update Number column
+				Cell numberCell = targetRow.getCell(numberCol);
+				if (numberCell == null) {
+					numberCell = targetRow.createCell(numberCol, CellType.STRING);
+				}
+
+				numberCell.setCellValue(consignmentValue);
+				System.out.println("Updated Number: " + consignmentValue);
+
+				// 💾 Save changes
+				try (FileOutputStream fos = new FileOutputStream(file)) {
+					workbook.write(fos);
+				}
+
+				System.out.println("Excel updated successfully at: " + filePath);
+
+			} catch (Exception e) {
+				e.printStackTrace();
+				System.out.println("Error while updating Excel: " + e.getMessage());
+			}
+		}
 }

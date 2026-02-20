@@ -5,263 +5,36 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9a754fdd-80a6-472c-947a-918c6e51c856" name="Changes" comment="Assign Invoice task">
-      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.09.19.15.05.18.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.09.19.15.10.05.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.10.29.15.40.54.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.10.30.13.53.13.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.10.30.14.08.28.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.10.30.14.18.06.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.10.30.14.26.14.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.03.17.01.50.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.03.17.09.32.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.03.19.09.24.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.03.21.33.31.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.04.12.35.43.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.04.12.46.53.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.04.12.49.48.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.04.13.42.30.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.04.13.48.50.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.04.14.23.06.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.04.14.32.03.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.04.14.50.33.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.06.17.19.08.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.06.17.25.12.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.07.12.18.44.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.07.12.36.57.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.10.12.45.39.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.10.12.48.48.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.10.53.08.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.10.53.56.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.10.55.30.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.11.02.50.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.11.04.36.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.11.10.29.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.11.26.07.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.11.33.16.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.11.41.37.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.11.52.59.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.12.07.46.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.12.13.36.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.12.18.30.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.12.26.43.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.12.37.31.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.12.45.18.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.12.52.21.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.12.57.43.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.13.10.00.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.13.30.39.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.13.34.08.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.16.56.12.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.16.58.07.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.16.10.41.17.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.16.11.04.20.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.16.11.06.04.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.16.11.35.13.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.15.11.32.28.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.16.16.31.31.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.16.17.48.47.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.19.13.03.34.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.21.11.02.56.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.22.15.57.15.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.12.11.27.05.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.12.11.27.38.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.12.11.29.42.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.12.12.26.39.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.12.16.47.05.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.12.16.50.24.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.12.17.12.13.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.12.17.40.11.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.12.17.47.38.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.19.17.21.59.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.19.17.27.29.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.19.18.07.03.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.19.18.16.15.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.19.18.36.07.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.20.12.21.03.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.20.12.24.23.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.20.12.34.06.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2025-10-28-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2025-10-29-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2025-10-30-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2025-11-03-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2025-11-06-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2025-11-07-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2025-12-10-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2025-12-15-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2025-12-16-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2026-01-15-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2026-01-16-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2026-01-19-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2026-01-20-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2026-01-21-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2026-01-22-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2026-01-27-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/logs/Logifrieght-2026-02-19-1.log.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/FtlRecordDeleiveryTest_20251104_144417.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/LoginINtoApplicationAndCreateConsignmentTest_20251103_213643.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/LoginINtoApplicationAndCreateConsignmentTest_20251104_124905.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/LoginINtoApplicationAndCreateConsignmentTest_20260212_174300.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/LoginINtoApplicationAndCreateConsignmentTest_20260219_180920.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/assignInvoiceFileUpload_20251029_144228.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/assignInvoiceFileUpload_20251029_151720.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/assignInvoiceFileUpload_20251029_152339.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/assignInvoiceFileUpload_20251029_154427.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/assignInvoiceFileUpload_20251030_135656.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/assignInvoiceFileUpload_20251104_123911.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/assignInvoiceFileUpload_20251104_134520.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/assignInvoiceFileUpload_20251106_171826.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/assignInvoiceFileUpload_20251106_172134.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/assignInvoiceFileUpload_20251215_133625.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/createChallanForTheTripTest_20260219_172558.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/createTripInPlannerLaneTest_20251030_134700.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/createTripInPlannerLaneTest_20251030_140455.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/createTripInPlannerLaneTest_20251030_141217.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/createTripInPlannerLaneTest_20251030_142302.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/createTripInPlannerLaneTest_20251103_170731.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/dispatchPTLTrip_20251030_155156.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/dispatchTripTest_20251107_124533.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/dispatchTripTest_20260116_163757.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/dispatchTripTest_20260219_173925.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/fetchConsignmentNumberForPickupRequest_20251029_155053.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/fetchConsignmentNumberForPickupRequest_20251104_142554.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/fetchConsignmentNumberForPickupRequest_20260115_113434.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/fetchConsignmentNumberForPickupRequest_20260116_175104.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/fetchConsignmentNumberForPickupRequest_20260119_130533.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/fetchConsignmentNumberForPickupRequest_20260121_121422.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/plannerLaneSelectionTest_20260212_122858.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/plannerLaneSelectionTest_20260212_165321.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/plannerLaneSelectionTest_20260212_175003.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/plannerLaneSelectionTest_20260219_170345.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/plannerLaneSelectionTest_20260219_173018.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/plannerLaneSelectionTest_20260220_122346.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/plannerLaneSelectionTest_20260220_122643.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/plannerLaneSelectionTest_20260220_123647.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/uploadFileTest_20250919_150621.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/testCases/AssignInvoiceFileUploadforPickupTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/testCases/InboundPTLConsignmentflowTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/testCases/TMSAssignInvoiceFileUploadTest_TestCase.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/testCases/TMSOutBoundFileUpload.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/testCases/TMSPickupReqFileUpload.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/test-classes/testCases/ConsignmentCreationUsingUploadFile.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/test-classes/testCases/InboundFTLConsignmenflowTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/test-classes/testCases/InboundPTLConsignmentflowTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/test-classes/testCases/InboundPickupRequestflowTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/test-classes/testCases/MLLConsginmentCreationAndDeliveryTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/test-classes/testCases/OutBoundConsignmentCreationToDeliveryTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/test-classes/testCases/TMSAssignInvoiceFileUploadTest_TestCase.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/test-classes/testCases/TMSOutBoundFileUpload.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/test-classes/testCases/TMSPickupReqFileUpload.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testData/OutboundLogifrieghtTestData.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testNG_suite/SingleTesttestng.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/uploadFiles/ASOB_Assign_Invoice.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/uploadFiles/ASOB_Bulk_Recompute_Customer.xlsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_12-02-2026_11_07_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_12-02-2026_11_07__Changes_.xml" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/testCases/TMSReviseCustomeChargesFileUploadTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/uploadFiles/ASOB_Revise_Customer_charges.xlsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CrossBrowsertestng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testNG_suite/CrossBrowsertestng.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RegressionSuite.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testNG_suite/RegressionSuite.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/SingleTesttestng.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.08.17.13.12.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.08.17.13.12.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.08.17.16.40.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.08.17.16.40.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.18.11.21.25.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.18.11.21.25.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.18.11.40.30.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.18.11.40.30.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.18.14.26.22.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.18.14.26.22.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.18.14.49.47.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.18.14.49.47.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.18.17.36.08.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.18.17.36.08.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.19.09.50.36.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.08.19.09.50.36.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.15.03.49.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.15.19.43.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.16.13.08.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.16.24.27.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.16.33.28.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.17.49.28.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.04.13.46.23.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.18.07.57.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.10.29.14.38.48.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.18.33.36.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.10.29.15.20.01.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.19.02.34.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.10.29.15.53.25.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.19.45.36.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.10.29.15.13.36.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.01.27.20.07.02.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.03.12.39.32.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.13.12.55.37.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.12.15.12.32.04.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.17.17.41.16.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.11.04.14.36.07.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2026.02.19.14.24.17.html" beforeDir="false" afterPath="$PROJECT_DIR$/TestExecutionReports/Logifrieght Test--2025.10.30.15.44.50.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/Logifrieght.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/Logifrieght.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/logs/OutBoundConsignment_ProvisionsAndInvoiceValidation.java" beforeDir="false" afterPath="$PROJECT_DIR$/logs/OutBoundConsignment_ProvisionsAndInvoiceValidation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/FtlRecordDeleiveryTest_20250818_171851.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/LoginAndConsignmentCreation_20250806_171448.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/LoginAndConsignmentCreation_20250808_095530.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/LoginAndConsignmentCreation_20250818_220631.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/LoginAndConsignmentCreation_20250819_095614.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/LoginAndConsignmentCreation_20250819_100614.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/LoginINtoApplicationAndCreateConsignmentTest_20250725_182512.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/LoginINtoApplicationTest_20250722_181447.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/LoginINtoApplicationTest_20250722_182215.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/LoginINtoApplicationTest_20250724_145801.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/LoginINtoApplicationTest_20250724_150605.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/createChallanForFTLtrip_20250803_203902.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/createTripInPlannerLaneTest_20250818_220702.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/createTripInPlannerLaneTest_20250819_100240.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/createTripInPlannerLaneTest_20250819_101229.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/dispatchFTLTrip_20250818_115050.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/dispatchFTLTrip_20250818_115858.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/dispatchFTLTrip_20250818_181703.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/dispatchMLl_FTLTripTest_20250807_165554.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/dispatchPTLTrip_20250806_172430.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/dispatchPTLTrip_20250806_211942.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/dispatchPTLTrip_20250818_140912.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/dispatchPTLTrip_20250818_143545.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/dispatchTripTest_20250722_183417.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/ptlRecordDeleiveryTest_20250804_124107.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/recordDeliveryTest_20250722_223320.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/screenshots/uploadFileTest_20250807_162654.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/base/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/base/BaseTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/base/DriverInitialization.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/base/DriverInitialization.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/BookingsPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/BookingsPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/DashBoardPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/DashBoardPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/DispatchPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/DispatchPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/LoginPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/LoginPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/LoginPage2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/LoginPage2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/PlannerLanePageObjects.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/PlannerLanePageObjects.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/RecordDeliveryPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/RecordDeliveryPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/UploadPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/UploadPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/utils/CommonUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/CommonUtils.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/utils/DataProviderManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/DataProviderManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/PtlChallanPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/PtlChallanPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/TripPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/TripPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/utils/ExcelUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/ExcelUtils.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/utils/ExtentReportManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/ExtentReportManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/utils/WaitUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/WaitUtils.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/ConsignmentCreationUsingUploadFile.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/ConsignmentCreationUsingUploadFile.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/testCases/FileUploadForMllConsignmentCreation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/FileUploadForMllConsignmentCreation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/InboundFTLConsignmenflowTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/InboundFTLConsignmenflowTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/InboundFTLConsignmentFlow100Times.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/InboundFTLConsignmentFlow100Times.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/testCases/InboundPTLConsignment_ProvisionsAndInvoiceValidation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/InboundPTLConsignment_ProvisionsAndInvoiceValidation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/InboundPickupRequestflowTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/InboundPickupRequestflowTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/MLLConsginmentCreationAndDeliveryTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/MLLConsginmentCreationAndDeliveryTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/resources/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/config.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/base/BaseTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/base/BaseTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/base/DriverInitialization.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/base/DriverInitialization.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/configproperties/PropertiesFileReader.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/configproperties/PropertiesFileReader.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/BookingsPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/BookingsPage.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/DashBoardPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/DashBoardPage.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/DispatchPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/DispatchPage.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/FTLchallanPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/FTLchallanPage.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/LoginPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/LoginPage.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/LoginPage2.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/LoginPage2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/PlannerLanePageObjects.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/PlannerLanePageObjects.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/RecordDeliveryPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/RecordDeliveryPage.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/TripPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/TripPage.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/UploadPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/UploadPage.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/utils/CommonUtils.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/utils/CommonUtils.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/utils/DataProviderManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/utils/DataProviderManager.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/utils/ExcelUtils$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/utils/ExcelUtils$1.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/utils/ExcelUtils.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/utils/ExcelUtils.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/utils/ExtentReportManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/utils/ExtentReportManager.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/utils/ExtentTestManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/utils/ExtentTestManager.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/utils/WaitUtils.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/utils/WaitUtils.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/test-classes/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/config.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/End to End Test/Test.html" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/End to End Test/Test.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testData/InboundPTLtestData.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/testData/InboundPTLtestData.xlsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testData/LogifrieghtTestData.xlsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/testData/uploadFilesTestData.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/testData/uploadFilesTestData.xlsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/uploadFiles/ASOB_CREATE CONSIGNMENT 9 7.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/uploadFiles/ASOB_CREATE CONSIGNMENT 9 7.xlsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/ConsignmentCreationUsingUploadFile.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/ConsignmentCreationUsingUploadFile.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/InboundFTLConsignmenflowTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/InboundFTLConsignmenflowTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/InboundPTLConsignmentflowTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/InboundPTLConsignmentflowTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/InboundPickupRequestflowTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/InboundPickupRequestflowTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/MLLConsginmentCreationAndDeliveryTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/MLLConsginmentCreationAndDeliveryTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/OutBoundConsignmentCreationToDeliveryTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/TMSAssignInvoiceFileUploadTest_TestCase.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/TMSAssignInvoiceFileUploadTest_TestCase.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/TMSOutBoundFileUpload.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/TMSOutBoundFileUpload.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/TMSPickupReqFileUpload.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/TMSPickupReqFileUpload.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/uploadFiles/ASOB_Assign_Invoice.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/uploadFiles/ASOB_Assign_Invoice.xlsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -295,68 +68,59 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;TestNG.AssignInvoice.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.AssignInvoiceFileUploadFileTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.AssignInvoiceFileUploadTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.AssignInvoiceFileUploadTest.plannerLaneSelectionTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.AssignInvoiceFileUploadTest.uploadFileTest.executor&quot;: &quot;Debug&quot;,
-    &quot;TestNG.AssignInvoiceFileUploadTest.uploadInvoiceFileTest.executor&quot;: &quot;Debug&quot;,
-    &quot;TestNG.AssignInvoiceFileUploadforPickupTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.AssignInvoiceUpload.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.AssignInvoiceUploadTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.BulkRecomputeCustomerFileUploadTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.BulkRecomputeVendorFileUploadTestCase.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.BulkRecomputeVendorFileUploadTestCase.uploadVendorFileTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.BulkRecomputeVendorFileUploadTestCase.vendorFileUploadTest.executor&quot;: &quot;Debug&quot;,
-    &quot;TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/SingleTesttestng.xml.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ConsignmentCreationUsingUploadFile.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.FileUploadForMllConsignmentCreation.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.InboundFTLConsignmenflowTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.InboundFTLConsignmentFlow100Times.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.InboundFTLConsignmentFlowTest100Times.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.InboundPTLConsignmentflowTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.InboundPickupRequestflowTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.MLLConsginmentCreationAndDeliveryTest.createTripInPlannerLaneTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.MLLConsginmentCreationAndDeliveryTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.Mll_Pfizer_ComapanyGroupTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.OutBoundConsignmentCreationToDeliveryTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TMSAssignInvoiceFileUploadTest_TestCase.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TMSOutBoundFileUpload.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TMSPickupReqFileUpload.executor&quot;: &quot;Run&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Merging I113__priya&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/29601405/LogiFreight-TMS-_Web_Automation/uploadFiles&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.tools&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "TestNG.AssignInvoice.executor": "Run",
+    "TestNG.AssignInvoiceFileUploadFileTest.executor": "Run",
+    "TestNG.AssignInvoiceFileUploadTest.executor": "Run",
+    "TestNG.AssignInvoiceFileUploadTest.plannerLaneSelectionTest.executor": "Run",
+    "TestNG.AssignInvoiceFileUploadTest.uploadFileTest.executor": "Debug",
+    "TestNG.AssignInvoiceFileUploadTest.uploadInvoiceFileTest.executor": "Debug",
+    "TestNG.AssignInvoiceFileUploadforPickupTest.executor": "Run",
+    "TestNG.AssignInvoiceUpload.executor": "Run",
+    "TestNG.AssignInvoiceUploadTest.executor": "Run",
+    "TestNG.BulkRecomputeCustomerFileUploadTest.executor": "Run",
+    "TestNG.BulkRecomputeVendorFileUploadTestCase.executor": "Run",
+    "TestNG.BulkRecomputeVendorFileUploadTestCase.uploadVendorFileTest.executor": "Run",
+    "TestNG.BulkRecomputeVendorFileUploadTestCase.vendorFileUploadTest.executor": "Debug",
+    "TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/SingleTesttestng.xml.executor": "Run",
+    "TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml.executor": "Run",
+    "TestNG.ConsignmentCreationUsingUploadFile.executor": "Run",
+    "TestNG.FileUploadForMllConsignmentCreation.executor": "Run",
+    "TestNG.InboundFTLConsignmenflowTest.executor": "Run",
+    "TestNG.InboundFTLConsignmentFlow100Times.executor": "Run",
+    "TestNG.InboundFTLConsignmentFlowTest100Times.executor": "Run",
+    "TestNG.InboundPTLConsignmentflowTest.executor": "Run",
+    "TestNG.InboundPickupRequestflowTest.executor": "Run",
+    "TestNG.MLLConsginmentCreationAndDeliveryTest.createTripInPlannerLaneTest.executor": "Run",
+    "TestNG.MLLConsginmentCreationAndDeliveryTest.executor": "Run",
+    "TestNG.Mll_Pfizer_ComapanyGroupTest.executor": "Run",
+    "TestNG.OutBoundConsignmentCreationToDeliveryTest.executor": "Run",
+    "TestNG.TMSAssignInvoiceFileUploadTest_TestCase.executor": "Run",
+    "TestNG.TMSOutBoundFileUpload.executor": "Run",
+    "TestNG.TMSPickupReqFileUpload.executor": "Run",
+    "TestNG.TMSReviseCustomeChargesFileUploadTest.executor": "Run",
+    "git-widget-placeholder": "I113__priya",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/29601405/LogiFreight-TMS-_Web_Automation/uploadFiles",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "configurable.group.tools"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\29601405\LogiFreight-TMS-_Web_Automation\uploadFiles" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\29601405\LogiFreight-TMS-_Web_Automation\testData" />
       <recent name="C:\Users\29601405\LogiFreight-TMS-_Web_Automation\uploadFiles" />
+      <recent name="C:\Users\29601405\LogiFreight-TMS-_Web_Automation\testData" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml">
-    <configuration name="C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="LogiFreight_WebAutomation" />
-      <option name="SUITE_NAME" value="$PROJECT_DIR$/testng.xml" />
-      <option name="TEST_OBJECT" value="SUITE" />
-      <properties />
-      <listeners />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="TestNG.TMSReviseCustomeChargesFileUploadTest">
     <configuration name="InboundFTLConsignmentFlow100Times" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="LogiFreight_WebAutomation" />
       <extension name="coverage">
@@ -425,13 +189,30 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="TMSReviseCustomeChargesFileUploadTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="LogiFreight_WebAutomation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="testCases.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="testCases" />
+      <option name="MAIN_CLASS_NAME" value="testCases.TMSReviseCustomeChargesFileUploadTest" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="TestNG.TMSReviseCustomeChargesFileUploadTest" />
         <item itemvalue="TestNG.TMSPickupReqFileUpload" />
         <item itemvalue="TestNG.TMSAssignInvoiceFileUploadTest_TestCase" />
         <item itemvalue="TestNG.InboundFTLConsignmentFlowTest100Times" />
         <item itemvalue="TestNG.InboundFTLConsignmentFlow100Times" />
-        <item itemvalue="TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml" />
       </list>
     </recent_temporary>
   </component>

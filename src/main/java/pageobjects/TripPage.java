@@ -1,8 +1,13 @@
 package pageobjects;
 
+import java.time.Duration;
+
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
 
 import utils.CommonUtils;
 import utils.WaitUtils;
@@ -15,62 +20,93 @@ public class TripPage {
 	public TripPage(WebDriver driver, Logger logger) {
 		this.driver = driver;
 		this.logger = logger;
+		PageFactory.initElements(driver, this);
 	}
 
-	// ---------------- LOCATORS ----------------
+	@FindBy(xpath = "//img[@alt='Edit Truck Category']")
+	public WebElement editTruckCategory;
 
-	private final By editTruckCategoryIcon =
-			By.xpath("//img[@alt='Edit Truck Category']");
+	By editTruckDropDown = By.xpath("//select[@id='manifest_truck_category_id']");
+	By truckDropDownOptions = By.xpath("//select[@id='manifest_truck_category_id']//option");
 
-	private final By truckCategoryDropdown =
-			By.id("manifest_truck_category_id");
+	@FindBy(xpath = "//a[@id='manifest_truck_category_change']")
+	public WebElement savetruckButton;
 
-	private final By truckCategoryOptions =
-			By.xpath("//select[@id='manifest_truck_category_id']//option");
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@title='Create new consignment']")
+	public WebElement createConsignmentIcon;
 
-	private final By saveTruckCategoryButton =
-			By.id("manifest_truck_category_change");
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@title='Add Consignments']")
+	public WebElement addConsignmentsIcon;
 
-	private final By createChallanIcon =
-			By.xpath("//img[@alt='Create Challan']");
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@title='Add Multiple LRs']")
+	public WebElement addMultipleLrsIcon;
 
-	private final By successMessage =
-			By.cssSelector("div.notice.flash");
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@title='Force Add consignment']")
+	public WebElement forceAddConsignmentIcon;
 
-	// ---------------- ACTIONS ----------------
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@title='Remove Consignments']")
+	public WebElement removeConsignmentsIcon;
+
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@title='Assign Vehicle and Truck Type']")
+	public WebElement assignVehicleIcon;
+
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/i[@class='fa fa-map-marker-alt fa-2x tipsy_tag']")
+	public WebElement showRouteMapIcon;
+
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@title='Plan the stops']")
+	public WebElement routePlanIcon;
+
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@title='Schedule']")
+	public WebElement scheduleIcon;
+
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@original-title='Edit ETA']")
+	public WebElement editEtaIcon;
+
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@original-title='Record Event']")
+	public WebElement recordEventIcon;
+
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@id='btn_attach']")
+	public WebElement attachDocumentsIcon;
+
+	@FindBy(xpath = "//img[@original-title='Create Challan Now']")
+	public WebElement createChallanNowIcon;
+
+	@FindBy(xpath = "//div[@class='secondary float_right']//a/img[@original-title='Procure']")
+	public WebElement procureIcon;
+
+	@FindBy(xpath = "//div[@class='secondary float_right']//div[@class='dropdown']//img[@alt='Print']")
+	public WebElement printDropdownIcon;
+
+	public static String getTripSuccessMessage(WebDriver driver, Logger logger) {
+		WebElement messageElement = WaitUtils.waitForElementToBeVisible(
+				driver.findElement(By.cssSelector("div.notice.flash"))
+		);
+		String message = messageElement.getText().trim();
+		logger.info("Trip success message: " + message);
+		return message;
+	}
+
+	public void selectVechileCatogory(String trucktype) throws InterruptedException {
+		Thread.sleep(5000);
+		CommonUtils.selectOptionFromAutoSuggest(driver, editTruckDropDown, truckDropDownOptions, trucktype, 10);
+		WebElement saveBtn = WaitUtils.waitForElementToBeClickable(savetruckButton);
+		saveBtn.click();
+		logger.info("Vehicle category selected and saved: " + trucktype);
+	}
 
 	public void clickOnEditVehicleCategory() {
-		WaitUtils.safeClick(driver, editTruckCategoryIcon);
+		WebElement editBtn = WaitUtils.waitForElementToBeClickable(
+				driver.findElement(By.xpath("//*[@id='manifest_truck_category_change']/img"))
+		);
+		editBtn.click();
 		logger.info("Clicked on Edit Vehicle Category icon");
 	}
 
-	public void selectVechileCatogory(String truckType) {
-
-		CommonUtils.selectOptionFromAutoSuggest(
-				driver,
-				truckCategoryDropdown,
-				truckCategoryOptions,
-				truckType,
-				10
-		);
-
-		WaitUtils.safeClick(driver, saveTruckCategoryButton);
-		logger.info("Vehicle category selected and saved: " + truckType);
-	}
-
 	public void clickOntheChallan() {
-		WaitUtils.safeClick(driver, createChallanIcon);
+		WebElement challanBtn = WaitUtils.waitForElementToBeClickable(
+				driver.findElement(By.xpath("//img[@alt='Create Challan']"))
+		);
+		challanBtn.click();
 		logger.info("Clicked on Create Challan icon");
-	}
-
-	// ---------------- VALIDATIONS ----------------
-
-	public static String getTripSuccessMessage(WebDriver driver, Logger logger) {
-		String message = WaitUtils.waitForVisible(driver, By.cssSelector("div.notice.flash"))
-				.getText()
-				.trim();
-
-		logger.info("Trip success message: " + message);
-		return message;
 	}
 }
