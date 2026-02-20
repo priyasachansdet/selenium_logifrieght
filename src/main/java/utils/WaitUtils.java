@@ -1,77 +1,140 @@
 package utils;
 
-import java.time.Duration;
-import java.util.List;
-
-import org.openqa.selenium.*;
+import base.DriverInitialization;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
+import java.time.Duration;
+import java.util.List;
+
 public class WaitUtils {
 
-    private static final int TIMEOUT = 30;
+    private static final int DEFAULT_TIMEOUT = 10;
 
-    private static WebDriverWait wait(WebDriver driver) {
-        return new WebDriverWait(driver, Duration.ofSeconds(TIMEOUT));
+    private static WebDriver getDriver() {
+        return DriverInitialization.getDriver();
     }
 
-    // ---------------- BLOCK UI ----------------
-
-    public static void waitForBlockUI(WebDriver driver) {
-        wait(driver).until(d ->
-                d.findElements(By.cssSelector("div.blockUI.blockOverlay")).isEmpty()
-        );
+    private static WebDriverWait getWait(int timeoutInSeconds) {
+        return new WebDriverWait(getDriver(), Duration.ofSeconds(timeoutInSeconds));
     }
 
-    // ---------------- VISIBILITY ----------------
+    // ======================
+    // Existing single element methods
+    // ======================
 
-    public static WebElement waitForVisible(WebDriver driver, By locator) {
-        waitForBlockUI(driver);
-        return wait(driver).until(
-                ExpectedConditions.visibilityOfElementLocated(locator)
-        );
+    public static WebElement waitForElementToBeVisible(WebElement element) {
+        return getWait(DEFAULT_TIMEOUT)
+                .until(ExpectedConditions.visibilityOf(element));
     }
 
-    // ---------------- CLICK ----------------
+    public static WebElement waitForElementToBeVisible(WebElement element, int timeout) {
+        return getWait(timeout)
+                .until(ExpectedConditions.visibilityOf(element));
+    }
 
-    public static void safeClick(WebDriver driver, By locator) {
-        for (int i = 0; i < 3; i++) {
-            try {
-                waitForBlockUI(driver);
-                wait(driver).until(
-                        ExpectedConditions.elementToBeClickable(locator)
-                ).click();
-                return;
-            } catch (StaleElementReferenceException |
-                     ElementClickInterceptedException e) {
-                // retry
-            }
+    public static WebElement waitForElementToBeClickable(WebElement element) {
+        return getWait(DEFAULT_TIMEOUT)
+                .until(ExpectedConditions.elementToBeClickable(element));
+    }
+
+    public static boolean waitForElementToBeInvisible(WebElement element) {
+        return getWait(DEFAULT_TIMEOUT)
+                .until(ExpectedConditions.invisibilityOf(element));
+    }
+
+    public static void customWait(int seconds) {
+        try {
+            Thread.sleep(seconds * 1000L);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
         }
-        throw new RuntimeException("Unable to click element: " + locator);
     }
 
-    // ---------------- SEND KEYS ----------------
+    // ======================
+    // By locator methods
+    // ======================
 
-    public static void safeSendKeys(WebDriver driver, By locator, String text) {
-        for (int i = 0; i < 3; i++) {
-            try {
-                WebElement element = waitForVisible(driver, locator);
-                element.clear();
-                element.sendKeys(text);
-                return;
-            } catch (StaleElementReferenceException e) {
-                // retry
-            }
+    public static WebElement waitForElementPresence(By locator) {
+        return getWait(DEFAULT_TIMEOUT)
+                .until(ExpectedConditions.presenceOfElementLocated(locator));
+    }
+
+    public static WebElement waitForElementPresence(By locator, int timeout) {
+        return getWait(timeout)
+                .until(ExpectedConditions.presenceOfElementLocated(locator));
+    }
+
+    public static WebElement waitForElementVisibility(By locator) {
+        return getWait(DEFAULT_TIMEOUT)
+                .until(ExpectedConditions.visibilityOfElementLocated(locator));
+    }
+
+    public static WebElement waitForElementVisibility(By locator, int timeout) {
+        return getWait(timeout)
+                .until(ExpectedConditions.visibilityOfElementLocated(locator));
+    }
+
+    public static WebElement waitForElementToBeClickable(By locator) {
+        return getWait(DEFAULT_TIMEOUT)
+                .until(ExpectedConditions.elementToBeClickable(locator));
+    }
+
+    public static WebElement waitForElementToBeClickable(By locator, int timeout) {
+        return getWait(timeout)
+                .until(ExpectedConditions.elementToBeClickable(locator));
+    }
+
+    public static List<WebElement> waitForElementsToBeVisible(By locator, int timeout) {
+        return getWait(timeout).until(ExpectedConditions.visibilityOfAllElementsLocatedBy(locator));
+    }
+
+    public static List<WebElement> waitForElementsToBeVisible(By locator) {
+        return waitForElementsToBeVisible(locator, DEFAULT_TIMEOUT);
+    }
+
+    // ======================
+    // ✅ New methods for list of elements
+    // ======================
+
+    /**
+     * Wait for all elements in the list to be visible (default timeout)
+     */
+    public static List<WebElement> waitForElementsToBeVisible(List<WebElement> elements) {
+        return getWait(DEFAULT_TIMEOUT)
+                .until(ExpectedConditions.visibilityOfAllElements(elements));
+    }
+
+    /**
+     * Wait for all elements in the list to be visible (custom timeout)
+     */
+    public static List<WebElement> waitForElementsToBeVisible(List<WebElement> elements, int timeout) {
+        return getWait(timeout)
+                .until(ExpectedConditions.visibilityOfAllElements(elements));
+    }
+
+    /**
+     * Wait for each element in the list to be clickable (default timeout)
+     */
+    public static List<WebElement> waitForElementsToBeClickable(List<WebElement> elements) {
+        WebDriverWait wait = getWait(DEFAULT_TIMEOUT);
+        for (WebElement element : elements) {
+            wait.until(ExpectedConditions.elementToBeClickable(element));
         }
-        throw new RuntimeException("Unable to send keys to: " + locator);
+        return elements;
     }
 
-    // ---------------- ALERT ----------------
-
-    public static Alert waitForAlert(WebDriver driver) {
-        return wait(driver).until(ExpectedConditions.alertIsPresent());
-    }
-    public static WebElement waitForVisibility(WebDriver driver, By locator) {
-        return waitForVisible(driver, locator);
+    /**
+     * Wait for each element in the list to be clickable (custom timeout)
+     */
+    public static List<WebElement> waitForElementsToBeClickable(List<WebElement> elements, int timeout) {
+        WebDriverWait wait = getWait(timeout);
+        for (WebElement element : elements) {
+            wait.until(ExpectedConditions.elementToBeClickable(element));
+        }
+        return elements;
     }
 }

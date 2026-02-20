@@ -1,10 +1,13 @@
 package pageobjects;
 
 import java.time.Duration;
-import java.util.List;
-
 import org.apache.logging.log4j.Logger;
-import org.openqa.selenium.*;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -12,154 +15,83 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import utils.CommonUtils;
 
 public class RecordDeliveryPage {
+	WebDriver driver;
+	WebDriverWait wait;
+	public String statusText;
+	public String tripStatusText;
+	Logger logger;
 
-	private WebDriver driver;
-	private WebDriverWait wait;
-	private Logger logger;
-
-	private String statusText;
-	private String tripStatusText;
-
-	// ---------------- CONSTRUCTOR ----------------
-
-	public RecordDeliveryPage(WebDriver driver, Logger logger) {
+	public RecordDeliveryPage(WebDriver driver,Logger logger) {
 		this.driver = driver;
-		this.logger = logger;
-		this.wait = new WebDriverWait(driver, Duration.ofSeconds(45));
-		PageFactory.initElements(driver, this); // safe (no dynamic elements here)
+		this.logger=logger;
+		this.wait = new WebDriverWait(driver, Duration.ofSeconds(30));
+		PageFactory.initElements(driver, this);
 	}
 
-	// ---------------- LOCATORS (By only for dynamic elements) ----------------
 
-	private final By recordDeliveryButtonBy =
-			By.xpath("//a[./img[@title='Record Delivery']]");
+	@FindBy(xpath="//img[@original-title='Record Delivery']")
+	WebElement recordDeliveryButton;
 
-	private final By deliveryTimeInputBy =
-			By.id("default_delivery_time");
+	@FindBy(xpath="//input[@id='default_delivery_time']")
+	WebElement deliveryTimeInputbox;
 
-	private final By recordDeliveryTableBy =
-			By.id("bulk_record_delivery_table");
+	@FindBy(xpath="//table[@id='bulk_record_delivery_table']//input[@class='lr_select']")
+	WebElement checkBox;
 
-	private final By lrCheckBoxesBy =
-			By.xpath("//table[@id='bulk_record_delivery_table']//input[contains(@class,'lr_select')]");
-
-	private final By submitButtonBy =
-			By.xpath("//span//button[text()='Submit']");
-
-	private final By deliveredStatusCellBy =
-			By.xpath("//table//tbody/tr/td[@class='noprint']/a");
-
-	private final By tripStatusBy =
-			By.xpath("//div[@class='primary']//h3");
-
-	// ---------------- ACTION METHODS ----------------
+	@FindBy(xpath="//span//button[text()='Submit']")
+	WebElement submitButton;
 
 	public void clickOnRecordDeliveryButton() {
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
-		// 1️⃣ Wait until Record Delivery button is clickable
-		WebElement recordDeliveryBtn =
-				wait.until(ExpectedConditions.elementToBeClickable(recordDeliveryButtonBy));
+		WebElement recordDeliveryBtn = wait.until(ExpectedConditions.presenceOfElementLocated(
+				By.xpath("//a[./img[@title='Record Delivery']]")));
 
-		// 2️⃣ Scroll + JS click (safe)
-		((JavascriptExecutor) driver).executeScript(
-				"arguments[0].scrollIntoView(true); arguments[0].click();",
-				recordDeliveryBtn
-		);
-
-		logger.info("Clicked on Record Delivery button");
-
-		// 3️⃣ WAIT until Record Delivery page is fully loaded
-		wait.until(ExpectedConditions.visibilityOfElementLocated(recordDeliveryTableBy));
-
-		logger.info("Record Delivery page loaded successfully");
+		((JavascriptExecutor) driver).executeScript("arguments[0].click();", recordDeliveryBtn);
 	}
 
-	/**
-	 * Safe time update
-	 * - Skips if field not present
-	 * - No exception thrown
-	 */
+
 	public void updateDeliveryTimeByTwoMinutes() {
 
-		List<WebElement> timeFields = driver.findElements(deliveryTimeInputBy);
-
-		if (timeFields.isEmpty()) {
-			logger.warn("Delivery time input not present. Skipping update.");
-			return;
-		}
-
-		WebElement inputBox =
-				wait.until(ExpectedConditions.visibilityOf(timeFields.get(0)));
-
-		String currentTime = inputBox.getAttribute("value");
-
-		if (currentTime == null || currentTime.isEmpty()) {
-			logger.warn("Delivery time is empty. Skipping update.");
-			return;
-		}
-
+		String currentTime = driver.findElement(By.xpath("//input[@id='default_delivery_time']")).getAttribute("value");
 		String updatedTime = CommonUtils.addMinutesToTime(currentTime, 2);
 
-		inputBox.click();
+		WebElement inputBox = driver.findElement(By.xpath("//input[@id='default_delivery_time']"));
 		inputBox.clear();
 		inputBox.sendKeys(updatedTime);
+		logger.info("Updated delivery time by two minutes: " + updatedTime);
 
-		logger.info("Updated delivery time to: " + updatedTime);
 	}
 
-	/**
-	 * ✅ MOST IMPORTANT FIX
-	 * - No @FindBy
-	 * - Waits for table
-	 * - Waits for rows
-	 * - JS click
-	 */
 	public void selectCheckBox() {
 
-		// 1️⃣ Wait for table to be visible
-		wait.until(ExpectedConditions.visibilityOfElementLocated(recordDeliveryTableBy));
+		checkBox.click();
+		logger.info("Selected checkbox for consignment");
 
-		// 2️⃣ Wait until at least one LR checkbox is present
-		wait.until(driver -> driver.findElements(lrCheckBoxesBy).size() > 0);
-
-		// 3️⃣ Fetch checkbox dynamically
-		WebElement checkbox = driver.findElements(lrCheckBoxesBy).get(0);
-
-		// 4️⃣ Scroll & JS click (most reliable)
-		((JavascriptExecutor) driver)
-				.executeScript("arguments[0].scrollIntoView(true);", checkbox);
-
-		((JavascriptExecutor) driver)
-				.executeScript("arguments[0].click();", checkbox);
-
-		logger.info("Selected LR checkbox for delivery");
 	}
+
 
 	public void clickOnSubmitButton() {
 
-		WebElement submitButton =
-				wait.until(ExpectedConditions.elementToBeClickable(submitButtonBy));
-
-		((JavascriptExecutor) driver)
-				.executeScript("arguments[0].click();", submitButton);
-
+		submitButton.click();
 		logger.info("Clicked on Submit button");
+
 	}
 
-	// ---------------- VALIDATIONS ----------------
-
-	public boolean isConsignmentDelivered() {
+	public boolean isConsignmentDelivered(WebDriver driver) {
 		try {
-			WebElement statusCell =
-					wait.until(ExpectedConditions.visibilityOfElementLocated(deliveredStatusCellBy));
+			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+			WebElement statusCell = wait.until(ExpectedConditions.visibilityOfElementLocated(
+					By.xpath("//table//tbody/tr/td[@class='noprint']/a")));
 
 			statusText = statusCell.getText().trim();
-			logger.info("Consignment status: " + statusText);
+			logger.info("Consignment status text: " + statusText);
+
+			System.out.println("Status Text: " + statusText);
 
 			return statusText.equalsIgnoreCase("Delivered");
-
-		} catch (TimeoutException e) {
-			logger.error("Delivery status not visible within timeout", e);
+		} catch (Exception e) {
+			logger.error("Failed to get delivery status: " + e.getMessage());
 			statusText = "";
 			return false;
 		}
@@ -170,31 +102,11 @@ public class RecordDeliveryPage {
 	}
 
 	public String getTripColsedText() {
-
-		WebElement tripStatusElement =
-				wait.until(ExpectedConditions.visibilityOfElementLocated(tripStatusBy));
-
-		tripStatusText = tripStatusElement.getText().trim();
-		logger.info("Trip status text: " + tripStatusText);
-
+		WebElement tripStausTextElement = driver.findElement(By.xpath("//div[@class='primary']//h3"));
+		tripStatusText = tripStausTextElement.getText();
+		System.out.println("Trip Status Text: " + tripStatusText);
 		return tripStatusText;
 	}
 
-	/**
-	 * Optional wait if backend is slow
-	 */
-	public boolean waitUntilConsignmentDelivered() {
 
-		By deliveredStatusBy =
-				By.xpath("//span[contains(text(),'Delivered') or contains(text(),'DELIVERED')]");
-
-		try {
-			wait.until(ExpectedConditions.refreshed(
-					ExpectedConditions.visibilityOfElementLocated(deliveredStatusBy)
-			));
-			return true;
-		} catch (TimeoutException e) {
-			return false;
-		}
-	}
 }

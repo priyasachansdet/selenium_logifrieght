@@ -12,6 +12,7 @@ import org.testng.annotations.BeforeClass;
 
 import configproperties.PropertiesFileReader;
 import pageobjects.LoginPage;
+import pageobjects.LoginPage2;
 
 public class BaseTest {
 

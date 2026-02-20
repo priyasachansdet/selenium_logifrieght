@@ -69,19 +69,17 @@ public class LoginPage {
 	@FindBy(xpath="//input[@id='KmsiCheckboxField']")
 	private WebElement checkBox;
 	
-	// @FindBy(xpath="//div[@id='threeColumnRollupContainer']")
-	@FindBy(xpath="//div[@data-folder-name='logipace' and @role='treeitem' ]//span[text()='logipace']")
-	 private WebElement otherEmails;
+//	 @FindBy(xpath="//div[@id='threeColumnRollupContainer']")
+@FindBy(xpath="//div[@data-folder-name='logipace' and @role='treeitem' ]//span[text()='logipace']")
+private WebElement otherEmails;
 	
     @FindBy(xpath = "//div[@aria-label='Message list']//*[contains(@aria-label,'Unread ')]")
-    private List<WebElement> unreadEmails;  
+    private List<WebElement> unreadEmails;
 
-	/*
-	 * @FindBy(xpath = "//div[@id='UniqueMessageBody_2']") private WebElement
-	 * emailBody;
-	 */
-    
-    @FindBy(xpath="//button[@id='loginOtpButton' and @type='submit']")
+	@FindBy(xpath = "//div[contains(@id, 'UniqueMessageBody')]")
+	private WebElement emailBody;
+
+	@FindBy(xpath="//button[@id='loginOtpButton' and @type='submit']")
    	private WebElement otpsubmitandverifyBtn; 
     
     
@@ -138,10 +136,10 @@ public class LoginPage {
 	public void loginIntoApplication() throws InterruptedException {
 	    logger.info("Starting login process...");
 
-	    String username = PropertiesFileReader.getCreadProperty("app.username");
-	    String password = PropertiesFileReader.getCreadProperty("app.password");
-	    String email = PropertiesFileReader.getCreadProperty("email.username");
-	    String emailPassword = PropertiesFileReader.getCreadProperty("email.password");
+	    String username = PropertiesFileReader.getProperty("app.username");
+	    String password = PropertiesFileReader.getProperty("app.password");
+	    String email = PropertiesFileReader.getProperty("email.username");
+	    String emailPassword = PropertiesFileReader.getProperty("email.password");
 
 	    logger.info("Entering username: " + username);
 	    enterUsername(username);
@@ -203,11 +201,11 @@ public class LoginPage {
        } catch (Exception ignored) {}
 
        
-      // wait.until(ExpectedConditions.elementToBeClickable(otherEmails));
-       //Thread.sleep(3000);
+       wait.until(ExpectedConditions.elementToBeClickable(otherEmails));
+       Thread.sleep(3000);
 
-      // otherEmails.click();
-       Thread.sleep(4000);
+       otherEmails.click();
+       Thread.sleep(3000);
       // wait.until(ExpectedConditions.visibilityOfAllElements(unreadEmails));
        List<WebElement> unreadEmails = wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(
     		    By.xpath("//div[@aria-label='Message list']//*[contains(@aria-label,'Unread ')]")
@@ -219,10 +217,7 @@ public class LoginPage {
        }
 
        unreadEmails.get(0).click();
-       Thread.sleep(3000);
-       WebElement emailBody = wait.until(ExpectedConditions.visibilityOfElementLocated(
-    		    By.xpath("//div[contains(@id,'UniqueMessageBody')]")
-    		));
+
        wait.until(ExpectedConditions.visibilityOf(emailBody));
        String emailText = emailBody.getText();
 

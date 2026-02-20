@@ -7,7 +7,7 @@ import org.testng.annotations.DataProvider;
 
 public class DataProviderManager {
 	
-	public static String manualPath = System.getProperty("user.dir") + File.separator + "testData" + File.separator + "LogifrieghtTestData.xlsx";
+	public static String manualPath = System.getProperty("user.dir") + File.separator + "testData" + File.separator + "OutboundLogifrieghtTestData.xlsx";
 	
 	public static String uploadpath = System.getProperty("user.dir") + File.separator + "testData" + File.separator + "uploadFilesTestData.xlsx";
 
@@ -59,6 +59,13 @@ public Object[][] getASOBselectionData() throws IOException{
 	return ExcelUtils.getTestData(uploadpath, "AsobCCusingufData");
 
 }
+
+	//DataProvider Dropdown selection for ASOB Pickup creation
+	@DataProvider(name="AsobPCusingUfData")
+	public Object[][] getASOBPickupselectionData() throws IOException{
+		return ExcelUtils.getTestData(uploadpath, "AsobPickupCusingUfData");
+
+	}
 
 //Dataprovider for PickRequest Creation 
 

@@ -5,6 +5,8 @@ import java.time.Duration;
 import java.util.List;
 import org.apache.logging.log4j.Logger;
 
+import org.openqa.selenium.By;
+import org.openqa.selenium.StaleElementReferenceException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -16,15 +18,15 @@ import utils.CommonUtils;
 
 public class PlannerLanePageObjects {
 
-    WebDriver driver;
-    WebDriverWait wait;
-    Logger logger;
+     WebDriver driver;
+     WebDriverWait wait;
+     Logger logger;
 
     public PlannerLanePageObjects(WebDriver driver,Logger logger) {
-        this.driver=driver;
-        this.logger=logger;
-        this.wait=new WebDriverWait(driver, Duration.ofSeconds(30));
-        PageFactory.initElements(driver, this);
+    	this.driver=driver;
+    	this.logger=logger;
+		this.wait=new WebDriverWait(driver, Duration.ofSeconds(30));
+		PageFactory.initElements(driver, this);
     }
 
     @FindBy(xpath="//div[@id='bookings_tabnav']//li//a[text()='Planner']")
@@ -41,29 +43,29 @@ public class PlannerLanePageObjects {
 
     @FindBy(xpath="//input[@type='radio' and @value='is_delivery_lane']")
     WebElement deliveryRadioButton;
-
+    
     // For shipper Selction
-
+    
     @FindBy(xpath="//div[@id='shipper_id_chosen']//a[contains(@class, 'chosen-single')]")
     WebElement shipperdropDownElement;
-
+    
     @FindBy(xpath="//div[@id='shipper_id_chosen']//input[@class='chosen-search-input']")
     WebElement shipperInputfield;
-
+    
     @FindBy(xpath="//div[@id='shipper_id_chosen']//ul[@class='chosen-results']/li")
     List<WebElement> shipperOptions;
-
+    
     //Origin Selection
     @FindBy(xpath="//div[@id='facility_id_chosen']//a[contains(@class, 'chosen-single')]")
     WebElement origindropDownElement;
-
+    
     @FindBy(xpath="//div[@id='facility_id_chosen']//input[contains(@class, 'chosen-search-input')]")
     WebElement originInputFiled;
-
+    
     @FindBy(xpath="//div[@id='facility_id_chosen']//ul[@class='chosen-results']/li")
     List<WebElement> originOptions;
-
-    //Lane and search for Lr  Elements
+    
+    //Lane and search for Lr  Elements 
     @FindBy(xpath = "//table[@class='invisible_table data zebra']//strong/a")
     public List<WebElement> laneElements;
 
@@ -96,19 +98,18 @@ public class PlannerLanePageObjects {
 
     @FindBy(xpath="//div//button[text()='Create new trip']")
     public WebElement createTripButton;
-
+    
     @FindBy(xpath="//button[text()='Create Trip']")
     public WebElement createTripButtonInpopup;
-
+    
     @FindBy(xpath="//div[@class='modal-footer']//button[text()='Close']")
     public WebElement popUpcloseElement;
 
     @FindBy(xpath = "//a[contains(text(), 'ASOB_CK01_TRAILER_OB New')]")
     public WebElement laneName;
-    @FindBy(xpath = "/html/body/div/div[3]/div/div[2]/div[2]/form[1]/input[3]")
-    public WebElement searchTextBox;
-    @FindBy(xpath = "/html/body/div/div[3]/div/div[2]/div[2]/form[1]/input[4]")
-    public WebElement searchButton2;
+    private final By searchTextBox = By.xpath("//div[@id='content']//div//input[@id='search_text_field']\n" +
+            " ");
+    private final By searchButton2 = By.xpath("//div[@id='content']//div//input[@id='search_submit']");
 
 
     public void clickOnPlannerButton() {
@@ -158,19 +159,41 @@ public class PlannerLanePageObjects {
         logger.info("Searched for LR and initiated trip creation: " + lrNumber);
     }
 
-    public void clikOnCreateTripInPopup() {
+    public void clikOnCreateTripInPopup() throws InterruptedException {
+        Thread.sleep(8000);
         wait.until(ExpectedConditions.elementToBeClickable(createTripButtonInpopup)).click();
         logger.info("Clicked on Create Trip button in popup");
     }
 
     public void searchForLr(String searchValue) {
 
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        int attempts = 0;
 
-        searchTextBox.clear();
-        searchTextBox.sendKeys(searchValue);
+        while (attempts < 3) {
+            try {
 
-        wait.until(ExpectedConditions.elementToBeClickable(searchButton));
-        searchButton2.click();
+                WebElement input = wait.until(
+                        ExpectedConditions.elementToBeClickable(searchTextBox));
+
+                input.clear();
+                input.sendKeys(searchValue);
+
+                WebElement button = wait.until(
+                        ExpectedConditions.elementToBeClickable(searchButton2));
+
+                button.click();
+
+                logger.info("Searched using value: " + searchValue);
+                return;
+
+            } catch (StaleElementReferenceException e) {
+                attempts++;
+                logger.warn("Retrying search due to stale element...");
+            }
+        }
+
+        throw new RuntimeException("Unable to perform search due to repeated stale element issue.");
     }
-}
+    }
+
+
