@@ -69,11 +69,11 @@ public class PtlChallanPage {
             String expectedOption
     ) {
 
-        // Open dropdown
-        WaitUtils.safeClick(driver, dropdownLocator);
-
-        // Type search text
-        WaitUtils.safeSendKeys(driver, inputLocator, searchText);
+//        // Open dropdown
+//        WaitUtils.safeClick(driver, dropdownLocator);
+//
+//        // Type search text
+//        WaitUtils.safeSendKeys(driver, inputLocator, searchText);
 
         // Find suggestions fresh every time
         for (WebElement suggestion : driver.findElements(suggestionLocator)) {

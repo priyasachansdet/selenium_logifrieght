@@ -33,10 +33,10 @@ public class UploadPage {
 
 	// ---------------- ACTIONS ----------------
 
-	public void clickOnUploadButton() {
-		WaitUtils.safeClick(driver, uploadButton);
-		logger.info("Clicked on Upload button");
-	}
+//	public void clickOnUploadButton() {
+//		WaitUtils.safeClick(driver, uploadButton);
+//		logger.info("Clicked on Upload button");
+//	}
 
 	public void uploadFile(String relativeFilePath) {
 		CommonUtils.uploadFile(
@@ -47,18 +47,18 @@ public class UploadPage {
 		logger.info("File uploaded: " + relativeFilePath);
 	}
 
-	public void clickOnSubmitButton() {
-		WaitUtils.safeClick(driver, uploadSubmitButton);
-		logger.info("Clicked on Upload Submit button");
-	}
+//	public void clickOnSubmitButton() {
+//		WaitUtils.safeClick(driver, uploadSubmitButton);
+//		logger.info("Clicked on Upload Submit button");
+//	}
 
-	public String getUploadSuccessMessage() {
-		String message =
-				WaitUtils.waitForVisible(driver, successMessage)
-						.getText()
-						.trim();
-
-		logger.info("Upload success message: " + message);
-		return message;
-	}
+//	public String getUploadSuccessMessage() {
+//		String message =
+//				WaitUtils.waitForVisible(driver, successMessage)
+//						.getText()
+//						.trim();
+//
+//		logger.info("Upload success message: " + message);
+//		return message;
+//	}
 }

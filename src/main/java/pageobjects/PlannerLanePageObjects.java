@@ -5,6 +5,8 @@ import java.time.Duration;
 import java.util.List;
 import org.apache.logging.log4j.Logger;
 
+import org.openqa.selenium.By;
+import org.openqa.selenium.StaleElementReferenceException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -105,10 +107,9 @@ public class PlannerLanePageObjects {
 
     @FindBy(xpath = "//a[contains(text(), 'ASOB_CK01_TRAILER_OB New')]")
     public WebElement laneName;
-    @FindBy(xpath = "/html/body/div/div[3]/div/div[2]/div[2]/form[1]/input[3]")
-    public WebElement searchTextBox;
-    @FindBy(xpath = "/html/body/div/div[3]/div/div[2]/div[2]/form[1]/input[4]")
-    public WebElement searchButton2;
+    private final By searchTextBox = By.xpath("//div[@id='content']//div//input[@id='search_text_field']\n" +
+            " ");
+    private final By searchButton2 = By.xpath("//div[@id='content']//div//input[@id='search_submit']");
 
 
     public void clickOnPlannerButton() {
@@ -158,19 +159,39 @@ public class PlannerLanePageObjects {
         logger.info("Searched for LR and initiated trip creation: " + lrNumber);
     }
 
-    public void clikOnCreateTripInPopup() {
+    public void clikOnCreateTripInPopup() throws InterruptedException {
+        Thread.sleep(8000);
         wait.until(ExpectedConditions.elementToBeClickable(createTripButtonInpopup)).click();
         logger.info("Clicked on Create Trip button in popup");
     }
 
     public void searchForLr(String searchValue) {
 
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        int attempts = 0;
 
-        searchTextBox.clear();
-        searchTextBox.sendKeys(searchValue);
+        while (attempts < 3) {
+            try {
 
-        wait.until(ExpectedConditions.elementToBeClickable(searchButton));
-        searchButton2.click();
+                WebElement input = wait.until(
+                        ExpectedConditions.elementToBeClickable(searchTextBox));
+
+                input.clear();
+                input.sendKeys(searchValue);
+
+                WebElement button = wait.until(
+                        ExpectedConditions.elementToBeClickable(searchButton2));
+
+                button.click();
+
+                logger.info("Searched using value: " + searchValue);
+                return;
+
+            } catch (StaleElementReferenceException e) {
+                attempts++;
+                logger.warn("Retrying search due to stale element...");
+            }
+        }
+
+        throw new RuntimeException("Unable to perform search due to repeated stale element issue.");
     }
 }

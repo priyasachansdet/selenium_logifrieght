@@ -26,7 +26,7 @@ public class RunInboundFTLFactory {
 		// 🔹 Create test instances dynamically
 		Object[] tests = new Object[runs];
 		for (int i = 0; i < runs; i++) {
-			tests[i] = new InboundFTLConsignmentFlow100Times(i + 1);
+			tests[i] = new BulkLRCreationForOutbound(i + 1);
 		}
 
 		return tests;
