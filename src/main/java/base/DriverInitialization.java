@@ -1,4 +1,5 @@
 package base;
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
@@ -12,71 +13,81 @@ import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class DriverInitialization {
 
+	private static ThreadLocal<WebDriver> threadDriver = new ThreadLocal<>();
 
-	//ThreadLocal<WebDriver> to avoid conflicts during parallel test execution And Cross BrowserExecution.
-	// For Avoiding Synchronization issues.
+	public static WebDriver getDriver() {
 
-	 private static ThreadLocal<WebDriver> threadDriver = new ThreadLocal<>();
+		if (threadDriver.get() == null) {
 
-	    public static WebDriver getDriver() {
-	        if (threadDriver.get() == null) {
-	            String browser = System.getProperty("browser");
-	            if (browser == null || browser.isEmpty()) {
-	                browser = PropertiesFileReader.getProperty("browser");
-	            }
-	            boolean headless = Boolean.parseBoolean(System.getProperty("headless",PropertiesFileReader.getProperty("headless")));
+			String browser = System.getProperty("browser");
 
-	            switch (browser.toLowerCase()) {//.driverVersion("141.0.7390.123")
-	                case "chrome":
-						WebDriverManager.chromedriver().driverVersion(" 145.0.7632.45").setup();
+			if (browser == null || browser.isEmpty()) {
+				browser = PropertiesFileReader.getProperty("browser");
+			}
 
-						ChromeOptions chromeOptions = new ChromeOptions();
-	                    if (headless) {
-	                        chromeOptions.addArguments("--headless","--window-size=1920,1080");
-	                    }
-	                    threadDriver.set(new ChromeDriver(chromeOptions));
-	                    break;
+			boolean headless = Boolean.parseBoolean(
+					System.getProperty("headless", PropertiesFileReader.getProperty("headless")));
 
-	                case "firefox":
-	                    WebDriverManager.firefoxdriver().setup();
-	                    FirefoxOptions firefoxOptions = new FirefoxOptions();
-	                    if (headless) {
-	                        firefoxOptions.addArguments("-headless", "--window-size=1920,1080");
-	                    }
-	                    threadDriver.set(new FirefoxDriver(firefoxOptions));
-	                    break;
+			switch (browser.toLowerCase()) {
 
-	                case "edge":
-	                    WebDriverManager.edgedriver().setup();
-	                    EdgeOptions edgeOptions = new EdgeOptions();
-	                    if (headless) {
-	                        edgeOptions.addArguments("--headless","--window-size=1920,1080");
-	                    }
-	                    threadDriver.set(new EdgeDriver(edgeOptions));
-	                    break;
+				case "chrome":
 
-	                default:
-	                    throw new RuntimeException("Unsupported browser: " + browser);
-	            }
-	            threadDriver.get().manage().window().maximize();
-	        }
-	        return threadDriver.get();
-	    }
+					ChromeOptions chromeOptions = new ChromeOptions();
+					chromeOptions.addArguments("--disable-notifications");
 
-	    public static String getBrowser() {
-	        String browser = System.getProperty("browser");
-	        if (browser == null || browser.isEmpty()) {
-	            browser = PropertiesFileReader.getProperty("browser");
-	        }
-	        return browser;
-	    }
+					if (headless) {
+						chromeOptions.addArguments("--headless=new", "--window-size=1920,1080");
+					}
 
-	    public static void quitDriver() {
-	        if (threadDriver.get() != null) {
-	            threadDriver.get().quit();
-	            threadDriver.remove(); // Important: remove ThreadLocal reference
-	        }
-	    }
+					threadDriver.set(new ChromeDriver(chromeOptions));
+					break;
+
+				case "firefox":
+
+					WebDriverManager.firefoxdriver().setup();
+
+					FirefoxOptions firefoxOptions = new FirefoxOptions();
+					if (headless) {
+						firefoxOptions.addArguments("-headless");
+					}
+
+					threadDriver.set(new FirefoxDriver(firefoxOptions));
+					break;
+
+				case "edge":
+
+					WebDriverManager.edgedriver().setup();
+
+					EdgeOptions edgeOptions = new EdgeOptions();
+					if (headless) {
+						edgeOptions.addArguments("--headless=new", "--window-size=1920,1080");
+					}
+
+					threadDriver.set(new EdgeDriver(edgeOptions));
+					break;
+
+				default:
+					throw new RuntimeException("Unsupported browser: " + browser);
+			}
+
+			threadDriver.get().manage().window().maximize();
+		}
+
+		return threadDriver.get();
+	}
+	public static String getBrowser() {
+		String browser = System.getProperty("browser");
+		if (browser == null || browser.isEmpty()) {
+			browser = PropertiesFileReader.getProperty("browser");
+		}
+		return browser;
+	}
+
+	public static void quitDriver() {
+
+		if (threadDriver.get() != null) {
+			threadDriver.get().quit();
+			threadDriver.remove();
+		}
+	}
 }
-
-
