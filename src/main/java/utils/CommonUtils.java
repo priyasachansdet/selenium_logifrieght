@@ -585,4 +585,50 @@ public class CommonUtils {
 
 	public static void sleep(int i) {
 	}
+	public static void refreshUntilElementHasText(WebDriver driver) {
+		while (true) {
+			try {
+				WebElement element = driver.findElement(By.xpath("(//table//tr//td[5])[1]"));
+				String text = element.getText().trim();
+				if (!text.isEmpty() && text.equalsIgnoreCase("Completed")) {
+					System.out.println("✅ Element text found: " + text);
+					break;
+				}
+			} catch (Exception e) {
+				// Ignore and try again
+			}
+
+			driver.navigate().refresh();
+			try {
+				Thread.sleep(1000); // Wait 1 second between refreshes
+			} catch (InterruptedException e) {
+				e.printStackTrace();
+			}
+		}
+	}
+
+
+	// In upload file functionality test for validating to get Invoice has empty
+
+	public static void refreshUntilElementHasValueForInvoice(WebDriver driver) {
+		while (true) {
+			try {
+				WebElement element = driver.findElement(By.xpath("//div[@id='div_multi_edit_rates_is_market_vehicle']//p[contains(text(),'Invoice#:')]//a"));
+				String text = element.getText().trim();
+				if (!text.isEmpty()) {
+					System.out.println("✅ Element text found: " + text);
+					break;
+				}
+			} catch (Exception e) {
+				// Ignore and try again
+			}
+
+			driver.navigate().refresh();
+			try {
+				Thread.sleep(1000); // Wait 1 second between refreshes
+			} catch (InterruptedException e) {
+				e.printStackTrace();
+			}
+		}
+	}
 }

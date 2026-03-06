@@ -4,8 +4,12 @@ import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
 import utils.CommonUtils;
 import utils.WaitUtils;
+
+import java.util.List;
 
 public class UploadPage {
 
@@ -27,9 +31,34 @@ public class UploadPage {
 
 	private final By uploadSubmitButton =
 			By.xpath("//button[normalize-space()='Submit']");
+	@FindBy(xpath="//div[@id='file_upload_import_translation_header_id_chosen']//a")
+	WebElement importTranslationDropdown;
+	@FindBy(xpath="//div[@id='file_upload_shipper_id_chosen']//a")
+	WebElement shipperDropdown;
+
+	@FindBy(xpath="//div[@id='file_upload_shipper_id_chosen']//input")
+	WebElement shipperInputBox;
+
+	@FindBy(xpath="//div[@id='file_upload_shipper_id_chosen']//ul[@class='chosen-results']//li")
+	List<WebElement> shipperlist;
+	@FindBy(xpath="//div[@id='file_upload_action_chosen']//a")
+	WebElement transactionDropdown;
+
+	@FindBy(xpath="//div[@id='file_upload_action_chosen']//input")
+	WebElement transactionInputbox;
+
+	@FindBy(xpath="//div[@id='file_upload_action_chosen']//ul[@class='chosen-results']//li")
+	List<WebElement> transactionlist;
+
+	@FindBy(xpath="//div[@id='file_upload_import_translation_header_id_chosen']//input[@type='text']")
+	WebElement importTranslationinputbox;
+
+	@FindBy(xpath="//div[@id='file_upload_import_translation_header_id_chosen']//ul[@class='chosen-results']//li")
+	List<WebElement> importTranslationlist;
 
 	private final By successMessage =
 			By.cssSelector("div.notice.flash");
+
 
 	// ---------------- ACTIONS ----------------
 
@@ -45,6 +74,22 @@ public class UploadPage {
 				relativeFilePath
 		);
 		logger.info("File uploaded: " + relativeFilePath);
+	}
+
+
+	public void selectTransaction(String transctioninput) {
+		logger.info("Selecting transaction: " + transctioninput);
+		CommonUtils.selectDropDownbySerchingwithSomeINputText(driver, transactionDropdown, transactionInputbox, transactionlist, transctioninput);
+	}
+
+	public void selectImportTranslation(String importTransalation) {
+		logger.info("Selecting import translation: " + importTransalation);
+		CommonUtils.selectDropDownbySerchingwithSomeINputText(driver, importTranslationDropdown, importTranslationinputbox, importTranslationlist, importTransalation);
+	}
+
+	public void selectShipper(String shipper) {
+		logger.info("Selecting shipper: " + shipper);
+		CommonUtils.selectDropDownbySerchingwithSomeINputText(driver, shipperDropdown, shipperInputBox, shipperlist, shipper);
 	}
 
 //	public void clickOnSubmitButton() {

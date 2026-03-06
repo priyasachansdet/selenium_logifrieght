@@ -44,7 +44,6 @@ public class InboundFTLConsignmentFlow100Times extends BaseTest {
     }
 
 
-
     // -------------------- PAGE OBJECTS --------------------
     private DashBoardPage dashboardpage;
     private BookingsPage bookingspage;
@@ -144,81 +143,102 @@ public class InboundFTLConsignmentFlow100Times extends BaseTest {
 
         plannerpage.clickOnPlannerButton();
         plannerpage.selectDeliveryLane();
-        plannerpage.selectShipper(data.get("shipper"));
+        String searchValue = PropertiesFileReader.getProperty("searchValue");
 
-        plannerpage.searchForLrandCreateTripInPlannerLane(lrvalue);
-        plannerpage.clikOnCreateTripInPopup();
+        if (searchValue != null && !searchValue.trim().isEmpty()) {
 
-        dashboardpage.searchinputField(lrvalue);
-        String tripNumber = consignmentpage.getTripNumberText();
+            // Use search value in search box
+            plannerpage.searchForLr(searchValue);
 
-        Assert.assertNotNull(tripNumber);
-        Assert.assertFalse(tripNumber.isEmpty());
-        Assert.assertTrue(tripNumber.matches("M\\d+"));
+            ExtentTestManager.getTest().log(Status.INFO,
+                    "Searched using Search Value from config: <b><span style='color:green;'>"
+                            + searchValue + "</span></b>");
 
-        consignmentpage.clickTripNumber();
+            // After search, create trip using lrvalue
+            plannerpage.searchForLrandCreateTripInPlannerLane(lrvalue);
+
+            ExtentTestManager.getTest().log(Status.INFO,
+                    "Created Trip using LR: <b><span style='color:green;'>"
+                            + lrvalue + "</span></b>");
+
+        } else {
+
+            plannerpage.selectShipper(data.get("shipper"));
+
+            plannerpage.searchForLrandCreateTripInPlannerLane(lrvalue);
+            plannerpage.clikOnCreateTripInPopup();
+
+            dashboardpage.searchinputField(lrvalue);
+            String tripNumber = consignmentpage.getTripNumberText();
+
+            Assert.assertNotNull(tripNumber);
+            Assert.assertFalse(tripNumber.isEmpty());
+            Assert.assertTrue(tripNumber.matches("M\\d+"));
+
+            consignmentpage.clickTripNumber();
+        }
     }
 
-    private void createChallanForFTLtrip(Map<String, String> data) throws InterruptedException {
-        trippage = new TripPage(driver, logger);
-        ftlchallanPage = new FTLchallanPage(driver, logger);
+        private void createChallanForFTLtrip (Map < String, String > data) throws InterruptedException {
+            trippage = new TripPage(driver, logger);
+            ftlchallanPage = new FTLchallanPage(driver, logger);
 
-        driver.navigate().refresh();
-        Thread.sleep(5000);
+            driver.navigate().refresh();
+            Thread.sleep(5000);
 
-        trippage.clickOnEditVehicleCategory();
-        trippage.selectVechileCatogory(data.get("vehicleCategory"));
-        Thread.sleep(3000);
-        trippage.clickOntheChallan();
+            trippage.clickOnEditVehicleCategory();
+            trippage.selectVechileCatogory(data.get("vehicleCategory"));
+            Thread.sleep(3000);
+            trippage.clickOntheChallan();
 
-        ftlchallanPage.selectTransporter(data.get("Transporter"));
-        ftlchallanPage.enterVehicleNumber(CommonUtils.generateRandomVehicleNumber());
-        ftlchallanPage.selectDriverNumber(data.get("DriverNumber"));
-        Thread.sleep(2000);
-        ftlchallanPage.clickONSubmitButton();
+            ftlchallanPage.selectTransporter(data.get("Transporter"));
+            ftlchallanPage.enterVehicleNumber(CommonUtils.generateRandomVehicleNumber());
+            ftlchallanPage.selectDriverNumber(data.get("DriverNumber"));
+            Thread.sleep(2000);
+            ftlchallanPage.clickONSubmitButton();
+        }
+
+        private void dispatchFTLTrip (Map < String, String > data) throws InterruptedException {
+            dispatchpage = new DispatchPage(driver, logger);
+
+            driver.navigate().refresh();
+            Thread.sleep(5000);
+
+            dispatchpage.clickonConfirmToDispatch();
+            dispatchpage.clickingOnDispatchButton();
+            dispatchpage.enterReportedByTextSafe("Automation");
+
+            dispatchpage.clickOnDispatchTripSubmitButton();
+
+            String dispatchText = dispatchpage.getDispatchedTextSafe();
+
+            Assert.assertTrue(dispatchText.contains("Dispatched"));
+        }
+
+        private void FTLRecordDelivery (Map < String, String > data) throws InterruptedException {
+            recorddeliverypage = new RecordDeliveryPage(driver, logger);
+            dashboardpage = new DashBoardPage(driver, logger);
+            dashboardpage.searchinputField(lrvalue);
+            String tripNumber = consignmentpage.getTripNumberText();
+
+            Assert.assertNotNull(tripNumber);
+            Assert.assertFalse(tripNumber.isEmpty());
+            Assert.assertTrue(tripNumber.matches("M\\d+"));
+
+            consignmentpage.clickTripNumber();
+            Thread.sleep(30000);
+            driver.navigate().refresh();
+            Thread.sleep(30000);
+            recorddeliverypage.clickOnRecordDeliveryButton();
+            Thread.sleep(3000);
+            recorddeliverypage.updateDeliveryTimeByTwoMinutes();
+            recorddeliverypage.selectCheckBox();
+            recorddeliverypage.clickOnSubmitButton();
+
+            Assert.assertTrue(recorddeliverypage.isConsignmentDelivered());
+
+            deliveryStatus = recorddeliverypage.getStatusText();
+            tripStatus = recorddeliverypage.getTripColsedText();
+            Assert.assertTrue(tripStatus.contains("Closed"));
+        }
     }
-
-    private void dispatchFTLTrip(Map<String, String> data) throws InterruptedException {
-        dispatchpage = new DispatchPage(driver, logger);
-
-        driver.navigate().refresh();
-        Thread.sleep(5000);
-
-        dispatchpage.clickonConfirmToDispatch();
-        dispatchpage.clickingOnDispatchButton();
-        dispatchpage.enterReportedByTextSafe("Automation");
-
-        dispatchpage.clickOnDispatchTripSubmitButton();
-
-        String dispatchText = dispatchpage.getDispatchedTextSafe();
-
-        Assert.assertTrue(dispatchText.contains("Dispatched"));
-    }
-
-    private void FTLRecordDelivery(Map<String, String> data) throws InterruptedException {
-        recorddeliverypage = new RecordDeliveryPage(driver, logger);
-        dashboardpage = new DashBoardPage(driver, logger);
-        dashboardpage.searchinputField(lrvalue);
-        String tripNumber = consignmentpage.getTripNumberText();
-
-        Assert.assertNotNull(tripNumber);
-        Assert.assertFalse(tripNumber.isEmpty());
-        Assert.assertTrue(tripNumber.matches("M\\d+"));
-
-        consignmentpage.clickTripNumber();
-        Thread.sleep(30000);
-        driver.navigate().refresh();
-        Thread.sleep(30000);
-        recorddeliverypage.clickOnRecordDeliveryButton();
-        Thread.sleep(3000);
-        recorddeliverypage.updateDeliveryTimeByTwoMinutes();
-        recorddeliverypage.selectCheckBox();
-        recorddeliverypage.clickOnSubmitButton();
-
-        Assert.assertTrue(recorddeliverypage.isConsignmentDelivered());
-
-        deliveryStatus = recorddeliverypage.getStatusText();
-        tripStatus = recorddeliverypage.getTripColsedText();
-        Assert.assertTrue(tripStatus.contains("Closed"));
-    }
-}
