@@ -292,9 +292,8 @@ public class AssignInvoiceFileUploadforPickupTest extends BaseTest {
         Thread.sleep(10000);
         driver.navigate().refresh();
 
-        dispatchpage.clickOnDispatchButton ();
+        dispatchpage.clickOnDispatchButton();
         ExtentTestManager.getTest().log(Status.INFO, "Clicked on Dispatch Button");
-        Thread.sleep(6000);
 
         dispatchpage.enterReportedByText("Automation Test");
         ExtentTestManager.getTest().log(Status.INFO, "Entered Reported By text: Automation Test");
