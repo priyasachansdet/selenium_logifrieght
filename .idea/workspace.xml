@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f1f6896e-a2c8-4c8d-a496-0e61115f7037" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/logs/Logifrieght.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/Logifrieght.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/RunInboundFTLFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/RunInboundFTLFactory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/RunInboundFTLFactory.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/RunInboundFTLFactory.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml.executor": "Run",
+    "git-widget-placeholder": "BulkCreation__priya"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="LogiFreight_WebAutomation" />
+      <option name="SUITE_NAME" value="$PROJECT_DIR$/testng.xml" />
+      <option name="TEST_OBJECT" value="SUITE" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <servers />
+  </component>
+</project>
