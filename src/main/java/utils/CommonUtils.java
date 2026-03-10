@@ -14,17 +14,8 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 import org.apache.commons.io.FileUtils;
-import org.openqa.selenium.By;
+import org.openqa.selenium.*;
 import org.openqa.selenium.By.ById;
-import org.openqa.selenium.ElementClickInterceptedException;
-import org.openqa.selenium.ElementNotInteractableException;
-import org.openqa.selenium.JavascriptExecutor;
-import org.openqa.selenium.NoSuchElementException;
-import org.openqa.selenium.OutputType;
-import org.openqa.selenium.TakesScreenshot;
-import org.openqa.selenium.TimeoutException;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -581,7 +572,46 @@ public class CommonUtils {
 		        }
 		    }
 		}
-	 
-	 
-	 
+
+
+	public static boolean isAlertPresent(WebDriver driver) {
+		try {
+			driver.switchTo().alert();
+			return true;
+		} catch (NoAlertPresentException ex) {
+			return false;
+		}
+	}
+	public static  void acceptAlert(WebDriver driver) {
+
+		Alert alert = driver.switchTo().alert();
+		System.out.println("Accepting alert: " + alert.getText());
+		alert.accept();
+	}
+
+	public static void sleep(int i) {
+	}
+
+	public static void refreshUntilElementHasText(WebDriver driver) {
+		while (true) {
+			try {
+				WebElement element = driver.findElement(By.xpath("(//table//tr//td[5])[1]"));
+				String text = element.getText().trim();
+				if (!text.isEmpty() && text.equalsIgnoreCase("Completed")) {
+					System.out.println("✅ Element text found: " + text);
+					break;
+				}
+			} catch (Exception e) {
+				// Ignore and try again
+			}
+
+			driver.navigate().refresh();
+			try {
+				Thread.sleep(1000); // Wait 1 second between refreshes
+			} catch (InterruptedException e) {
+				e.printStackTrace();
+			}
+		}
+	}
+
 }

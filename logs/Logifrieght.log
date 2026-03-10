@@ -1,206 +1,94 @@
-2026-02-20 12:21:11 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - chrome browser launched.
-2026-02-20 12:21:13 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Application URL launched: https://logifreight.mllqa.com/
-2026-02-20 12:21:13 [main] INFO  pageobjects.LoginPage - Starting login process...
-2026-02-20 12:21:13 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
-2026-02-20 12:21:13 [main] INFO  pageobjects.LoginPage - Entering password.
-2026-02-20 12:21:14 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2026-02-20 12:21:14 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
-2026-02-20 12:21:54 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2026-02-20 12:21:54 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2026-02-20 12:21:54 [main] INFO  pageobjects.LoginPage - Login process completed.
-2026-02-20 12:22:23 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Switched company to: MLL M&M OUTBOUND
-2026-02-20 12:22:28 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Bookings page element
-2026-02-20 12:22:41 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Create Consignment button
-2026-02-20 12:22:49 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-02-20 12:22:58 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
-2026-02-20 12:23:09 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
-2026-02-20 12:23:10 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Service Option dropdown
-2026-02-20 12:23:14 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected service option: TRAILER-TRAILER
-2026-02-20 12:23:17 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
-2026-02-20 12:23:17 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered reference: TestR123
-2026-02-20 12:23:17 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered units: 3
-2026-02-20 12:23:19 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Submit button for consignment
-2026-02-20 12:23:21 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Home Menu
-2026-02-20 12:23:24 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Upload File icon
-2026-02-20 12:23:24 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selecting transaction: Assign Invoice
-2026-02-20 12:23:27 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-02-20 12:23:31 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Uploading file: uploadFiles/ASOB_Assign_Invoice.xlsx
-2026-02-20 12:23:33 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicking Upload button.
-2026-02-20 12:23:34 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicking Status button.
-2026-02-20 12:23:34 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Completed status is: Processing
-2026-02-20 12:23:43 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Completed status is: Completed
-2026-02-20 12:23:43 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - No error file found. Upload successful.
-2026-02-20 12:23:44 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Bookings page element
-2026-02-20 12:23:45 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Planner button
-2026-02-20 12:23:45 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Delivery lane
-2026-02-20 12:23:57 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Browser closed.
-2026-02-20 12:24:30 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - chrome browser launched.
-2026-02-20 12:24:32 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Application URL launched: https://logifreight.mllqa.com/
-2026-02-20 12:24:32 [main] INFO  pageobjects.LoginPage - Starting login process...
-2026-02-20 12:24:32 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
-2026-02-20 12:24:32 [main] INFO  pageobjects.LoginPage - Entering password.
-2026-02-20 12:24:33 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2026-02-20 12:24:33 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
-2026-02-20 12:25:12 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2026-02-20 12:25:12 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2026-02-20 12:25:12 [main] INFO  pageobjects.LoginPage - Login process completed.
-2026-02-20 12:25:18 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Switched company to: MLL M&M OUTBOUND
-2026-02-20 12:25:25 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Bookings page element
-2026-02-20 12:25:38 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Create Consignment button
-2026-02-20 12:25:47 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-02-20 12:25:56 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
-2026-02-20 12:26:07 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
-2026-02-20 12:26:07 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Service Option dropdown
-2026-02-20 12:26:12 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected service option: TRAILER-TRAILER
-2026-02-20 12:26:14 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
-2026-02-20 12:26:15 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered reference: TestR123
-2026-02-20 12:26:15 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered units: 3
-2026-02-20 12:26:17 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Submit button for consignment
-2026-02-20 12:26:19 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Home Menu
-2026-02-20 12:26:22 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Upload File icon
-2026-02-20 12:26:22 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selecting transaction: Assign Invoice
-2026-02-20 12:26:25 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-02-20 12:26:28 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Uploading file: uploadFiles/ASOB_Assign_Invoice.xlsx
-2026-02-20 12:26:31 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicking Upload button.
-2026-02-20 12:26:31 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicking Status button.
-2026-02-20 12:26:32 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Completed status is: Processing
-2026-02-20 12:26:41 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Completed status is: Completed
-2026-02-20 12:26:41 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - No error file found. Upload successful.
-2026-02-20 12:26:41 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Bookings page element
-2026-02-20 12:26:42 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Planner button
-2026-02-20 12:26:42 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Delivery lane
-2026-02-20 12:26:55 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Browser closed.
-2026-02-20 12:34:13 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - chrome browser launched.
-2026-02-20 12:34:15 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Application URL launched: https://logifreight.mllqa.com/
-2026-02-20 12:34:15 [main] INFO  pageobjects.LoginPage - Starting login process...
-2026-02-20 12:34:15 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
-2026-02-20 12:34:15 [main] INFO  pageobjects.LoginPage - Entering password.
-2026-02-20 12:34:15 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2026-02-20 12:34:16 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
-2026-02-20 12:34:49 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2026-02-20 12:34:49 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2026-02-20 12:34:49 [main] INFO  pageobjects.LoginPage - Login process completed.
-2026-02-20 12:34:56 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Switched company to: MLL M&M OUTBOUND
-2026-02-20 12:35:00 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Bookings page element
-2026-02-20 12:35:13 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Create Consignment button
-2026-02-20 12:35:22 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-02-20 12:35:30 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
-2026-02-20 12:35:42 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
-2026-02-20 12:35:42 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Service Option dropdown
-2026-02-20 12:35:46 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected service option: TRAILER-TRAILER
-2026-02-20 12:35:49 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
-2026-02-20 12:35:49 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered reference: TestR123
-2026-02-20 12:35:49 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered units: 3
-2026-02-20 12:35:51 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Submit button for consignment
-2026-02-20 12:35:54 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Home Menu
-2026-02-20 12:35:57 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Upload File icon
-2026-02-20 12:35:57 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selecting transaction: Assign Invoice
-2026-02-20 12:35:59 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-02-20 12:36:03 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Uploading file: uploadFiles/ASOB_Assign_Invoice.xlsx
-2026-02-20 12:36:06 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicking Upload button.
-2026-02-20 12:36:06 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicking Status button.
-2026-02-20 12:36:06 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Completed status is: Processing
-2026-02-20 12:36:15 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Completed status is: Completed
-2026-02-20 12:36:15 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - No error file found. Upload successful.
-2026-02-20 12:36:16 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Bookings page element
-2026-02-20 12:36:17 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Planner button
-2026-02-20 12:36:17 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Delivery lane
-2026-02-20 12:36:59 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Browser closed.
-2026-02-20 12:49:31 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - chrome browser launched.
-2026-02-20 12:49:36 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Application URL launched: https://logifreight.mllqa.com/
-2026-02-20 12:49:36 [main] INFO  pageobjects.LoginPage - Starting login process...
-2026-02-20 12:49:36 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
-2026-02-20 12:49:37 [main] INFO  pageobjects.LoginPage - Entering password.
-2026-02-20 12:49:37 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2026-02-20 12:49:37 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
-2026-02-20 12:50:10 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2026-02-20 12:50:10 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2026-02-20 12:50:11 [main] INFO  pageobjects.LoginPage - Login process completed.
-2026-02-20 12:50:18 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Switched company to: MLL M&M OUTBOUND
-2026-02-20 12:50:22 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Bookings page element
-2026-02-20 12:50:35 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Create Consignment button
-2026-02-20 12:50:44 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-02-20 12:50:53 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
-2026-02-20 12:51:04 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
-2026-02-20 12:51:04 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Service Option dropdown
-2026-02-20 12:51:09 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected service option: TRAILER-TRAILER
-2026-02-20 12:51:11 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
-2026-02-20 12:51:12 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered reference: TestR123
-2026-02-20 12:51:12 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered units: 3
-2026-02-20 12:51:14 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Submit button for consignment
-2026-02-20 12:51:16 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Home Menu
-2026-02-20 12:51:19 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Upload File icon
-2026-02-20 12:51:19 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selecting transaction: Assign Invoice
-2026-02-20 12:51:22 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-02-20 12:51:26 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Uploading file: uploadFiles/ASOB_Assign_Invoice.xlsx
-2026-02-20 12:51:28 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicking Upload button.
-2026-02-20 12:51:29 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicking Status button.
-2026-02-20 12:51:29 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Completed status is: Processing
-2026-02-20 12:51:38 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Completed status is: Completed
-2026-02-20 12:51:38 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - No error file found. Upload successful.
-2026-02-20 12:51:39 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Bookings page element
-2026-02-20 12:51:40 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Planner button
-2026-02-20 12:51:41 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Delivery lane
-2026-02-20 12:51:42 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Searched using value: ASOB_CK01_TRAILER_OB
-2026-02-20 12:52:16 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Searched for LR and initiated trip creation: 63658621
-2026-02-20 12:52:29 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Create Trip button in popup
-2026-03-06 18:18:45 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Browser closed.
-2026-03-06 18:23:51 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Browser closed.
-2026-03-06 18:29:25 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - chrome browser launched.
-2026-03-06 18:29:50 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Application URL launched: https://logifreight.mllqa.com/
-2026-03-06 18:29:50 [main] INFO  pageobjects.LoginPage - Starting login process...
-2026-03-06 18:29:50 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
-2026-03-06 18:29:50 [main] INFO  pageobjects.LoginPage - Entering password.
-2026-03-06 18:29:50 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2026-03-06 18:29:51 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
-2026-03-06 18:30:26 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2026-03-06 18:30:26 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2026-03-06 18:30:26 [main] INFO  pageobjects.LoginPage - Login process completed.
-2026-03-06 18:30:51 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Switched company to: MLL M&M OUTBOUND
-2026-03-06 18:30:56 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Bookings page element
-2026-03-06 18:31:09 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Create Consignment button
-2026-03-06 18:31:17 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-03-06 18:31:26 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
-2026-03-06 18:31:38 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
-2026-03-06 18:31:40 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Service Option dropdown
-2026-03-06 18:31:44 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected service option: TRAILER-TRAILER
-2026-03-06 18:31:47 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
-2026-03-06 18:31:48 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered reference: TestR123
-2026-03-06 18:31:48 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered units: 3
-2026-03-06 18:31:52 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Submit button for consignment
-2026-03-06 18:31:54 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Home Menu
-2026-03-06 18:31:58 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Upload File icon
-2026-03-06 18:31:58 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selecting transaction: Assign Invoice
-2026-03-06 18:32:01 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-03-06 18:32:05 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Uploading file: uploadFiles/ASOB_Assign_Invoice.xlsx
-2026-03-06 18:32:07 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicking Upload button.
-2026-03-06 18:32:08 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicking Status button.
-2026-03-06 18:32:08 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Completed status is: Initial
-2026-03-06 18:32:17 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Completed status is: Completed
-2026-03-06 18:32:17 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - No error file found. Upload successful.
-2026-03-06 18:32:18 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Bookings page element
-2026-03-06 18:32:19 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Planner button
-2026-03-06 18:32:20 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected Delivery lane
-2026-03-06 18:32:21 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Searched using value: ASOB_CK01_TRAILER_OB
-2026-03-06 18:32:56 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Searched for LR and initiated trip creation: 63659504
-2026-03-06 18:33:10 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Create Trip button in popup
-2026-03-06 18:33:18 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Searched using input: 63659504
-2026-03-06 18:33:18 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Fetched Trip Number text: M4094341
-2026-03-06 18:33:19 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Trip number link
-2026-03-06 18:33:29 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Edit Vehicle Category icon
-2026-03-06 18:33:35 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Vehicle category selected and saved: 18.5MT_24FT_Full Body
-2026-03-06 18:33:51 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Create Challan icon
-2026-03-06 18:33:55 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
-2026-03-06 18:33:58 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered vehicle number: MH12MH2347
-2026-03-06 18:34:07 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected driver contact number: 919870383818
-2026-03-06 18:34:13 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Submit button for challan
-2026-03-06 18:34:26 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Confirm Dispatch button using normal click
-2026-03-06 18:34:26 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Dispatch button using JavaScript
-2026-03-06 18:34:27 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Entered Reported By text: Automation Test
-2026-03-06 18:34:29 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Dispatch Trip Submit button
-2026-03-06 18:34:38 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Retrieved dispatched text: Trip delivery to customer M4094341 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 06-Mar-2026 06:34 PM)
-2026-03-06 18:34:58 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Updated delivery time by two minutes: 06:36 PM
-2026-03-06 18:35:02 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Selected checkbox for consignment
-2026-03-06 18:35:11 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on Submit button
-2026-03-06 18:35:11 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Consignment status text: Delivered
-2026-03-06 18:35:14 [main] INFO  testCases.TMSAssignInvoiceFileUploadTest_TestCase - Clicked on logout buton
+2026-03-10 17:21:13 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-03-10 17:21:13 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-03-10 17:21:13 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-03-10 17:21:13 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-03-10 17:21:13 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-03-10 17:21:51 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-03-10 17:21:51 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-03-10 17:21:51 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-03-10 17:21:59 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Login successful (single login for all executions)
+2026-03-10 17:22:05 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Switched company to: MLL M&M OUTBOUND
+2026-03-10 17:22:10 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
+2026-03-10 17:22:25 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Consignment button
+2026-03-10 17:22:34 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-03-10 17:22:34 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered invoice number: 965490
+2026-03-10 17:22:43 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-03-10 17:22:55 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-03-10 17:22:58 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Service Option dropdown
+2026-03-10 17:23:02 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected service option: TRAILER-TRAILER
+2026-03-10 17:23:05 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-03-10 17:23:05 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered reference: TestR123
+2026-03-10 17:23:06 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered units: 3
+2026-03-10 17:23:08 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for consignment
+2026-03-10 17:23:09 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
+2026-03-10 17:23:11 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Planner button
+2026-03-10 17:23:11 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Delivery lane
+2026-03-10 17:23:13 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using value: ASOB_CK01_TRAILER_OB
+2026-03-10 17:24:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched for LR and initiated trip creation: 63659642
+2026-03-10 17:24:14 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Trip button in popup
+2026-03-10 17:24:22 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using input: 63659642
+2026-03-10 17:24:22 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Fetched Trip Number text: M4094395
+2026-03-10 17:24:22 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Trip number link
+2026-03-10 17:24:33 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Edit Vehicle Category icon
+2026-03-10 17:24:38 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-03-10 17:24:58 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Challan icon
+2026-03-10 17:25:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-03-10 17:25:04 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered vehicle number: MH12MH2347
+2026-03-10 17:25:18 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected driver contact number: 919870383818
+2026-03-10 17:25:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for challan
+2026-03-10 17:25:25 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Home Menu
+2026-03-10 17:25:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Upload File icon
+2026-03-10 17:25:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting transaction: Revise Customer Charges
+2026-03-10 17:25:32 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-03-10 17:25:36 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Uploading file: uploadFiles/ASOB_Revise_Customer_charges.xlsx
+2026-03-10 17:25:38 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Upload button.
+2026-03-10 17:25:39 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Status button.
+2026-03-10 17:25:39 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Initial
+2026-03-10 17:25:52 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Initial
+2026-03-10 17:27:22 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-03-10 17:27:22 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-03-10 17:27:22 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-03-10 17:27:23 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-03-10 17:27:23 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-03-10 17:27:58 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-03-10 17:27:58 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-03-10 17:27:58 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-03-10 17:28:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Login successful (single login for all executions)
+2026-03-10 17:28:04 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Switched company to: MLL M&M OUTBOUND
+2026-03-10 17:28:09 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
+2026-03-10 17:28:20 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Consignment button
+2026-03-10 17:28:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-03-10 17:28:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered invoice number: 392814
+2026-03-10 17:28:38 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-03-10 17:28:54 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-03-10 17:28:56 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Service Option dropdown
+2026-03-10 17:29:00 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected service option: TRAILER-TRAILER
+2026-03-10 17:29:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-03-10 17:29:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered reference: TestR123
+2026-03-10 17:29:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered units: 3
+2026-03-10 17:29:05 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for consignment
+2026-03-10 17:29:06 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
+2026-03-10 17:29:07 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Planner button
+2026-03-10 17:29:08 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Delivery lane
+2026-03-10 17:29:09 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using value: ASOB_CK01_TRAILER_OB
+2026-03-10 17:29:42 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched for LR and initiated trip creation: 63659644
+2026-03-10 17:29:55 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Trip button in popup
+2026-03-10 17:30:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using input: 63659644
+2026-03-10 17:30:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Fetched Trip Number text: M4094396
+2026-03-10 17:30:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Trip number link
+2026-03-10 17:30:13 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Edit Vehicle Category icon
+2026-03-10 17:30:19 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-03-10 17:30:35 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Challan icon
+2026-03-10 17:30:38 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-03-10 17:30:42 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered vehicle number: MH12MH2347
+2026-03-10 17:30:50 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected driver contact number: 919870383818
+2026-03-10 17:30:55 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for challan
+2026-03-10 17:30:57 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Home Menu
+2026-03-10 17:31:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Upload File icon
+2026-03-10 17:31:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting transaction: Revise Customer Charges
+2026-03-10 17:31:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-03-10 17:31:07 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Uploading file: uploadFiles/ASOB_Revise_Customer_charges.xlsx
+2026-03-10 17:31:09 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Upload button.
+2026-03-10 17:31:10 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Status button.
+2026-03-10 17:31:10 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Initial
+2026-03-10 17:31:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Initial

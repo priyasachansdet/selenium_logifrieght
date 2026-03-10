@@ -3,10 +3,7 @@ package pageobjects;
 import java.time.Duration;
 import org.apache.logging.log4j.Logger;
 
-import org.openqa.selenium.By;
-import org.openqa.selenium.JavascriptExecutor;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
+import org.openqa.selenium.*;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -37,6 +34,8 @@ public class RecordDeliveryPage {
 
 	@FindBy(xpath="//table[@id='bulk_record_delivery_table']//input[@class='lr_select']")
 	WebElement checkBox;
+	private final By deliveredStatusCellBy =
+			By.xpath("//table//tbody/tr/td[@class='noprint']/a");
 
 	@FindBy(xpath="//span//button[text()='Submit']")
 	WebElement submitButton;
@@ -108,5 +107,22 @@ public class RecordDeliveryPage {
 		return tripStatusText;
 	}
 
+
+	public boolean isConsignmentDelivered() {
+		try {
+			WebElement statusCell =
+					wait.until(ExpectedConditions.visibilityOfElementLocated(deliveredStatusCellBy));
+
+			statusText = statusCell.getText().trim();
+			logger.info("Consignment status: " + statusText);
+
+			return statusText.equalsIgnoreCase("Delivered");
+
+		} catch (TimeoutException e) {
+			logger.error("Delivery status not visible within timeout", e);
+			statusText = "";
+			return false;
+		}
+	}
 
 }

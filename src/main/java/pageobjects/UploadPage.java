@@ -108,10 +108,19 @@ public class UploadPage {
 	        upload.click();
 	    }
 
-	    public void clickONstatusButton() {
-	        logger.info("Clicking Status button.");
-	        statusButton.click();
-	    }
+//	    public void clickONstatusButton() {
+//	        logger.info("Clicking Status button.");
+//	        statusButton.click();
+//	    }
+public void clickONstatusButton() {
+	logger.info("Clicking Status button.");
+
+	WebElement status = wait.until(ExpectedConditions.refreshed(
+			ExpectedConditions.elementToBeClickable(statusButton)
+	));
+
+	status.click();
+}
 
 	    public String getCompletedStatus() {
 	        String status = compleatedStatus.getText().trim();

@@ -33,6 +33,7 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
     public TripPage trippage;
     public FTLchallanPage ftlchallanPage;
     WebDriverWait wait;
+
     public DispatchPage dispatchpage;
     public RecordDeliveryPage recorddeliverypage;
     ExtentTest test;
@@ -52,6 +53,7 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         dashboardpage = new DashBoardPage(driver, logger);
         consignmentpage = new ConsignmentPage(driver, logger);
         bookingspage = new BookingsPage(driver, logger);
+
 
         // Switch Company
         dashboardpage.switchCompany(PropertiesFileReader.getProperty("outbound"));
@@ -81,11 +83,12 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         invoiceNumber = CommonUtils.generateSixDigitNumber();
         consignmentpage.enterInvoiceInput(invoiceNumber);
         ExtentTestManager.getTest().log(Status.INFO, "Entered Invoice Number: <b><span style='color:green;'>" + invoiceNumber + "</span></b>");
-
+        String invoiceAmount = consignmentpage.enterRandomInvoiceAmount();
+        System.out.println("Generated Invoice Amount: " + invoiceAmount);
         Thread.sleep(4000);
-
+        ExtentTestManager.getTest().log(Status.INFO, "Entered Invoice Amount: <b><span style='color:green;'>" + invoiceAmount + "</span></b>");
         // (Invoice step intentionally skipped — as per your request)
-        ExtentTestManager.getTest().log(Status.INFO, "<b><span style='color:orange;'>Skipped entering Invoice Number</span></b>");
+       // ExtentTestManager.getTest().log(Status.INFO, "<b><span style='color:orange;'>Skipped entering Invoice Number</span></b>");
 
         // Consignor Facility
         consignmentpage.selectConsignor(data.get("ConsignorFacility"));
@@ -267,6 +270,7 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         consignmentpage = new ConsignmentPage(driver, logger);
         trippage = new TripPage(driver, logger);
 
+
         ExtentTestManager.getTest().log(Status.INFO,
                 "<b><span style='color:green;'>Starting Revise Customer Rate File Upload Test</span></b>");
 
@@ -288,12 +292,11 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         Thread.sleep(3000);
         // ✅ Fetch consignment number from previous test (static variable)
         String consignmentValue = lrvalue;
-        ExtentTestManager.getTest().log(Status.INFO,
-                "Fetched Consignment Number: <b><span style='color:blue;'>" + consignmentValue + "</span></b>");
+        int freightCharge = ExcelUtils.updateLRandCharges(consignmentValue);
 
         // ✅ Update Excel with both values
         ExcelUtils.updateLRandCharges (consignmentValue);
-        ExtentTestManager.getTest().log(Status.INFO,
+         ExtentTestManager.getTest().log(Status.INFO,
                 "Updated Excel with Consignment.");
 
         // ✅ Upload the updated Excel
@@ -309,7 +312,7 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         String initialStatus = uploadpage.getCompletedStatus();
         ExtentTestManager.getTest().log(Status.INFO, "Initial Status: " + initialStatus);
 
-        Thread.sleep(5000);
+        Thread.sleep(9000);
         if (!"Completed".equalsIgnoreCase(initialStatus)) {
             CommonUtils.refreshPageNTimes(driver, 3);
             ExtentTestManager.getTest().log(Status.INFO, "Upload in progress... refreshing page.");
@@ -320,10 +323,15 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
 
         boolean noError = uploadpage.handleErrorFileStatus();
         Assert.assertTrue(noError, "Error file should be empty");
+      //  int freightCharge = ExcelUtils.updateLRandCharges(consignmentValue);
+
+        System.out.println("Updated Freight Charge: " + freightCharge);
 
         ExtentTestManager.getTest().log(Status.PASS, "✅ File upload verified successfully!");
         ExtentTestManager.getTest().log(Status.INFO,
                 "<b><span style='color:blue;'>Consignment Number:</span></b> " + consignmentValue);
+        ExtentTestManager.getTest().log(Status.INFO,
+                "<b><span style='color:blue;'>Consignment Value:</span></b> " + freightCharge);
     }
 
 
@@ -396,8 +404,6 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         dashboardpage.clickOnLogoutButton();
 
     }
-
-
 
 
 }

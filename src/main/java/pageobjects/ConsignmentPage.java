@@ -118,8 +118,8 @@ public class ConsignmentPage {
 
 	@FindBy(xpath="//input[@id='lr_weight']")
 	WebElement lrWeightField;
-
-
+    @FindBy(xpath = "//input[@id='lr_consignment_invoice_attributes_0_invoice_value']")
+    WebElement invoiceValue;
 	//div[@id='toe_consignment_type_chosen']//a
 
 	public void clickONCreateConsignment() {
@@ -269,6 +269,17 @@ public class ConsignmentPage {
 	public void enterlrWeight(String weight) {
 		wait.until(ExpectedConditions.elementToBeClickable(lrWeightField)).sendKeys(weight);
 
+	}
+	public String enterRandomInvoiceAmount() {
+
+		int randomAmount = 100 + (int)(Math.random() * 900); // generates 100–999
+		String amount = String.valueOf(randomAmount);
+
+		invoiceValue.click();
+		invoiceValue.clear();
+		invoiceValue.sendKeys(amount);
+
+		return amount;
 	}
 
 }

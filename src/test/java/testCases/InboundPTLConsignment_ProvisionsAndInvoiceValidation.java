@@ -22,7 +22,6 @@
 //import pageobjects.LRpage;
 //import pageobjects.LrInvoicePage;
 //import pageobjects.PlannerLanePageObjects;
-//import pageobjects.PtlChallanPage;
 //import pageobjects.RecordDeliveryPage;
 //import pageobjects.TripPage;
 //import utils.CommonUtils;
@@ -34,38 +33,37 @@
 //public class InboundPTLConsignment_ProvisionsAndInvoiceValidation extends BaseTest{
 //
 //
-//	public DashBoardPage dashboardpage;
-//	public BookingsPage bookingspage;
-//	public ConsignmentPage consignmentpage;
-//	public int invoice;
-//	public String consignmentSuccessMessage;
-//	public String tripsuccessMessage;
-//	public String tripNumber;
-//	public String lrvalue;
-//	public String deliveryStatus;
-//	public String TotalfreightCharge;
-//	public String dispatchConfirmationtext;
-//	public String TotalrecivableBalance;
-//	public String SAPprovisionText;
-//	public PlannerLanePageObjects plannerpage;
-//	public TripPage trippage;
-//	public FTLchallanPage ftlchallanPage;
+//    public DashBoardPage dashboardpage;
+//    public BookingsPage bookingspage;
+//    public ConsignmentPage consignmentpage;
+//    public int invoice;
+//    public String consignmentSuccessMessage;
+//    public String tripsuccessMessage;
+//    public String tripNumber;
+//    public String lrvalue;
+//    public String deliveryStatus;
+//    public String TotalfreightCharge;
+//    public String dispatchConfirmationtext;
+//    public String TotalrecivableBalance;
+//    public String SAPprovisionText;
+//    public PlannerLanePageObjects plannerpage;
+//    public TripPage trippage;
+//    public FTLchallanPage ftlchallanPage;
 //    WebDriverWait wait;
 //    public DispatchPage dispatchpage;
 //    public RecordDeliveryPage recorddeliverypage;
-//	public CreatePickUpRequestPage createpickupRequestpage;
-//	public String PRsuccessMessage;
+//    public CreatePickUpRequestPage createpickupRequestpage;
+//    public String PRsuccessMessage;
 //    public String RefNo;
 //    public String tripStatus;
-//	public EditChargesPage editchargePage;
-//	public LRpage lrpage;
+//    public EditChargesPage editchargePage;
+//    public LRpage lrpage;
 //    public LrInvoicePage lrInvoicepage;
 //    ExtentTest test;
 //    public String invoiceTotalAmount;
 //    public String summaryBalanceRecivable;
 //    public String invoiceSubmittedStatus;
 //    public String billingLifeCyclevalue;
-//    public PtlChallanPage ptlchallanpage;
 //
 //    @Test(dataProvider = "IBPtlConsignmentData", dataProviderClass = DataProviderManager.class)
 //    public void LoginAndConsignmentCreation(Map<String, String> data) throws InterruptedException {
@@ -114,8 +112,8 @@
 //        ExtentTestManager.getTest().log(Status.INFO, "Selected Service: " + data.get("service"));
 //        Thread.sleep(4000);
 //
-//      //  createpickupRequestpage.selectVehicleForFTLflow(data.get("Vehicle"), data.get("Vehicle"));
-//       // ExtentTestManager.getTest().log(Status.INFO, "Selected Vehicle: " + data.get("Vehicle"));
+//        //  createpickupRequestpage.selectVehicleForFTLflow(data.get("Vehicle"), data.get("Vehicle"));
+//        // ExtentTestManager.getTest().log(Status.INFO, "Selected Vehicle: " + data.get("Vehicle"));
 //
 //        consignmentpage.selectDescription(data.get("Description"), data.get("Description"));
 //        ExtentTestManager.getTest().log(Status.INFO, "Selected Description: " + data.get("Description"));
@@ -151,7 +149,7 @@
 //        Thread.sleep(4000);
 //
 //
-//     // Assert that Edit Charges has a non-zero value and navigation was successful
+//        // Assert that Edit Charges has a non-zero value and navigation was successful
 //        boolean isRatesPresent = dashboardpage.clickOnEditChargesButtonAndGetRatesOfLr();
 //        Assert.assertTrue(isRatesPresent, "Expected non-zero balance in LR Edit Charges but found 0.00 or encountered an error.");
 //        ExtentTestManager.getTest().log(Status.PASS, "<span style='color:green;'>Rates are present in LR Edit Charges.</span>");
@@ -160,314 +158,296 @@
 //    }
 //
 //
-//	@Test(dataProvider = "IBptlPlannerData",dataProviderClass = DataProviderManager.class )
-//	public void createTripInPlannerLaneTest(Map<String, String> data) throws InterruptedException {
+//    @Test(dataProvider = "IBptlPlannerData",dataProviderClass = DataProviderManager.class )
+//    public void createTripInPlannerLaneTest(Map<String, String> data) throws InterruptedException {
 //
-//		 dashboardpage = new DashBoardPage(driver,logger);
-//	        plannerpage = new PlannerLanePageObjects(driver,logger);
-//	        consignmentpage = new ConsignmentPage(driver,logger);
-//	        trippage = new TripPage(driver,logger);
+//        dashboardpage = new DashBoardPage(driver,logger);
+//        plannerpage = new PlannerLanePageObjects(driver,logger);
+//        consignmentpage = new ConsignmentPage(driver,logger);
+//        trippage = new TripPage(driver,logger);
 //
-//	       // PTLPlannerData
+//        // PTLPlannerData
 //
-//	        plannerpage.clickOnPlannerButton();
-//	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Planner button");
+//        plannerpage.clickOnPlannerButton();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Planner button");
 //
-//	        plannerpage.selectDeliveryLane();
-//	        ExtentTestManager.getTest().log(Status.INFO, "Selected Delivery Lane");
+//        plannerpage.selectDeliveryLane();
+//        ExtentTestManager.getTest().log(Status.INFO, "Selected Delivery Lane");
 //
-//	        plannerpage.selectShipper(data.get("shipper"));
-//	        ExtentTestManager.getTest().log(Status.INFO, "Selected Shipper: " + data.get("shipper"));
+//        plannerpage.selectShipper(data.get("shipper"));
+//        ExtentTestManager.getTest().log(Status.INFO, "Selected Shipper: " + data.get("shipper"));
 //
-//	      //  plannerpage.selectOrigin(data.get("origin"));
-//	      //  ExtentTestManager.getTest().log(Status.INFO, "Selected Origin: " + data.get("origin"));
+//        //  plannerpage.selectOrigin(data.get("origin"));
+//        //  ExtentTestManager.getTest().log(Status.INFO, "Selected Origin: " + data.get("origin"));
 //
-//	        plannerpage.searchForLrandCreateTripInPlannerLane(lrvalue);
-//	        ExtentTestManager.getTest().log(Status.INFO, "Searched for LR and created trip in Planner Lane using LR: <b><span style='color:green;'>" + lrvalue + "</span></b>");
+//        plannerpage.searchForLrandCreateTripInPlannerLane(lrvalue);
+//        ExtentTestManager.getTest().log(Status.INFO, "Searched for LR and created trip in Planner Lane using LR: <b><span style='color:green;'>" + lrvalue + "</span></b>");
 //
-//	        plannerpage.clikOnCreateTripInPopup();
-//	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Create Trip in Popup");
+//        plannerpage.clikOnCreateTripInPopup();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Create Trip in Popup");
 //
-//	        Thread.sleep(3000);
+//        Thread.sleep(3000);
 //
-//	        dashboardpage.searchinputField(lrvalue);
-//	        ExtentTestManager.getTest().log(Status.INFO, "Searched LR in search field: <b><span style='color:green;'>" + lrvalue + "</span></b>");
+//        dashboardpage.searchinputField(lrvalue);
+//        ExtentTestManager.getTest().log(Status.INFO, "Searched LR in search field: <b><span style='color:green;'>" + lrvalue + "</span></b>");
 //
-//	        tripNumber = consignmentpage.getTripNumberText();
-//	        ExtentTestManager.getTest().log(Status.INFO, "Retrieved Trip Number: <b><span style='color:green;'>" + tripNumber + "</span></b>");
+//        tripNumber = consignmentpage.getTripNumberText();
+//        ExtentTestManager.getTest().log(Status.INFO, "Retrieved Trip Number: <b><span style='color:green;'>" + tripNumber + "</span></b>");
 //
-//	        Assert.assertNotNull(tripNumber, "Trip number should not be null");
-//	        Assert.assertFalse(tripNumber.isEmpty(), "Trip number should not be empty");
-//	        Assert.assertTrue(tripNumber.matches("M\\d+"), "Trip number should start with 'M' followed by digits");
+//        Assert.assertNotNull(tripNumber, "Trip number should not be null");
+//        Assert.assertFalse(tripNumber.isEmpty(), "Trip number should not be empty");
+//        Assert.assertTrue(tripNumber.matches("M\\d+"), "Trip number should start with 'M' followed by digits");
 //
-//	        consignmentpage.clickTripNumber();
-//	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Trip Number");
-//	}
+//        consignmentpage.clickTripNumber();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Trip Number");
+//    }
 //
-//	@Test(dependsOnMethods = "createTripInPlannerLaneTest",dataProvider = "IBPTLChallanData",dataProviderClass = DataProviderManager.class )
-//	public void createChallanForPTLtrip(Map<String, String> data) throws InterruptedException {
-//		 trippage = new TripPage(driver,logger);
-//	        ftlchallanPage = new FTLchallanPage(driver,logger);
-//	        ptlchallanpage = new PtlChallanPage(driver,logger);
-//	        driver.navigate().refresh();
+//    @Test(dependsOnMethods = "createTripInPlannerLaneTest",dataProvider = "IBPTLChallanData",dataProviderClass = DataProviderManager.class )
+//    public void createChallanForPTLtrip(Map<String, String> data) throws InterruptedException {
+//        trippage = new TripPage(driver,logger);
+//        ftlchallanPage = new FTLchallanPage(driver,logger);
 //
-//	        Thread.sleep(10000);
+//        driver.navigate().refresh();
 //
-//	        trippage.clickOntheChallan();
-//	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on the Challan");
+//        Thread.sleep(10000);
 //
-//	        Thread.sleep(3000);
-//	        ptlchallanpage.selectTransporter(data.get("Transporter"), data.get("ExpectedTransporter"));
+//        trippage.clickOnEditVehicleCategory();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Edit Vehicle Category");
 //
+//        trippage.selectVechileCatogory(data.get("vehicleCategory"));
+//        ExtentTestManager.getTest().log(Status.INFO, "Selected Vehicle Category: " + data.get("vehicleCategory"));
 //
-//	        ptlchallanpage.enterVHCLr(CommonUtils.generateRandomSixDigitNumber());
+//        Thread.sleep(10000);
 //
-//	        ptlchallanpage.clickOnSubmitButton();
+//        trippage.clickOntheChallan();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on the Challan");
 //
+//        Thread.sleep(3000);
 //
+//        ftlchallanPage.selectTransporter(data.get("Transporter"));
+//        ExtentTestManager.getTest().log(Status.INFO, "Selected Transporter: " + data.get("Transporter"));
 //
+//        Thread.sleep(3000);
 //
+//        ftlchallanPage.enterVehicleNumber(CommonUtils.generateRandomVehicleNumber());
+//        ExtentTestManager.getTest().log(Status.INFO, "Entered Vehicle Number: " + data.get("vehicleNo"));
 //
+//        Thread.sleep(6000);
 //
+//        ftlchallanPage.selectDriverNumber(data.get("DriverNumber"));
+//        ExtentTestManager.getTest().log(Status.INFO, "Selected Driver Number: " + data.get("DriverNumber"));
 //
+//        Thread.sleep(3000);
 //
+//        ftlchallanPage.clickONSubmitButton();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Submit Button");
+//    }
 //
+//    @Test(dependsOnMethods = "createChallanForPTLtrip")
+//    public void dispatchPTLTrip() throws InterruptedException {
 //
+//        dispatchpage = new DispatchPage(driver,logger);
 //
+//        Thread.sleep(10000);
 //
+//        dispatchpage. clickonConfirmToDispatch();
+//        Thread.sleep(10000);
+//        driver.navigate().refresh();
 //
+//        dispatchpage.clickingOnDispatchButton();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Dispatch Button");
+//        Thread.sleep(6000);
 //
+//        dispatchpage.enterReportedByText("Automation Test");
+//        ExtentTestManager.getTest().log(Status.INFO, "Entered Reported By text: Automation Test");
 //
+//        dispatchpage.clickOnDispatchTripSubmitButton();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Dispatch Trip Submit Button");
+//        Thread.sleep(6000);
 //
-//			/*
-//			 * ftlchallanPage.selectTransporter(data.get("Transporter"));
-//			 * ExtentTestManager.getTest().log(Status.INFO, "Selected Transporter: " +
-//			 * data.get("Transporter"));
-//			 *
-//			 * Thread.sleep(3000);
-//			 *
-//			 * ftlchallanPage.enterVehicleNumber(CommonUtils.generateRandomVehicleNumber());
-//			 * ExtentTestManager.getTest().log(Status.INFO, "Entered Vehicle Number: " +
-//			 * data.get("vehicleNo"));
-//			 *
-//			 * Thread.sleep(6000);
-//			 *
-//			 * ftlchallanPage.selectDriverNumber(data.get("DriverNumber"));
-//			 * ExtentTestManager.getTest().log(Status.INFO, "Selected Driver Number: " +
-//			 * data.get("DriverNumber"));
-//			 *
-//			 * Thread.sleep(3000);
-//			 *
-//			 * ftlchallanPage.clickONSubmitButton();
-//			 * ExtentTestManager.getTest().log(Status.INFO, "Clicked on Submit Button");
-//			 */
-//	}
+//        dispatchConfirmationtext = dispatchpage.getDispatchedText();
+//        ExtentTestManager.getTest().log(Status.INFO, "Dispatch confirmation text retrieved: <b><span style='color:green;'>" + dispatchConfirmationtext + "</span></b>");
 //
-//	@Test(dependsOnMethods = "createChallanForPTLtrip")
-//	public void dispatchPTLTrip() throws InterruptedException {
+//        Assert.assertTrue(
+//                dispatchConfirmationtext.contains("Dispatched"),
+//                "Dispatch confirmation text does not contain 'Dispatched'. Actual text: " + dispatchConfirmationtext
+//        );
 //
-//		 dispatchpage = new DispatchPage(driver,logger);
 //
-//	        Thread.sleep(10000);
 //
-//	        dispatchpage. clickonConfirmToDispatch();
-//	        Thread.sleep(10000);
-//	        driver.navigate().refresh();
+//    }
+//    @Test(dependsOnMethods = "dispatchPTLTrip")
+//    public void FtlRecordDeleiveryTest() throws InterruptedException {
 //
-//	        dispatchpage.clickingOnDispatchButton();
-//	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Dispatch Button");
-//	        Thread.sleep(6000);
+//        recorddeliverypage = new RecordDeliveryPage(driver,logger);
+//        dashboardpage=new DashBoardPage(driver, logger);
+//        Thread.sleep(8000);
+//        driver.navigate().refresh();
+//        recorddeliverypage.clickOnRecordDeliveryButton();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Record Delivery button");
 //
-//	        dispatchpage.enterReportedByText("Automation Test");
-//	        ExtentTestManager.getTest().log(Status.INFO, "Entered Reported By text: Automation Test");
+//        recorddeliverypage.updateDeliveryTimeByTwoMinutes();
+//        ExtentTestManager.getTest().log(Status.INFO, "Updated delivery time by two minutes");
 //
-//	        dispatchpage.clickOnDispatchTripSubmitButton();
-//	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Dispatch Trip Submit Button");
-//	        Thread.sleep(6000);
+//        Thread.sleep(4000);
 //
-//	        dispatchConfirmationtext = dispatchpage.getDispatchedText();
-//	        ExtentTestManager.getTest().log(Status.INFO, "Dispatch confirmation text retrieved: <b><span style='color:green;'>" + dispatchConfirmationtext + "</span></b>");
+//        recorddeliverypage.selectCheckBox();
+//        ExtentTestManager.getTest().log(Status.INFO, "Selected the checkbox");
 //
-//	        Assert.assertTrue(
-//	            dispatchConfirmationtext.contains("Dispatched"),
-//	            "Dispatch confirmation text does not contain 'Dispatched'. Actual text: " + dispatchConfirmationtext
-//	        );
+//        Thread.sleep(4000);
 //
+//        recorddeliverypage.clickOnSubmitButton();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Submit button");
+//        Assert.assertTrue(recorddeliverypage.isConsignmentDelivered(driver), "Consignment is not delivered.");
 //
+//        deliveryStatus = recorddeliverypage.getStatusText() ;
+//        ExtentTestManager.getTest().log(Status.INFO, "Delivery status text: " + deliveryStatus);
 //
-//	}
-//      @Test(dependsOnMethods = "dispatchPTLTrip")
-//	        public void FtlRecordDeleiveryTest() throws InterruptedException {
+//        tripStatus=recorddeliverypage.getTripColsedText();
+//        ExtentTestManager.getTest().log(Status.INFO, "Trip status text: " + tripStatus);
 //
-//	     	   recorddeliverypage = new RecordDeliveryPage(driver,logger);
-//	     	   dashboardpage=new DashBoardPage(driver, logger);
-//	            Thread.sleep(8000);
-//	            driver.navigate().refresh();
-//	            recorddeliverypage.clickOnRecordDeliveryButton();
-//	            ExtentTestManager.getTest().log(Status.INFO, "Clicked on Record Delivery button");
-//	            Thread.sleep(3000);
-//	            recorddeliverypage.updateDeliveryTimeByTwoMinutes();
-//	            ExtentTestManager.getTest().log(Status.INFO, "Updated delivery time by two minutes");
+//        Assert.assertTrue(tripStatus.contains("Closed"), "Trip status does not contain 'Closed'");
 //
-//	            Thread.sleep(4000);
+//    }
 //
-//	            recorddeliverypage.selectCheckBox();
-//	            ExtentTestManager.getTest().log(Status.INFO, "Selected the checkbox");
+//    @Test(dependsOnMethods = "FtlRecordDeleiveryTest")
+//    public void validate_ProvisionsTest() throws InterruptedException {
+//        dashboardpage = new DashBoardPage(driver, logger);
+//        editchargePage = new EditChargesPage(driver, logger);
+//        lrpage = new LRpage(driver, logger);
 //
-//	            Thread.sleep(4000);
+//        Thread.sleep(4000);
+//        dashboardpage.searchinputField(lrvalue);
+//        ExtentTestManager.getTest().log(Status.INFO, "Searched input field with lrvalue: " + lrvalue);
+//        Thread.sleep(4000);
 //
-//	            recorddeliverypage.clickOnSubmitButton();
-//	            ExtentTestManager.getTest().log(Status.INFO, "Clicked on Submit button");
-//	            Assert.assertTrue(recorddeliverypage.isConsignmentDelivered(driver), "Consignment is not delivered.");
+//        lrpage.clickOnEditCharges();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Edit Charges");
+//        Thread.sleep(4000);
 //
-//	            deliveryStatus = recorddeliverypage.getStatusText() ;
-//	            ExtentTestManager.getTest().log(Status.INFO, "Delivery status text: " + deliveryStatus);
+//        CommonUtils.scrollToBottom(driver);
 //
-//	            tripStatus=recorddeliverypage.getTripColsedText();
-//	            ExtentTestManager.getTest().log(Status.INFO, "Trip status text: " + tripStatus);
+//        TotalfreightCharge = editchargePage.getTotalFreight();
+//        ExtentTestManager.getTest().log(Status.INFO, "<span style='color:green;'>Total freight Charge: " + TotalfreightCharge + "</span>");
+//        Thread.sleep(4000);
 //
-//	            Assert.assertTrue(tripStatus.contains("Closed"), "Trip status does not contain 'Closed'");
+//        TotalrecivableBalance = editchargePage.gettotal_balance_receivable_visible();
+//        ExtentTestManager.getTest().log(Status.INFO, "<span style='color:green;'>Total Receivable Balance: " + TotalrecivableBalance + "</span>");
+//        Thread.sleep(4000);
 //
-//	        }
+//        editchargePage.clickOnProvisionsLink();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Provisions link");
+//        Thread.sleep(4000);
 //
-//         @Test(dependsOnMethods = "FtlRecordDeleiveryTest")
-//         public void validate_ProvisionsTest() throws InterruptedException {
-//             dashboardpage = new DashBoardPage(driver, logger);
-//             editchargePage = new EditChargesPage(driver, logger);
-//             lrpage = new LRpage(driver, logger);
+//        editchargePage.validateProvisions(lrvalue, 240, 10);
+//        ExtentTestManager.getTest().log(Status.INFO, "Validated provisions with timeout 150 seconds and refresh interval 5 seconds");
+//        Thread.sleep(4000);
 //
-//             Thread.sleep(4000);
-//             dashboardpage.searchinputField(lrvalue);
-//             ExtentTestManager.getTest().log(Status.INFO, "Searched input field with lrvalue: " + lrvalue);
-//             Thread.sleep(4000);
+//        SAPprovisionText = editchargePage.getSapProvisionText();
+//        ExtentTestManager.getTest().log(Status.INFO, "SAP provision Text: " + SAPprovisionText);
+//        System.out.println("SAP provision Text :" + SAPprovisionText);
 //
-//             lrpage.clickOnEditCharges();
-//             ExtentTestManager.getTest().log(Status.INFO, "Clicked on Edit Charges");
-//             Thread.sleep(4000);
+//        ExtentTestManager.getTest().log(Status.INFO, "<span style='color:green;'>Asserting SAP provision text contains: " + SAPprovisionText + "</span>");
+//        Assert.assertTrue(SAPprovisionText.contains("SAP -> Received DOC_NUM:"),
+//                "Expected SAP DOC_NUM message not found. Actual: " + SAPprovisionText);
 //
-//             CommonUtils.scrollToBottom(driver);
+//    }
+//    @Test(dependsOnMethods = "validate_ProvisionsTest")
+//    public void invoiceValidations() {
+//        editchargePage = new EditChargesPage(driver, logger);
+//        lrInvoicepage = new LrInvoicePage(driver, logger);
 //
-//             TotalfreightCharge = editchargePage.getTotalFreight();
-//             ExtentTestManager.getTest().log(Status.INFO, "<span style='color:green;'>Total freight Charge: " + TotalfreightCharge + "</span>");
-//             Thread.sleep(4000);
+//        CommonUtils.switchToParentWindow(driver, parentWindow);
 //
-//             TotalrecivableBalance = editchargePage.gettotal_balance_receivable_visible();
-//             ExtentTestManager.getTest().log(Status.INFO, "<span style='color:green;'>Total Receivable Balance: " + TotalrecivableBalance + "</span>");
-//             Thread.sleep(4000);
+//        driver.navigate().refresh();
 //
-//             editchargePage.clickOnProvisionsLink();
-//             ExtentTestManager.getTest().log(Status.INFO, "Clicked on Provisions link");
-//             Thread.sleep(4000);
+//        editchargePage.clickOnTheInvoiceLink();
+//        ExtentTestManager.getTest().log(Status.INFO, "Clicked on the Invoice link");
 //
-//             editchargePage.validateProvisions(lrvalue, 240, 10);
-//             ExtentTestManager.getTest().log(Status.INFO, "Validated provisions with timeout 150 seconds and refresh interval 5 seconds");
-//             Thread.sleep(4000);
+//        invoiceTotalAmount = lrInvoicepage.getTotalAmountByLRFromInvoice(lrvalue);
+//        ExtentTestManager.getTest().log(Status.INFO, "Fetched Invoice Total Amount for LR: " + lrvalue + " → " + invoiceTotalAmount);
 //
-//             SAPprovisionText = editchargePage.getSapProvisionText();
-//             ExtentTestManager.getTest().log(Status.INFO, "SAP provision Text: " + SAPprovisionText);
-//             System.out.println("SAP provision Text :" + SAPprovisionText);
+//        summaryBalanceRecivable = lrInvoicepage.getInvoiceBalanceReceivableAmount(driver, 10);
+//        ExtentTestManager.getTest().log(Status.INFO, "Fetched Summary Balance Receivable from Invoice Page: " + summaryBalanceRecivable);
 //
-//             ExtentTestManager.getTest().log(Status.INFO, "<span style='color:green;'>Asserting SAP provision text contains: " + SAPprovisionText + "</span>");
-//             Assert.assertTrue(SAPprovisionText.contains("SAP -> Received DOC_NUM:"),
-//                 "Expected SAP DOC_NUM message not found. Actual: " + SAPprovisionText);
+//        double expected = Double.parseDouble(TotalrecivableBalance.replaceAll("[^0-9.]", "").trim());
+//        double actual = Double.parseDouble(summaryBalanceRecivable.replaceAll("[^0-9.]", "").trim());
 //
-//         }
-//         @Test(dependsOnMethods = "validate_ProvisionsTest")
-//         public void invoiceValidations() {
-//             editchargePage = new EditChargesPage(driver, logger);
-//             lrInvoicepage = new LrInvoicePage(driver, logger);
 //
-//             CommonUtils.switchToParentWindow(driver, parentWindow);
+//        ExtentTestManager.getTest().log(Status.INFO, "<span style='color:green;'>Expected Balance (from Edit Charges): " + expected + "</span>");
+//        ExtentTestManager.getTest().log(Status.INFO, "<span style='color:blue;'>Actual Balance (from Invoice Page): " + actual + "</span>");
 //
-//             driver.navigate().refresh();
+//        Assert.assertEquals(actual, expected, 0.01, " Mismatch in Receivable Balance between summary and invoice table.");
 //
-//             editchargePage.clickOnTheInvoiceLink();
-//             ExtentTestManager.getTest().log(Status.INFO, "Clicked on the Invoice link");
+//        ExtentTestManager.getTest().log(Status.PASS, "<span style='color:green;'> Receivable balances match as expected.</span>");
 //
-//             invoiceTotalAmount = lrInvoicepage.getTotalAmountByLRFromInvoice(lrvalue);
-//             ExtentTestManager.getTest().log(Status.INFO, "Fetched Invoice Total Amount for LR: " + lrvalue + " → " + invoiceTotalAmount);
 //
-//             summaryBalanceRecivable = lrInvoicepage.getInvoiceBalanceReceivableAmount(driver, 10);
-//             ExtentTestManager.getTest().log(Status.INFO, "Fetched Summary Balance Receivable from Invoice Page: " + summaryBalanceRecivable);
+//        String billingLifeCyclevalue = lrInvoicepage.getTheBillingLifeCycle();
+//        ExtentTestManager.getTest().log(Status.INFO, "Fetched Billing Cycle value: " + billingLifeCyclevalue);
 //
-//             double expected = Double.parseDouble(TotalrecivableBalance.replaceAll("[^0-9.]", "").trim());
-//             double actual = Double.parseDouble(summaryBalanceRecivable.replaceAll("[^0-9.]", "").trim());
+//        if (billingLifeCyclevalue.contains("Monthly")) {
+//            ExtentTestManager.getTest().log(Status.INFO, "Billing Cycle contains 'Monthly', proceeding with invoice preparation.");
 //
+//            // CommonUtils.refreshPageNTimes(driver, 5);
 //
-//             ExtentTestManager.getTest().log(Status.INFO, "<span style='color:green;'>Expected Balance (from Edit Charges): " + expected + "</span>");
-//             ExtentTestManager.getTest().log(Status.INFO, "<span style='color:blue;'>Actual Balance (from Invoice Page): " + actual + "</span>");
+//            lrInvoicepage.clickOnThePrepareInvoicebutton();
+//            ExtentTestManager.getTest().log(Status.INFO, "Clicked on the Prepare Invoice button.");
 //
-//             Assert.assertEquals(actual, expected, 0.01, " Mismatch in Receivable Balance between summary and invoice table.");
+//            if (CommonUtils.isAlertPresent(driver)) {
+//                ExtentTestManager.getTest().log(Status.INFO, "Alert detected after clicking Prepare Invoice button.");
+//                CommonUtils.acceptAlert(driver);
+//                ExtentTestManager.getTest().log(Status.INFO, "Accepted the alert.");
+//            } else {
+//                ExtentTestManager.getTest().log(Status.INFO, "No alert present after clicking Prepare Invoice button.");
+//            }
 //
-//             ExtentTestManager.getTest().log(Status.PASS, "<span style='color:green;'> Receivable balances match as expected.</span>");
+//            lrInvoicepage.clickOnSubmitInvoiceAfterPrepare();
+//            ExtentTestManager.getTest().log(Status.INFO, "Clicked on Submit Invoice button after prepare.");
 //
+//            lrInvoicepage.enterSubmitNote("Automation Testing");
+//            ExtentTestManager.getTest().log(Status.INFO, "Entered submit note: Automation Testing.");
 //
-//             String billingLifeCyclevalue = lrInvoicepage.getTheBillingLifeCycle();
-//             ExtentTestManager.getTest().log(Status.INFO, "Fetched Billing Cycle value: " + billingLifeCyclevalue);
+//            lrInvoicepage.submitInvoiceAfterSubmitNotes();
+//            ExtentTestManager.getTest().log(Status.INFO, "Submitted invoice after entering notes.");
+//        }
 //
-//             if (billingLifeCyclevalue.contains("Monthly")) {
-//                 ExtentTestManager.getTest().log(Status.INFO, "Billing Cycle contains 'Monthly', proceeding with invoice preparation.");
 //
-//                 CommonUtils.refreshUntilElementHasText(driver);
+//        /*
+//         * lrInvoicepage.clickOnTheEditInvoiceButton();
+//         *
+//         * ExtentTestManager.getTest().log(Status.INFO,
+//         * "Clicked on the Edit Invoice  button");
+//         *
+//         * CommonUtils.waitForLoaderToDisappear(driver, 10);
+//         *
+//         * lrInvoicepage.invoiceDateSelect();
+//         * ExtentTestManager.getTest().log(Status.INFO,
+//         * "Clicked on the Invoice current date for the submitting invoice");
+//         *
+//         *
+//         * lrInvoicepage.submitInvoiceAfterSubmitNotes();
+//         * ExtentTestManager.getTest().log(Status.INFO,
+//         * "Clicked on the Invoice submit button");
+//         *
+//         * CommonUtils.refreshPageNTimes(driver, 5);
+//         */
 //
-//                 lrInvoicepage.clickOnThePrepareInvoicebutton();
-//                 ExtentTestManager.getTest().log(Status.INFO, "Clicked on the Prepare Invoice button.");
+//        invoiceSubmittedStatus = lrInvoicepage.getInvoiceState();
+//        ExtentTestManager.getTest().log(Status.INFO, "After submitting invoice, status is: " + invoiceSubmittedStatus);
 //
-//                 if (CommonUtils.isAlertPresent(driver)) {
-//                     ExtentTestManager.getTest().log(Status.INFO, "Alert detected after clicking Prepare Invoice button.");
-//                     CommonUtils.acceptAlert(driver);
-//                     ExtentTestManager.getTest().log(Status.INFO, "Accepted the alert.");
-//                 } else {
-//                     ExtentTestManager.getTest().log(Status.INFO, "No alert present after clicking Prepare Invoice button.");
-//                 }
+//        try {
+//            Assert.assertEquals(invoiceSubmittedStatus, "Submitted");
+//            ExtentTestManager.getTest().log(Status.PASS,
+//                    "<span style='color:green;'> Invoice status is correctly updated as: " + invoiceSubmittedStatus + "</span>");
+//        } catch (AssertionError e) {
+//            ExtentTestManager.getTest().log(Status.FAIL,
+//                    "<span style='color:red;'> Invoice status is not updated as 'Submitted'. Actual status: " + invoiceSubmittedStatus + " — Test Failed.</span>");
+//            throw e;
+//        }
 //
-//                 lrInvoicepage.clickOnSubmitInvoiceAfterPrepare();
-//                 ExtentTestManager.getTest().log(Status.INFO, "Clicked on Submit Invoice button after prepare.");
+//        dashboardpage.clickOnLogoutButton();
 //
-//                 lrInvoicepage.enterSubmitNote("Automation Testing");
-//                 ExtentTestManager.getTest().log(Status.INFO, "Entered submit note: Automation Testing.");
 //
-//                 lrInvoicepage.submitInvoiceAfterSubmitNotes();
-//                 ExtentTestManager.getTest().log(Status.INFO, "Submitted invoice after entering notes.");
-//             }
-//
-//
-//				/*
-//				 * lrInvoicepage.clickOnTheEditInvoiceButton();
-//				 *
-//				 * ExtentTestManager.getTest().log(Status.INFO,
-//				 * "Clicked on the Edit Invoice  button");
-//				 *
-//				 * CommonUtils.waitForLoaderToDisappear(driver, 10);
-//				 *
-//				 * lrInvoicepage.invoiceDateSelect();
-//				 * ExtentTestManager.getTest().log(Status.INFO,
-//				 * "Clicked on the Invoice current date for the submitting invoice");
-//				 *
-//				 *
-//				 * lrInvoicepage.submitInvoiceAfterSubmitNotes();
-//				 * ExtentTestManager.getTest().log(Status.INFO,
-//				 * "Clicked on the Invoice submit button");
-//				 *
-//				 * CommonUtils.refreshPageNTimes(driver, 5);
-//				 */
-//
-//             invoiceSubmittedStatus = lrInvoicepage.getInvoiceState();
-//             ExtentTestManager.getTest().log(Status.INFO, "After submitting invoice, status is: " + invoiceSubmittedStatus);
-//
-//             try {
-//                 Assert.assertEquals(invoiceSubmittedStatus, "Submitted");
-//                 ExtentTestManager.getTest().log(Status.PASS,
-//                     "<span style='color:green;'> Invoice status is correctly updated as: " + invoiceSubmittedStatus + "</span>");
-//             } catch (AssertionError e) {
-//                 ExtentTestManager.getTest().log(Status.FAIL,
-//                     "<span style='color:red;'> Invoice status is not updated as 'Submitted'. Actual status: " + invoiceSubmittedStatus + " — Test Failed.</span>");
-//                 throw e;
-//             }
-//
-//             dashboardpage.clickOnLogoutButton();
-//
-//
-//         }
+//    }
 //
 //}
