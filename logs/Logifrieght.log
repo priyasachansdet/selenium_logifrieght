@@ -1,94 +1,891 @@
-2026-03-10 17:21:13 [main] INFO  pageobjects.LoginPage - Starting login process...
-2026-03-10 17:21:13 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
-2026-03-10 17:21:13 [main] INFO  pageobjects.LoginPage - Entering password.
-2026-03-10 17:21:13 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2026-03-10 17:21:13 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
-2026-03-10 17:21:51 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2026-03-10 17:21:51 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2026-03-10 17:21:51 [main] INFO  pageobjects.LoginPage - Login process completed.
-2026-03-10 17:21:59 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Login successful (single login for all executions)
-2026-03-10 17:22:05 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Switched company to: MLL M&M OUTBOUND
-2026-03-10 17:22:10 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
-2026-03-10 17:22:25 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Consignment button
-2026-03-10 17:22:34 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-03-10 17:22:34 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered invoice number: 965490
-2026-03-10 17:22:43 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
-2026-03-10 17:22:55 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
-2026-03-10 17:22:58 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Service Option dropdown
-2026-03-10 17:23:02 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected service option: TRAILER-TRAILER
-2026-03-10 17:23:05 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
-2026-03-10 17:23:05 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered reference: TestR123
-2026-03-10 17:23:06 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered units: 3
-2026-03-10 17:23:08 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for consignment
-2026-03-10 17:23:09 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
-2026-03-10 17:23:11 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Planner button
-2026-03-10 17:23:11 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Delivery lane
-2026-03-10 17:23:13 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using value: ASOB_CK01_TRAILER_OB
-2026-03-10 17:24:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched for LR and initiated trip creation: 63659642
-2026-03-10 17:24:14 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Trip button in popup
-2026-03-10 17:24:22 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using input: 63659642
-2026-03-10 17:24:22 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Fetched Trip Number text: M4094395
-2026-03-10 17:24:22 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Trip number link
-2026-03-10 17:24:33 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Edit Vehicle Category icon
-2026-03-10 17:24:38 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Vehicle category selected and saved: 18.5MT_24FT_Full Body
-2026-03-10 17:24:58 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Challan icon
-2026-03-10 17:25:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
-2026-03-10 17:25:04 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered vehicle number: MH12MH2347
-2026-03-10 17:25:18 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected driver contact number: 919870383818
-2026-03-10 17:25:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for challan
-2026-03-10 17:25:25 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Home Menu
-2026-03-10 17:25:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Upload File icon
-2026-03-10 17:25:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting transaction: Revise Customer Charges
-2026-03-10 17:25:32 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-03-10 17:25:36 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Uploading file: uploadFiles/ASOB_Revise_Customer_charges.xlsx
-2026-03-10 17:25:38 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Upload button.
-2026-03-10 17:25:39 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Status button.
-2026-03-10 17:25:39 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Initial
-2026-03-10 17:25:52 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Initial
-2026-03-10 17:27:22 [main] INFO  pageobjects.LoginPage - Starting login process...
-2026-03-10 17:27:22 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
-2026-03-10 17:27:22 [main] INFO  pageobjects.LoginPage - Entering password.
-2026-03-10 17:27:23 [main] INFO  pageobjects.LoginPage - Clicking on login button.
-2026-03-10 17:27:23 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
-2026-03-10 17:27:58 [main] INFO  pageobjects.LoginPage - Entering OTP.
-2026-03-10 17:27:58 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
-2026-03-10 17:27:58 [main] INFO  pageobjects.LoginPage - Login process completed.
-2026-03-10 17:28:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Login successful (single login for all executions)
-2026-03-10 17:28:04 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Switched company to: MLL M&M OUTBOUND
-2026-03-10 17:28:09 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
-2026-03-10 17:28:20 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Consignment button
-2026-03-10 17:28:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-03-10 17:28:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered invoice number: 392814
-2026-03-10 17:28:38 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
-2026-03-10 17:28:54 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
-2026-03-10 17:28:56 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Service Option dropdown
-2026-03-10 17:29:00 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected service option: TRAILER-TRAILER
-2026-03-10 17:29:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
-2026-03-10 17:29:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered reference: TestR123
-2026-03-10 17:29:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered units: 3
-2026-03-10 17:29:05 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for consignment
-2026-03-10 17:29:06 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
-2026-03-10 17:29:07 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Planner button
-2026-03-10 17:29:08 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Delivery lane
-2026-03-10 17:29:09 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using value: ASOB_CK01_TRAILER_OB
-2026-03-10 17:29:42 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched for LR and initiated trip creation: 63659644
-2026-03-10 17:29:55 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Trip button in popup
-2026-03-10 17:30:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using input: 63659644
-2026-03-10 17:30:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Fetched Trip Number text: M4094396
-2026-03-10 17:30:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Trip number link
-2026-03-10 17:30:13 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Edit Vehicle Category icon
-2026-03-10 17:30:19 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Vehicle category selected and saved: 18.5MT_24FT_Full Body
-2026-03-10 17:30:35 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Challan icon
-2026-03-10 17:30:38 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
-2026-03-10 17:30:42 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered vehicle number: MH12MH2347
-2026-03-10 17:30:50 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected driver contact number: 919870383818
-2026-03-10 17:30:55 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for challan
-2026-03-10 17:30:57 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Home Menu
-2026-03-10 17:31:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Upload File icon
-2026-03-10 17:31:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting transaction: Revise Customer Charges
-2026-03-10 17:31:03 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
-2026-03-10 17:31:07 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Uploading file: uploadFiles/ASOB_Revise_Customer_charges.xlsx
-2026-03-10 17:31:09 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Upload button.
-2026-03-10 17:31:10 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Status button.
-2026-03-10 17:31:10 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Initial
-2026-03-10 17:31:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Initial
+2026-04-10 11:28:17 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 11:28:17 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 11:28:18 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-04-10 11:28:18 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-04-10 11:28:18 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-04-10 11:28:57 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-04-10 11:28:57 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-04-10 11:28:58 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-04-10 11:29:01 [main] INFO  testCases.BulkLRCreationForOutbound - Login successful (single login for all executions)
+2026-04-10 11:29:06 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 11:29:08 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:29:12 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 11:29:16 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 11:29:16 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 855197
+2026-04-10 11:29:21 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 11:29:36 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 11:29:41 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 11:29:42 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 11:29:45 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:29:48 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 11:29:52 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 11:29:53 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 500044
+2026-04-10 11:29:57 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 11:30:09 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 11:30:14 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 11:30:15 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 11:30:17 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:30:20 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 11:30:25 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 11:30:25 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 846155
+2026-04-10 11:30:30 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 11:30:43 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 11:30:48 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 11:30:49 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 11:44:02 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 11:44:02 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 11:44:02 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-04-10 11:44:02 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-04-10 11:44:03 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-04-10 11:44:49 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-04-10 11:44:49 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-04-10 11:44:49 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-04-10 11:44:57 [main] INFO  testCases.BulkLRCreationForOutbound - Login successful (single login for all executions)
+2026-04-10 11:45:02 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 11:45:04 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:45:08 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 11:45:13 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 11:45:13 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 937469
+2026-04-10 11:45:18 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 11:45:30 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 11:45:35 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 11:45:39 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 11:45:42 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 11:45:42 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 11:45:42 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 11:45:45 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 11:45:45 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:45:46 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 11:45:47 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 11:45:49 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 11:46:17 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661205
+2026-04-10 11:46:31 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 11:46:35 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661205
+2026-04-10 11:46:35 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094839
+2026-04-10 11:46:36 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 11:46:46 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 11:46:52 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 11:47:08 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 11:47:09 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 11:47:10 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH2347
+2026-04-10 11:47:15 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 11:47:17 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 11:47:21 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 11:47:28 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 11:47:31 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 11:47:31 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094839 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 11:47 AM)
+2026-04-10 11:48:06 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 11:50 AM
+2026-04-10 11:48:07 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 11:48:09 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 11:48:10 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 11:48:10 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 11:48:13 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:48:18 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 11:48:23 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 11:48:23 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 409867
+2026-04-10 11:48:28 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 11:48:56 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 11:49:03 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 11:49:07 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 11:49:10 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 11:49:11 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 11:49:11 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 11:49:13 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 11:49:14 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:49:15 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 11:49:16 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 11:49:17 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 11:49:47 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661208
+2026-04-10 11:50:01 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 11:50:05 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661208
+2026-04-10 11:50:06 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094840
+2026-04-10 11:50:06 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 11:50:17 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 11:50:23 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 11:50:39 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 11:50:41 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 11:50:41 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH2347
+2026-04-10 11:50:43 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 11:50:46 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 11:50:50 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 11:50:57 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 11:50:59 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 11:51:00 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094840 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 11:50 AM)
+2026-04-10 11:51:34 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 11:53 AM
+2026-04-10 11:51:35 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 11:51:37 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 11:51:37 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 11:51:38 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 11:51:41 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:51:45 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 11:51:50 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 11:51:50 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 121615
+2026-04-10 11:51:56 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 11:52:19 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 11:52:24 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 11:52:29 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 11:52:32 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 11:52:32 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 11:52:32 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 11:52:35 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 11:52:36 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:52:37 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 11:52:37 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 11:52:39 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 11:53:08 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661211
+2026-04-10 11:53:16 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 11:53:27 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661211
+2026-04-10 11:53:27 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094842
+2026-04-10 11:53:28 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 11:53:38 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 11:53:44 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 11:54:00 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 11:54:01 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 11:54:01 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH2347
+2026-04-10 11:54:03 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 11:54:05 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 11:54:09 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 11:54:16 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 11:54:18 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 11:54:18 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094842 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 11:54 AM)
+2026-04-10 11:54:53 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 11:56 AM
+2026-04-10 11:54:53 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 11:54:53 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 11:54:55 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 11:54:56 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 11:54:58 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:55:01 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 11:55:06 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 11:55:06 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 982428
+2026-04-10 11:55:11 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 11:55:23 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 11:55:28 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 11:55:33 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 11:55:36 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 11:55:36 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 11:55:36 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 11:55:38 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 11:55:39 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:55:39 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 11:55:40 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 11:55:41 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 11:56:09 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661216
+2026-04-10 11:56:22 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 11:56:26 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661216
+2026-04-10 11:56:26 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094844
+2026-04-10 11:56:26 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 11:56:37 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 11:56:42 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 11:56:58 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 11:56:59 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 11:56:59 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH2347
+2026-04-10 11:57:01 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 11:57:03 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 11:57:06 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 11:57:14 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 11:57:16 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 11:57:16 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094844 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 11:57 AM)
+2026-04-10 11:57:51 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 11:59 AM
+2026-04-10 11:57:51 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 11:57:51 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 11:57:53 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 11:57:53 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 11:57:56 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:57:59 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 11:58:04 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 11:58:04 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 871266
+2026-04-10 11:58:09 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 11:58:20 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 11:58:25 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 11:58:30 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 11:58:33 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 11:58:33 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 11:58:33 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 11:58:35 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 11:58:35 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 11:58:37 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 11:58:38 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 11:58:39 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 11:59:07 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661221
+2026-04-10 11:59:20 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 11:59:24 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661221
+2026-04-10 11:59:24 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094845
+2026-04-10 11:59:25 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 11:59:36 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 11:59:41 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 14:42:57 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 14:42:57 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 14:42:57 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-04-10 14:42:57 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-04-10 14:42:57 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-04-10 14:43:34 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-04-10 14:43:34 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-04-10 14:43:34 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-04-10 14:43:37 [main] INFO  testCases.BulkLRCreationForOutbound - Login successful (single login for all executions)
+2026-04-10 14:43:41 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 14:43:43 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:43:47 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 14:43:52 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 14:43:52 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 909718
+2026-04-10 14:43:57 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 14:44:09 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 14:44:14 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 14:44:19 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 14:44:22 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 14:44:22 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 14:44:22 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 14:44:24 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 14:44:25 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:44:25 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 14:44:26 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 14:44:28 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 14:44:56 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661245
+2026-04-10 14:45:10 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 14:45:13 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661245
+2026-04-10 14:45:14 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094852
+2026-04-10 14:45:15 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 14:45:25 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 14:45:31 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 14:45:47 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 14:45:48 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 14:45:48 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH2347
+2026-04-10 14:45:50 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 14:45:52 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 14:45:56 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 14:46:03 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 14:46:03 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 14:46:34 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 14:46:38 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:46:41 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 14:46:46 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 14:46:46 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 327166
+2026-04-10 14:48:06 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 14:48:06 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 14:48:06 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-04-10 14:48:06 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-04-10 14:48:07 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-04-10 14:48:38 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-04-10 14:48:38 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-04-10 14:48:39 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-04-10 14:48:41 [main] INFO  testCases.BulkLRCreationForOutbound - Login successful (single login for all executions)
+2026-04-10 14:48:46 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 14:48:48 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:48:52 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 14:48:57 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 14:48:57 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 691830
+2026-04-10 14:49:02 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 14:49:19 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 14:49:24 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 14:49:29 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 14:49:32 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 14:49:32 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 14:49:32 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 14:49:34 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 14:49:35 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:49:36 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 14:49:37 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 14:49:38 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 14:50:08 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661247
+2026-04-10 14:50:20 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 14:50:25 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661247
+2026-04-10 14:50:25 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094853
+2026-04-10 14:50:25 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 14:50:36 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 14:50:41 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 14:50:57 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 14:50:58 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 14:50:58 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 14:51:00 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 14:51:03 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 14:51:07 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 14:51:14 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 14:51:16 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 14:51:16 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094853 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 02:51 PM)
+2026-04-10 14:51:51 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 02:53 PM
+2026-04-10 14:51:51 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 14:51:53 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 14:51:53 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 14:51:53 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 14:51:56 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:51:59 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 14:52:04 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 14:52:04 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 194889
+2026-04-10 14:52:09 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 14:52:21 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 14:52:26 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 14:52:31 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 14:52:34 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 14:52:34 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 14:52:34 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 14:52:36 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 14:52:37 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:52:38 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 14:52:39 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 14:52:40 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 14:53:10 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661250
+2026-04-10 14:53:23 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 14:53:27 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661250
+2026-04-10 14:53:27 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094854
+2026-04-10 14:53:28 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 14:53:38 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 14:53:43 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 14:54:01 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 14:54:01 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 14:54:01 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 14:54:03 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 14:54:06 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 14:54:10 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 14:54:17 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 14:54:20 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 14:54:20 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094854 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 02:54 PM)
+2026-04-10 14:54:55 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 02:56 PM
+2026-04-10 14:54:55 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 14:54:55 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 14:54:56 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 14:54:57 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 14:54:59 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:55:03 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 14:55:08 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 14:55:08 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 282456
+2026-04-10 14:55:13 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 14:55:25 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 14:55:31 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 14:55:35 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 14:55:38 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 14:55:38 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 14:55:38 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 14:55:38 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 14:55:41 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:55:42 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 14:55:42 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 14:55:43 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 14:56:12 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661254
+2026-04-10 14:56:25 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 14:56:29 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661254
+2026-04-10 14:56:29 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094856
+2026-04-10 14:56:30 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 14:56:40 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 14:56:46 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 14:57:01 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 14:57:02 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 14:57:02 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 14:57:04 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 14:57:06 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 14:57:10 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 14:57:17 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 14:57:19 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 14:57:19 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094856 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 02:57 PM)
+2026-04-10 14:57:55 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 02:59 PM
+2026-04-10 14:57:55 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 14:57:55 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 14:57:56 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 14:57:57 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 14:57:59 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:58:03 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 14:58:07 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 14:58:07 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 102236
+2026-04-10 14:58:12 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 14:58:25 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 14:58:30 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 14:58:34 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 14:58:37 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 14:58:37 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 14:58:37 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 14:58:39 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 14:58:39 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 14:58:40 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 14:58:40 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 14:58:43 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 14:59:11 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661256
+2026-04-10 14:59:24 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 14:59:29 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661256
+2026-04-10 14:59:29 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094857
+2026-04-10 14:59:29 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 14:59:39 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 14:59:45 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 15:00:01 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 15:00:02 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 15:00:02 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 15:00:04 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 15:00:06 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 15:00:10 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 15:00:17 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 15:00:19 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 15:00:19 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094857 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 03:00 PM)
+2026-04-10 15:00:54 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 03:02 PM
+2026-04-10 15:00:54 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 15:00:54 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 15:00:56 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 15:09:08 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 15:09:08 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 15:09:08 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-04-10 15:09:08 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-04-10 15:09:09 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-04-10 15:09:44 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-04-10 15:09:44 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-04-10 15:09:44 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-04-10 15:09:47 [main] INFO  testCases.BulkLRCreationForOutbound - Login successful (single login for all executions)
+2026-04-10 15:09:51 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 15:09:54 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:09:58 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 15:10:03 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 15:10:03 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 633565
+2026-04-10 15:10:08 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 15:10:26 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 15:10:32 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 15:10:36 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 15:10:39 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 15:10:39 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 15:10:39 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 15:10:42 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 15:10:42 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:10:43 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 15:10:44 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 15:10:45 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 15:11:16 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661258
+2026-04-10 15:11:29 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 15:11:33 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661258
+2026-04-10 15:11:34 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094858
+2026-04-10 15:11:35 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 15:11:45 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 15:11:51 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 15:12:06 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 15:12:07 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SDH LOGISTICS(100006780) (HARISH/ 919999535732)
+2026-04-10 15:12:08 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 15:12:10 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 15:12:12 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 15:12:16 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 15:12:23 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 15:12:23 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 15:12:26 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094858 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 03:12 PM)
+2026-04-10 15:13:01 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 03:14 PM
+2026-04-10 15:13:01 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 15:13:01 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 15:13:03 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 15:13:03 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 15:13:06 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:13:10 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 15:13:15 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 15:13:15 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 544048
+2026-04-10 15:13:20 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 15:13:32 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 15:13:37 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 15:13:41 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 15:13:44 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 15:13:45 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 15:13:45 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 15:13:47 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 15:13:48 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:13:48 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 15:13:49 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 15:13:50 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 15:14:19 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661261
+2026-04-10 15:14:33 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 15:14:37 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661261
+2026-04-10 15:14:37 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094859
+2026-04-10 15:14:37 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 15:14:48 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 15:14:53 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 15:15:09 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 15:15:10 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SDH LOGISTICS(100006780) (HARISH/ 919999535732)
+2026-04-10 15:15:10 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 15:15:12 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 15:15:14 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 15:15:18 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 15:15:25 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 15:15:27 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 15:15:27 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094859 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 03:15 PM)
+2026-04-10 15:16:01 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 03:17 PM
+2026-04-10 15:16:02 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 15:16:02 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 15:16:03 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 15:16:04 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 15:16:07 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:16:10 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 15:16:15 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 15:16:15 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 562548
+2026-04-10 15:16:20 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 15:16:36 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 15:16:42 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 15:16:46 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 15:16:49 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 15:16:49 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 15:16:49 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 15:16:52 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 15:16:53 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:16:54 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 15:16:55 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 15:16:56 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 15:17:25 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661264
+2026-04-10 15:17:33 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 15:17:42 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661264
+2026-04-10 15:17:42 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094861
+2026-04-10 15:17:43 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 15:17:53 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 15:17:58 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 15:18:15 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 15:18:16 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SDH LOGISTICS(100006780) (HARISH/ 919999535732)
+2026-04-10 15:18:16 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 15:18:18 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 15:18:20 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 15:18:24 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 15:18:31 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 15:18:33 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 15:18:33 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094861 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 03:18 PM)
+2026-04-10 15:19:08 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 03:21 PM
+2026-04-10 15:19:08 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 15:19:08 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 15:19:09 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 15:19:10 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 15:19:12 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:19:16 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 15:19:21 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 15:19:21 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 218020
+2026-04-10 15:19:26 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 15:19:38 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 15:19:44 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 15:19:48 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 15:19:51 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 15:19:51 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 15:19:51 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 15:19:53 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 15:19:54 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:19:55 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 15:19:56 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 15:19:56 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 15:20:25 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661268
+2026-04-10 15:20:38 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 15:20:42 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661268
+2026-04-10 15:20:42 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094862
+2026-04-10 15:20:43 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 15:20:54 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 15:20:59 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 15:21:14 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 15:21:15 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: SDH LOGISTICS(100006780) (HARISH/ 919999535732)
+2026-04-10 15:21:15 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 15:21:17 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 15:21:19 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 15:21:23 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 15:21:30 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 15:21:32 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 15:21:32 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094862 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 03:21 PM)
+2026-04-10 15:22:07 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 03:24 PM
+2026-04-10 15:22:07 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 15:22:07 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 15:22:09 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 15:30:12 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 15:30:12 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 15:30:12 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-04-10 15:30:12 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-04-10 15:30:13 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-04-10 15:30:52 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-04-10 15:30:52 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-04-10 15:30:53 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-04-10 15:30:55 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 15:30:55 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 15:31:25 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 15:31:25 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 15:32:00 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 15:32:00 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 15:32:00 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-04-10 15:32:00 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-04-10 15:32:01 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-04-10 15:32:41 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-04-10 15:32:41 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-04-10 15:32:41 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-04-10 15:32:44 [main] INFO  testCases.BulkLRCreationForOutbound - Login successful (single login for all executions)
+2026-04-10 15:32:49 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 15:32:51 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:32:56 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 15:33:01 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 15:33:01 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 398931
+2026-04-10 15:33:06 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 15:33:18 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 15:33:23 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 15:33:27 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 15:33:30 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 15:33:30 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 15:33:30 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 15:33:33 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 15:33:34 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:33:35 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 15:33:36 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 15:33:37 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 15:34:06 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661274
+2026-04-10 15:34:20 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 15:34:24 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661274
+2026-04-10 15:34:24 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094864
+2026-04-10 15:34:24 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 15:34:35 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 15:34:40 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 15:34:57 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 15:34:58 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: KAMAL COMRADES(100002918) (NA/ 919878924504)
+2026-04-10 15:34:59 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 15:35:01 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 15:35:03 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 15:35:07 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 15:35:15 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 15:35:17 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 15:35:17 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094864 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 03:35 PM)
+2026-04-10 15:35:52 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 03:37 PM
+2026-04-10 15:35:52 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 15:35:54 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 15:35:54 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 15:35:54 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 15:35:57 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:36:01 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 15:36:06 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 15:36:06 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 122840
+2026-04-10 15:36:11 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 15:36:24 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 15:36:29 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 15:36:33 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 15:36:36 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 15:36:36 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 15:36:37 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 15:36:39 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 15:36:39 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:36:40 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 15:36:40 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 15:36:42 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 15:37:12 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661276
+2026-04-10 15:37:26 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 15:37:31 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661276
+2026-04-10 15:37:31 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094865
+2026-04-10 15:37:32 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 15:37:42 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 15:37:48 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 15:38:05 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 15:38:06 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: KAMAL COMRADES(100002918) (NA/ 919878924504)
+2026-04-10 15:38:07 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 15:38:09 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 15:38:12 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 15:38:16 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 15:38:23 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 15:38:26 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 15:38:26 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094865 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 03:38 PM)
+2026-04-10 15:39:01 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 03:40 PM
+2026-04-10 15:39:02 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 15:39:04 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 15:39:04 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 15:39:05 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 15:39:08 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:39:12 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 15:39:17 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 15:39:18 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 985418
+2026-04-10 15:39:23 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 15:40:00 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 15:40:09 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 15:40:13 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 15:40:16 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 15:40:17 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 15:40:17 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 15:40:20 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 15:40:21 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:40:22 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 15:40:24 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 15:40:25 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 15:40:56 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661280
+2026-04-10 15:41:10 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 15:41:15 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661280
+2026-04-10 15:41:15 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094867
+2026-04-10 15:41:16 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 15:41:26 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 15:41:32 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 15:41:49 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 15:41:50 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: KAMAL COMRADES(100002918) (NA/ 919878924504)
+2026-04-10 15:41:51 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 15:41:53 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 15:41:56 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 15:42:00 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 15:42:07 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 15:42:10 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 15:42:10 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094867 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 03:41 PM)
+2026-04-10 15:42:46 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 03:44 PM
+2026-04-10 15:42:46 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 15:42:48 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 15:42:48 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 15:42:49 [main] INFO  testCases.BulkLRCreationForOutbound - Switched company to: MLL M&M OUTBOUND
+2026-04-10 15:42:51 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:42:57 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Consignment button
+2026-04-10 15:43:02 [main] INFO  testCases.BulkLRCreationForOutbound - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 15:43:02 [main] INFO  testCases.BulkLRCreationForOutbound - Entered invoice number: 352064
+2026-04-10 15:43:08 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 15:43:46 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 15:43:54 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Service Option dropdown
+2026-04-10 15:43:58 [main] INFO  testCases.BulkLRCreationForOutbound - Selected service option: TRAILER-TRAILER
+2026-04-10 15:44:02 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 15:44:02 [main] INFO  testCases.BulkLRCreationForOutbound - Entered reference: TestR123
+2026-04-10 15:44:02 [main] INFO  testCases.BulkLRCreationForOutbound - Entered units: 3
+2026-04-10 15:44:05 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for consignment
+2026-04-10 15:44:06 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Bookings page element
+2026-04-10 15:44:07 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Planner button
+2026-04-10 15:44:09 [main] INFO  testCases.BulkLRCreationForOutbound - Selected Delivery lane
+2026-04-10 15:44:10 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 15:44:40 [main] INFO  testCases.BulkLRCreationForOutbound - Searched for LR and initiated trip creation: 63661283
+2026-04-10 15:44:54 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Trip button in popup
+2026-04-10 15:44:59 [main] INFO  testCases.BulkLRCreationForOutbound - Searched using input: 63661283
+2026-04-10 15:44:59 [main] INFO  testCases.BulkLRCreationForOutbound - Fetched Trip Number text: M4094869
+2026-04-10 15:45:00 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Trip number link
+2026-04-10 15:45:10 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Edit Vehicle Category icon
+2026-04-10 15:45:16 [main] INFO  testCases.BulkLRCreationForOutbound - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 15:45:32 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Create Challan icon
+2026-04-10 15:45:33 [main] INFO  testCases.BulkLRCreationForOutbound - Selected transporter: KAMAL COMRADES(100002918) (NA/ 919878924504)
+2026-04-10 15:45:34 [main] INFO  testCases.BulkLRCreationForOutbound - Entered vehicle number: MH12MH1247
+2026-04-10 15:45:36 [main] INFO  testCases.BulkLRCreationForOutbound - Selected driver contact number: 919870383818
+2026-04-10 15:45:38 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button for challan
+2026-04-10 15:45:43 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch button using JavaScript
+2026-04-10 15:45:50 [main] INFO  testCases.BulkLRCreationForOutbound - Entered Reported By text: Automation
+2026-04-10 15:45:52 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Dispatch Trip Submit button
+2026-04-10 15:45:52 [main] INFO  testCases.BulkLRCreationForOutbound - Retrieved dispatched text: Trip delivery to customer M4094869 (Dispatched from AUTO SECTOR OUTBOUND(ASOB): CK01, Chakan, Maharashtra on 10-Apr-2026 03:45 PM)
+2026-04-10 15:46:27 [main] INFO  testCases.BulkLRCreationForOutbound - Updated delivery time by two minutes: 03:48 PM
+2026-04-10 15:46:28 [main] INFO  testCases.BulkLRCreationForOutbound - Selected checkbox for consignment
+2026-04-10 15:46:30 [main] INFO  testCases.BulkLRCreationForOutbound - Clicked on Submit button
+2026-04-10 15:46:30 [main] INFO  testCases.BulkLRCreationForOutbound - Consignment status: Delivered
+2026-04-10 17:39:03 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 17:39:03 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 17:39:03 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-04-10 17:39:03 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-04-10 17:39:03 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-04-10 17:39:38 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-04-10 17:39:38 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-04-10 17:39:39 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-04-10 17:39:42 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Login successful (single login for all executions)
+2026-04-10 17:39:46 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Switched company to: MLL M&M OUTBOUND
+2026-04-10 17:39:50 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
+2026-04-10 17:40:02 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Consignment button
+2026-04-10 17:40:11 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 17:40:11 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered invoice number: 430320
+2026-04-10 17:40:20 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 17:40:32 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 17:40:32 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Service Option dropdown
+2026-04-10 17:40:37 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected service option: TRAILER-TRAILER
+2026-04-10 17:40:40 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 17:40:40 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered reference: TestR123
+2026-04-10 17:40:40 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered units: 3
+2026-04-10 17:40:42 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for consignment
+2026-04-10 17:40:43 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
+2026-04-10 17:40:44 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Planner button
+2026-04-10 17:40:45 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Delivery lane
+2026-04-10 17:40:46 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 17:41:15 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched for LR and initiated trip creation: 63661298
+2026-04-10 17:41:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Trip button in popup
+2026-04-10 17:41:36 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using input: 63661298
+2026-04-10 17:41:36 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Fetched Trip Number text: M4094874
+2026-04-10 17:41:37 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Trip number link
+2026-04-10 17:41:47 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Edit Vehicle Category icon
+2026-04-10 17:41:53 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 17:42:09 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Challan icon
+2026-04-10 17:42:12 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected transporter: KAMAL COMRADES(100002918) (NA/ 919878924504)
+2026-04-10 17:42:16 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered vehicle number: MH12MH1247
+2026-04-10 17:42:24 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected driver contact number: 919870383818
+2026-04-10 17:42:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for challan
+2026-04-10 17:42:31 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Home Menu
+2026-04-10 17:42:34 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Upload File icon
+2026-04-10 17:42:34 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting transaction: Revise Customer Charges
+2026-04-10 17:42:37 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 17:42:41 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Uploading file: uploadFiles/ASOB_Revise_Customer_charges.xlsx
+2026-04-10 17:42:43 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Upload button.
+2026-04-10 17:42:43 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Status button.
+2026-04-10 17:42:44 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Completed
+2026-04-10 17:42:49 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Completed
+2026-04-10 17:42:49 [main] WARN  testCases.TMSReviseCustomeChargesFileUploadTest - Error file found. Upload not successful.
+2026-04-10 17:42:49 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Error File link.
+2026-04-10 18:02:37 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 18:02:37 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 18:02:38 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-04-10 18:02:38 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-04-10 18:02:38 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-04-10 18:03:11 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-04-10 18:03:11 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-04-10 18:03:12 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-04-10 18:03:15 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Login successful (single login for all executions)
+2026-04-10 18:03:19 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Switched company to: MLL M&M OUTBOUND
+2026-04-10 18:03:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
+2026-04-10 18:03:36 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Consignment button
+2026-04-10 18:03:45 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 18:03:45 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered invoice number: 667047
+2026-04-10 18:03:54 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 18:04:06 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 18:04:08 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Service Option dropdown
+2026-04-10 18:04:13 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected service option: TRAILER-TRAILER
+2026-04-10 18:04:16 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 18:04:16 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered reference: TestR123
+2026-04-10 18:04:16 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered units: 3
+2026-04-10 18:04:18 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for consignment
+2026-04-10 18:04:19 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
+2026-04-10 18:04:20 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Planner button
+2026-04-10 18:04:21 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Delivery lane
+2026-04-10 18:04:22 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 18:04:51 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched for LR and initiated trip creation: 63661306
+2026-04-10 18:05:05 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Trip button in popup
+2026-04-10 18:05:12 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using input: 63661306
+2026-04-10 18:05:12 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Fetched Trip Number text: M4094877
+2026-04-10 18:05:13 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Trip number link
+2026-04-10 18:05:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Edit Vehicle Category icon
+2026-04-10 18:05:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 18:05:46 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Challan icon
+2026-04-10 18:05:50 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 18:05:53 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered vehicle number: MH12MH1247
+2026-04-10 18:06:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected driver contact number: 919870383818
+2026-04-10 18:06:06 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for challan
+2026-04-10 18:06:09 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Home Menu
+2026-04-10 18:06:13 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Upload File icon
+2026-04-10 18:06:13 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting transaction: Revise Customer Charges
+2026-04-10 18:06:16 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 18:06:20 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Uploading file: uploadFiles/ASOB_Revise_Customer_charges.xlsx
+2026-04-10 18:06:22 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Upload button.
+2026-04-10 18:06:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Status button.
+2026-04-10 18:06:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Completed
+2026-04-10 18:06:28 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Completed
+2026-04-10 18:06:28 [main] WARN  testCases.TMSReviseCustomeChargesFileUploadTest - Error file found. Upload not successful.
+2026-04-10 18:06:29 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Error File link.
+2026-04-10 18:21:14 [main] INFO  pageobjects.LoginPage - Starting login process...
+2026-04-10 18:21:14 [main] INFO  pageobjects.LoginPage - Entering username: sachan.priya@mahindralogistics.com
+2026-04-10 18:21:14 [main] INFO  pageobjects.LoginPage - Entering password.
+2026-04-10 18:21:14 [main] INFO  pageobjects.LoginPage - Clicking on login button.
+2026-04-10 18:21:14 [main] INFO  pageobjects.LoginPage - Fetching OTP from email: 29601405@mahindralogistics.com
+2026-04-10 18:21:48 [main] INFO  pageobjects.LoginPage - Entering OTP.
+2026-04-10 18:21:48 [main] INFO  pageobjects.LoginPage - Submitting OTP to verify login.
+2026-04-10 18:21:48 [main] INFO  pageobjects.LoginPage - Login process completed.
+2026-04-10 18:21:53 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Login successful (single login for all executions)
+2026-04-10 18:21:57 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Switched company to: MLL M&M OUTBOUND
+2026-04-10 18:22:02 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
+2026-04-10 18:22:14 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Consignment button
+2026-04-10 18:22:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected 'Requested By' shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 18:22:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered invoice number: 901708
+2026-04-10 18:22:32 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignor: AUTO SECTOR OUTBOUND(ASOB): CK01(CK01), Chakan, Maharashtra
+2026-04-10 18:22:44 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Consignee: ASOB_DEALER(ASOB_DEALER): J.I.C.A. PROJECT(J021881), Lucknow, Uttar Pradesh
+2026-04-10 18:22:47 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Service Option dropdown
+2026-04-10 18:22:51 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected service option: TRAILER-TRAILER
+2026-04-10 18:22:54 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Description from suggestions: AW62BCYH7T801A00BZ: XUV700_AX7 L D AT (AUTO SECTOR OUTBOUND)
+2026-04-10 18:22:54 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered reference: TestR123
+2026-04-10 18:22:54 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered units: 3
+2026-04-10 18:22:57 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for consignment
+2026-04-10 18:22:57 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Bookings page element
+2026-04-10 18:22:58 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Planner button
+2026-04-10 18:22:59 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected Delivery lane
+2026-04-10 18:23:00 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using value: ASOB_CK01_TRAILER_OB
+2026-04-10 18:23:30 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched for LR and initiated trip creation: 63661308
+2026-04-10 18:23:43 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Trip button in popup
+2026-04-10 18:23:50 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Searched using input: 63661308
+2026-04-10 18:23:50 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Fetched Trip Number text: M4094878
+2026-04-10 18:23:51 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Trip number link
+2026-04-10 18:24:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Edit Vehicle Category icon
+2026-04-10 18:24:07 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Vehicle category selected and saved: 18.5MT_24FT_Full Body
+2026-04-10 18:24:23 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Create Challan icon
+2026-04-10 18:24:27 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected transporter: SIMHADRI LOGISTICS(100000136) (SIMHADRI LOGISTICS/ 919949344757/ lingam.madhuri@mahindralogistics.com)
+2026-04-10 18:24:31 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Entered vehicle number: MH12MH1247
+2026-04-10 18:24:39 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selected driver contact number: 919870383818
+2026-04-10 18:24:45 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Submit button for challan
+2026-04-10 18:24:47 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Home Menu
+2026-04-10 18:24:51 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Upload File icon
+2026-04-10 18:24:51 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting transaction: Revise Customer Charges
+2026-04-10 18:24:54 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Selecting shipper: AUTO SECTOR OUTBOUND(ASOB)
+2026-04-10 18:24:58 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Uploading file: uploadFiles/ASOB_Revise_Customer_charges.xlsx
+2026-04-10 18:25:00 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Upload button.
+2026-04-10 18:25:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicking Status button.
+2026-04-10 18:25:01 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Completed
+2026-04-10 18:25:06 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Completed status is: Completed
+2026-04-10 18:25:06 [main] WARN  testCases.TMSReviseCustomeChargesFileUploadTest - Error file found. Upload not successful.
+2026-04-10 18:25:07 [main] INFO  testCases.TMSReviseCustomeChargesFileUploadTest - Clicked on Error File link.

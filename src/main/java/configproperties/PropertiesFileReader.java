@@ -6,7 +6,7 @@ import java.io.IOException;
 import java.util.Properties;
 
 public class PropertiesFileReader {
-	 private static Properties properties = new Properties();
+	 private static final Properties properties = new Properties();
 
 	    static {
 	        try (FileInputStream fis = new FileInputStream(getConfigFilePath())) { 
@@ -43,14 +43,23 @@ public class PropertiesFileReader {
 	    }
 	    
 	    public static String getProperty(String key) {
-	        return properties.getProperty(key);
+	        String value = properties.getProperty(key);
+	        return value == null ? null : value.trim();
 	    }
 	    
-	    
+	    public static int getIntProperty(String key, int defaultValue) {
+	    	String value = getProperty(key);
+	    	if (value == null || value.isEmpty()) {
+	    		return defaultValue;
+	    	}
+	    	try {
+	    		return Integer.parseInt(value);
+	    	} catch (NumberFormatException e) {
+	    		throw new IllegalArgumentException("Invalid integer value for property '" + key + "': " + value, e);
+	    	}
+	    }
+
 	    public static String getCreadProperty(String key) {
-	        return properties.getProperty(key);
+	        return getProperty(key);
 	    }
-	   
-	    
-	  
 }

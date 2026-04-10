@@ -5,31 +5,33 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9a754fdd-80a6-472c-947a-918c6e51c856" name="Changes" comment="Assign Invoice task">
-      <change afterPath="$PROJECT_DIR$/src/test/java/testCases/BulkLRCreationForOutbound.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/testCases/MultipleLrWithSingleTrip.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/Logifrieght.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/Logifrieght.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/configproperties/PropertiesFileReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/configproperties/PropertiesFileReader.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/ConsignmentPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/ConsignmentPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/DispatchPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/DispatchPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/PlannerLanePageObjects.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/PlannerLanePageObjects.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/PtlChallanPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/PtlChallanPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/RecordDeliveryPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/RecordDeliveryPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/UploadPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/UploadPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/utils/CommonUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/CommonUtils.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/utils/ExcelUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/ExcelUtils.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/FileUploadForMllConsignmentCreation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/FileUploadForMllConsignmentCreation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/InboundFTLConsignmentFlow100Times.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/InboundFTLConsignmentFlow100Times.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/testCases/InboundPTLConsignment_ProvisionsAndInvoiceValidation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/InboundPTLConsignment_ProvisionsAndInvoiceValidation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/RunInboundFTLFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/RunInboundFTLFactory.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/testCases/TMSReviseCustomeChargesFileUploadTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/TMSReviseCustomeChargesFileUploadTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/config.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/configproperties/PropertiesFileReader.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/configproperties/PropertiesFileReader.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/ConsignmentPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/ConsignmentPage.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/DispatchPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/DispatchPage.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/PtlChallanPage.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/PlannerLanePageObjects.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/PlannerLanePageObjects.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/RecordDeliveryPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/RecordDeliveryPage.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/pageobjects/UploadPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/pageobjects/UploadPage.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/utils/CommonUtils.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/utils/CommonUtils.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/utils/ExcelUtils$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/utils/ExcelUtils$1.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/utils/ExcelUtils.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/utils/ExcelUtils.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/AssignInvoiceFileUploadforPickupTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/AssignInvoiceFileUploadforPickupTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/InboundFTLConsignmentFlow100Times.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/InboundFTLConsignmentFlow100Times.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/RunInboundFTLFactory.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/RunInboundFTLFactory.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/config.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/TMSReviseCustomeChargesFileUploadTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/TMSReviseCustomeChargesFileUploadTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testData/OutboundLogifrieghtTestData.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/testData/OutboundLogifrieghtTestData.xlsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/uploadFiles/ASOB_Assign_Invoice.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/uploadFiles/ASOB_Assign_Invoice.xlsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/uploadFiles/ASOB_Revise_Customer_charges.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/uploadFiles/ASOB_Revise_Customer_charges.xlsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -65,6 +67,9 @@
   &quot;associatedIndex&quot;: 8
 }</component>
   <component name="ProjectId" id="31aiPNXZZohu2LC6xRXYKOym49H" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -87,6 +92,7 @@
     &quot;TestNG.BulkRecomputeVendorFileUploadTestCase.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.BulkRecomputeVendorFileUploadTestCase.uploadVendorFileTest.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.BulkRecomputeVendorFileUploadTestCase.vendorFileUploadTest.executor&quot;: &quot;Debug&quot;,
+    &quot;TestNG.BulkReconcileTest.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/SingleTesttestng.xml.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.ConsignmentCreationUsingUploadFile.executor&quot;: &quot;Run&quot;,
@@ -99,7 +105,9 @@
     &quot;TestNG.MLLConsginmentCreationAndDeliveryTest.createTripInPlannerLaneTest.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.MLLConsginmentCreationAndDeliveryTest.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.Mll_Pfizer_ComapanyGroupTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.MultipleLrWithSingleTrip.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.OutBoundConsignmentCreationToDeliveryTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.RunInboundFTLFactory.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.TMSAssignInvoiceFileUploadTest_TestCase.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.TMSOutBoundFileUpload.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.TMSPickupReqFileUpload.executor&quot;: &quot;Run&quot;,
@@ -122,8 +130,8 @@
       <recent name="C:\Users\29601405\LogiFreight-TMS-_Web_Automation\testData" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG.TMSReviseCustomeChargesFileUploadTest">
-    <configuration name="BulkLRCreationForOutbound" type="TestNG" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml">
+    <configuration name="BulkReconcileTest" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="LogiFreight_WebAutomation" />
       <extension name="coverage">
         <pattern>
@@ -132,7 +140,7 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="testCases" />
-      <option name="MAIN_CLASS_NAME" value="testCases.BulkLRCreationForOutbound" />
+      <option name="MAIN_CLASS_NAME" value="testCases.BulkReconcileTest" />
       <option name="TEST_OBJECT" value="CLASS" />
       <properties />
       <listeners />
@@ -150,6 +158,23 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="RunInboundFTLFactory" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="LogiFreight_WebAutomation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="testCases.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="testCases" />
+      <option name="MAIN_CLASS_NAME" value="testCases.RunInboundFTLFactory" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="TMSAssignInvoiceFileUploadTest_TestCase" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="LogiFreight_WebAutomation" />
       <extension name="coverage">
@@ -160,23 +185,6 @@
       </extension>
       <option name="PACKAGE_NAME" value="testCases" />
       <option name="MAIN_CLASS_NAME" value="testCases.TMSAssignInvoiceFileUploadTest_TestCase" />
-      <option name="TEST_OBJECT" value="CLASS" />
-      <properties />
-      <listeners />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="TMSPickupReqFileUpload" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="LogiFreight_WebAutomation" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="testCases.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="testCases" />
-      <option name="MAIN_CLASS_NAME" value="testCases.TMSPickupReqFileUpload" />
       <option name="TEST_OBJECT" value="CLASS" />
       <properties />
       <listeners />
@@ -203,10 +211,10 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="TestNG.TMSReviseCustomeChargesFileUploadTest" />
         <item itemvalue="TestNG.C:/Users/29601405/LogiFreight-TMS-_Web_Automation/testng.xml" />
-        <item itemvalue="TestNG.BulkLRCreationForOutbound" />
-        <item itemvalue="TestNG.TMSPickupReqFileUpload" />
+        <item itemvalue="TestNG.TMSReviseCustomeChargesFileUploadTest" />
+        <item itemvalue="TestNG.RunInboundFTLFactory" />
+        <item itemvalue="TestNG.BulkReconcileTest" />
         <item itemvalue="TestNG.TMSAssignInvoiceFileUploadTest_TestCase" />
       </list>
     </recent_temporary>

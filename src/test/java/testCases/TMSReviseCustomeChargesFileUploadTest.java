@@ -85,6 +85,7 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         ExtentTestManager.getTest().log(Status.INFO, "Entered Invoice Number: <b><span style='color:green;'>" + invoiceNumber + "</span></b>");
         String invoiceAmount = consignmentpage.enterRandomInvoiceAmount();
         System.out.println("Generated Invoice Amount: " + invoiceAmount);
+
         Thread.sleep(4000);
         ExtentTestManager.getTest().log(Status.INFO, "Entered Invoice Amount: <b><span style='color:green;'>" + invoiceAmount + "</span></b>");
         // (Invoice step intentionally skipped — as per your request)
@@ -147,7 +148,7 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         consignmentpage = new ConsignmentPage(driver,logger);
         trippage = new TripPage(driver,logger);
 
-        test.log(Status.INFO, "<b><span style='color:green;'>Starting OutBound_plannerLaneSelectionTest</span></b>");
+     //   test.log(Status.INFO, "<b><span style='color:green;'>Starting OutBound_plannerLaneSelectionTest</span></b>");
 
         dashboardpage.clickOnbookings();
         ExtentTestManager.getTest().log(Status.INFO, "Clicked on Bookings");
@@ -227,7 +228,7 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         ftlchallanPage = new FTLchallanPage(driver,logger);
 
         Thread.sleep(10000);
-        test.log(Status.INFO, "<b><span style='color:green;'>Starting OutBound_createChallanForTheTripTest</span></b>");
+       // test.log(Status.INFO, "<b><span style='color:green;'>Starting OutBound_createChallanForTheTripTest</span></b>");
 
         trippage.clickOnEditVehicleCategory();
         ExtentTestManager.getTest().log(Status.INFO, "Clicked on Edit Vehicle Category");
@@ -294,9 +295,7 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         String consignmentValue = lrvalue;
         int freightCharge = ExcelUtils.updateLRandCharges(consignmentValue);
 
-        // ✅ Update Excel with both values
-        ExcelUtils.updateLRandCharges (consignmentValue);
-         ExtentTestManager.getTest().log(Status.INFO,
+        ExtentTestManager.getTest().log(Status.INFO,
                 "Updated Excel with Consignment.");
 
         // ✅ Upload the updated Excel
@@ -308,11 +307,11 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         uploadpage.clickUploadBtn();
         uploadpage.clickONstatusButton();
 
-        // 🕒 Capture and wait for completion
+        // Capture initial status and wait for completion
         String initialStatus = uploadpage.getCompletedStatus();
         ExtentTestManager.getTest().log(Status.INFO, "Initial Status: " + initialStatus);
+        Thread.sleep(5000);
 
-        Thread.sleep(9000);
         if (!"Completed".equalsIgnoreCase(initialStatus)) {
             CommonUtils.refreshPageNTimes(driver, 3);
             ExtentTestManager.getTest().log(Status.INFO, "Upload in progress... refreshing page.");
@@ -323,9 +322,6 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
 
         boolean noError = uploadpage.handleErrorFileStatus();
         Assert.assertTrue(noError, "Error file should be empty");
-      //  int freightCharge = ExcelUtils.updateLRandCharges(consignmentValue);
-
-        System.out.println("Updated Freight Charge: " + freightCharge);
 
         ExtentTestManager.getTest().log(Status.PASS, "✅ File upload verified successfully!");
         ExtentTestManager.getTest().log(Status.INFO,
@@ -334,13 +330,14 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
                 "<b><span style='color:blue;'>Consignment Value:</span></b> " + freightCharge);
     }
 
-
+    // =========================================================================
+    // STEP 4 – Dispatch Trip  (depends on reviseCustomerChargesFileUpload)
+    // =========================================================================
     @Test(dependsOnMethods = "reviseCustomerChargesFileUpload")
     public void dispatchTripTest() throws InterruptedException {
         dispatchpage = new DispatchPage(driver,logger);
 
         Thread.sleep(10000);
-        test.log(Status.INFO, "<b><span style='color:green;'>Starting OutBound_DispatchTripTest</span></b>");
 
         driver.navigate().refresh();
         ExtentTestManager.getTest().log(Status.INFO, "Page refreshed");
@@ -348,9 +345,9 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         ExtentTestManager.getTest().log(Status.INFO, "Searched LR in search field: <b><span style='color:green;'>" + lrvalue + "</span></b>");
         consignmentpage.clickTripNumber();
         ExtentTestManager.getTest().log(Status.INFO, "Clicked on Trip Number");
-       Thread.sleep(8000);
-        dispatchpage.clickonConfirmToDispatch();
+        Thread.sleep(8000);
 
+        dispatchpage.clickonConfirmToDispatch();
         dispatchpage.clickOnDispatchButton();
         ExtentTestManager.getTest().log(Status.INFO, "Clicked on Dispatch Button");
 
@@ -368,7 +365,6 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
                 dispatchConfirmationtext.contains("Dispatched"),
                 "Dispatch confirmation text does not contain 'Dispatched'. Actual text: " + dispatchConfirmationtext
         );
-
     }
 
     @Test(dependsOnMethods = "dispatchTripTest")
@@ -378,7 +374,6 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         dashboardpage=new DashBoardPage(driver, logger);
 
         Thread.sleep(18000);
-        test.log(Status.INFO, "<b><span style='color:green;'>Starting OutBound_recordDeliveryTest</span></b>");
         driver.navigate().refresh();
 
         recorddeliverypage.clickOnRecordDeliveryButton();
@@ -402,8 +397,5 @@ public class TMSReviseCustomeChargesFileUploadTest  extends BaseTest {
         ExtentTestManager.getTest().log(Status.INFO, "Delivery status text: " + deliveryStatus);
 
         dashboardpage.clickOnLogoutButton();
-
     }
-
-
 }

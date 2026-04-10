@@ -26,7 +26,100 @@ import base.DriverInitialization;
 public class CommonUtils {
 
 	public static String consignmentNumber;
+	public static void searchAndCreateTrip2(WebDriver driver,
+										   List<WebElement> laneElements,
+										   WebElement goWithNewTrip,
+										   WebElement lrRadio,
+										   WebElement textarea,
+										   WebElement searchButton,
+										   WebElement createTripButton,
+										   String lrText) {
 
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+
+		for (int i = 0; i < laneElements.size(); i++) {
+
+			try {
+
+				WebElement lane = laneElements.get(i);
+
+				((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView(true);", lane);
+
+				Thread.sleep(3000);
+
+				wait.until(ExpectedConditions.elementToBeClickable(lane)).click();
+
+				Thread.sleep(3000);
+
+				wait.until(ExpectedConditions.elementToBeClickable(goWithNewTrip)).click();
+
+				Thread.sleep(3000);
+
+				wait.until(ExpectedConditions.elementToBeClickable(lrRadio)).click();
+
+				WebElement input = wait.until(ExpectedConditions.visibilityOf(textarea));
+
+				input.click();
+
+				Thread.sleep(2000);
+
+				input.clear();
+				input.sendKeys(lrText);
+				Thread.sleep(3000);
+
+				wait.until(ExpectedConditions.elementToBeClickable(searchButton)).click();
+
+				// wait for search results
+				wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//table//tr")));
+
+				Thread.sleep(2000);
+
+				// select all LR
+				String checkboxXPath = "//input[@id='select_all']";
+
+				try {
+
+					WebElement selectAllCheckbox = wait.until(
+							ExpectedConditions.elementToBeClickable(By.xpath(checkboxXPath)));
+
+					selectAllCheckbox.click();
+
+					Thread.sleep(2000);
+
+					wait.until(ExpectedConditions.elementToBeClickable(createTripButton)).click();
+
+					System.out.println("All LRs selected and trip created using lane " + (i + 1));
+
+					break;
+
+				} catch (TimeoutException e) {
+
+					System.out.println("LR '" + lrText + "' not found in lane " + (i + 1) + ", trying next...");
+
+					driver.navigate().back();
+					Thread.sleep(1000);
+
+					driver.navigate().back();
+
+					waitForLoaderToDisappear(driver, 60);
+
+					List<WebElement> closeButtons = driver.findElements(By.xpath("//button[text()='Close']"));
+
+					if (!closeButtons.isEmpty() && closeButtons.get(0).isDisplayed()) {
+						closeButtons.get(0).click();
+					}
+
+					wait.until(ExpectedConditions.visibilityOfAllElements(laneElements));
+				}
+
+			} catch (Exception e) {
+
+				System.out.println("Error on lane " + (i + 1) + ": " + e.getMessage());
+
+				driver.navigate().back();
+			}
+		}
+	}
 	
 	// Screenshot method
 	public static String captureScreenshot(WebDriver driver, String testName) {
@@ -148,6 +241,7 @@ public class CommonUtils {
 			e.printStackTrace();
 		}
 	}
+
 
 	public static void selectDropdownOptionByText(WebElement shipxUserMenu, List<WebElement> shipxUserMenuList,
 			String textToSelect) {

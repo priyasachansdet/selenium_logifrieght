@@ -23,103 +23,103 @@ public class ConsignmentPage {
 	WebDriverWait wait;
 	Logger logger;
 
-	public ConsignmentPage(WebDriver driver,Logger logger) {
+	public ConsignmentPage(WebDriver driver, Logger logger) {
 		this.driver = driver;
-		this.logger=logger;
+		this.logger = logger;
 		this.wait = new WebDriverWait(driver, Duration.ofSeconds(30));
 		PageFactory.initElements(driver, this);
 	}
 
-	@FindBy(xpath="//a[normalize-space()='Create Consignment']")
+	@FindBy(xpath = "//a[normalize-space()='Create Consignment']")
 	WebElement createConsignmentButton;
 
-	@FindBy(xpath="//a[normalize-space()='Create Consignment (manual)']")
+	@FindBy(xpath = "//a[normalize-space()='Create Consignment (manual)']")
 	WebElement createConsignmentManualButton;
 
-	@FindBy(xpath="//div[@id='lr_shipper_id_chosen']")
+	@FindBy(xpath = "//div[@id='lr_shipper_id_chosen']")
 	WebElement requestedBydropDown;
 
 
-
-	@FindBy(xpath="//div[@id='lr_shipper_id_chosen']//input")
+	@FindBy(xpath = "//div[@id='lr_shipper_id_chosen']//input")
 	WebElement inputBoxforRequestBy;
 
-	@FindBy(xpath="//ul[@class='chosen-results']/li[contains(@class, 'active-result')]")
+	@FindBy(xpath = "//ul[@class='chosen-results']/li[contains(@class, 'active-result')]")
 	List<WebElement> requestedbyOptions;
 
-	@FindBy(xpath="//div[@id='lr_shipper_id_chosen']//ul//li")
+	@FindBy(xpath = "//div[@id='lr_shipper_id_chosen']//ul//li")
 	List<WebElement> requestByoptionforIB;
 
 
-	@FindBy(xpath="//div[@id='toe_consignment_type_chosen']//a")
+	@FindBy(xpath = "//div[@id='toe_consignment_type_chosen']//a")
 	WebElement consignmentTypeDD;
 
-	@FindBy(xpath=" //div[@id='toe_consignment_type_chosen']//div[@class='chosen-search']//input")
+	@FindBy(xpath = " //div[@id='toe_consignment_type_chosen']//div[@class='chosen-search']//input")
 	WebElement consignmentInputtextbox;
 
-	@FindBy(xpath="//div[@id='toe_consignment_type_chosen']//ul[@class='chosen-results']/li")
+	@FindBy(xpath = "//div[@id='toe_consignment_type_chosen']//ul[@class='chosen-results']/li")
 	List<WebElement> consignmentTypeOptions;
 
 
-	@FindBy(xpath="//input[@id='lr_weight']")
+	@FindBy(xpath = "//input[@id='lr_weight']")
 	WebElement LR_weight;
 
 
-	@FindBy(xpath="//input[contains(@id, 'lr_consignment_invoice_attributes') and contains(@id, 'invoice_number')]")
+	@FindBy(xpath = "//input[contains(@id, 'lr_consignment_invoice_attributes') and contains(@id, 'invoice_number')]")
 	WebElement invoiceNumberInput;
 
-	@FindBy(xpath="//div[@id='consignor_facility_selector_chosen']")
+	@FindBy(xpath = "//div[@id='consignor_facility_selector_chosen']")
 	WebElement consignorDropdown;
 
-	@FindBy(xpath="//div[@id='consignor_facility_selector_chosen']//input[contains(@class, 'chosen-search-input')]")
+	@FindBy(xpath = "//div[@id='consignor_facility_selector_chosen']//input[contains(@class, 'chosen-search-input')]")
 	WebElement consignorInput;
 
-	@FindBy(xpath="//div[@id='consignor_facility_selector_chosen']//ul[@class='chosen-results']/li")
+	@FindBy(xpath = "//div[@id='consignor_facility_selector_chosen']//ul[@class='chosen-results']/li")
 	List<WebElement> activeConsignorOptions;
 
-	@FindBy(xpath="//div[@id='consignee_facility_selector_chosen']//a")
+	@FindBy(xpath = "//div[@id='consignee_facility_selector_chosen']//a")
 	WebElement consigneeDropDown;
 
-	@FindBy(xpath="//div[@id='consignee_facility_selector_chosen']//input[contains(@class, 'chosen-search-input')]")
+	@FindBy(xpath = "//div[@id='consignee_facility_selector_chosen']//input[contains(@class, 'chosen-search-input')]")
 	WebElement consigneeInput;
 
-	@FindBy(xpath="//div[@id='consignee_facility_selector_chosen']//ul[@class='chosen-results']/li")
+	@FindBy(xpath = "//div[@id='consignee_facility_selector_chosen']//ul[@class='chosen-results']/li")
 	List<WebElement> activeConsigneeOptions;
 
-	@FindBy(xpath="//span[text()='Select an Option']")
+	@FindBy(xpath = "//span[text()='Select an Option']")
 	WebElement serviceOptionDropdown;
 
-	@FindBy(xpath="//div[@id='lr_provided_service_option_id_chosen']//div//ul//li")
+	@FindBy(xpath = "//div[@id='lr_provided_service_option_id_chosen']//div//ul//li")
 	List<WebElement> servicedropdownAllOptions;
 
-	@FindBy(xpath="//input[starts-with(@id, 'product_name_')]")
+	@FindBy(xpath = "//input[starts-with(@id, 'product_name_')]")
 	WebElement descriptionOptioninput;
 
 	By descreptionsuggestionList = By.xpath("//ul[contains(@id,'ui-id-')]/li/div");
 
-	@FindBy(xpath="//ul[contains(@class, 'ui-autocomplete')]//li[@class='ui-menu-item']//div")
+	@FindBy(xpath = "//ul[contains(@class, 'ui-autocomplete')]//li[@class='ui-menu-item']//div")
 	List<WebElement> descriptionAutoOptions;
 
-	@FindBy(xpath="//input[contains(@id,'inventory_reference_')]")
+	@FindBy(xpath = "//input[contains(@id,'inventory_reference_')]")
 	WebElement referenceInputbox;
 
-	@FindBy(xpath="//input[@name='lr[lr_contents_attributes][0][units]' and @type='text']")
+	@FindBy(xpath = "//input[@name='lr[lr_contents_attributes][0][units]' and @type='text']")
 	WebElement untitInputBox;
 
-	@FindBy(xpath="//input[@name='lr[lr_contents_attributes][0][weight_input]']")
+	@FindBy(xpath = "//input[@name='lr[lr_contents_attributes][0][weight_input]']")
 	WebElement weightInputBox;
 
-	@FindBy(xpath="//button[@type='submit' and normalize-space(text())='Submit']")
+	@FindBy(xpath = "//button[@type='submit' and normalize-space(text())='Submit']")
 	WebElement submitButton;
 
-	@FindBy(xpath="//div[@class='card-header']//a[starts-with(@href, '/manifests/')]")
+	@FindBy(xpath = "//div[@class='card-header']//a[starts-with(@href, '/manifests/')]")
 	WebElement tripNumber;
 	//input[@id='lr_weight']
-
-	@FindBy(xpath="//input[@id='lr_weight']")
+@FindBy(xpath = "//div[@class='notice flash']//a[starts-with(@href, '/manifests/')]")
+WebElement cardtripnumber;
+	@FindBy(xpath = "//input[@id='lr_weight']")
 	WebElement lrWeightField;
-    @FindBy(xpath = "//input[@id='lr_consignment_invoice_attributes_0_invoice_value']")
-    WebElement invoiceValue;
+	@FindBy(xpath = "//input[@id='lr_consignment_invoice_attributes_0_invoice_value']")
+	WebElement invoiceValue;
 	//div[@id='toe_consignment_type_chosen']//a
 
 	public void clickONCreateConsignment() {
@@ -136,10 +136,9 @@ public class ConsignmentPage {
 	public void selectRequestByforIB(String reqBy) throws InterruptedException {
 		Thread.sleep(4000);
 
-		CommonUtils.selectDropDownbySerchingwithSomeINputText(driver,requestedBydropDown,inputBoxforRequestBy,requestByoptionforIB,reqBy);
+		CommonUtils.selectDropDownbySerchingwithSomeINputText(driver, requestedBydropDown, inputBoxforRequestBy, requestByoptionforIB, reqBy);
 		logger.info("Selected 'Requested By' shipper: " + reqBy);
 	}
-
 
 
 	public void enterInvoiceInput(int invoice) {
@@ -237,6 +236,11 @@ public class ConsignmentPage {
 		System.out.println("Trip number link clicked.");
 		logger.info("Clicked on Trip number link");
 	}
+	public void clickOnTripNumberInCard() {
+		cardtripnumber.click();
+		System.out.println("Trip number link in card clicked.");
+		logger.info("Clicked on Trip number link in card");
+	}
 
 	public void selectConsignmentType(String consignorType) {
 		CommonUtils.selectDropDownbySerchingwithSomeINputText(driver, consignmentTypeDD, consignmentInputtextbox, consignmentTypeOptions, consignorType);
@@ -270,9 +274,10 @@ public class ConsignmentPage {
 		wait.until(ExpectedConditions.elementToBeClickable(lrWeightField)).sendKeys(weight);
 
 	}
+
 	public String enterRandomInvoiceAmount() {
 
-		int randomAmount = 100 + (int)(Math.random() * 900); // generates 100–999
+		int randomAmount = 100 + (int) (Math.random() * 900); // generates 100–999
 		String amount = String.valueOf(randomAmount);
 
 		invoiceValue.click();
@@ -281,5 +286,6 @@ public class ConsignmentPage {
 
 		return amount;
 	}
+
 
 }

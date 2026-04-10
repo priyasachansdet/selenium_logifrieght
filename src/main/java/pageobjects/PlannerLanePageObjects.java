@@ -155,7 +155,7 @@ public class PlannerLanePageObjects {
     }
 
     public void searchForLrandCreateTripInPlannerLane(String lrNumber) throws InterruptedException {
-        CommonUtils.searchAndCreateTrip(driver, laneElements, goWithNewTripLink, lrRadioButton, lrInputTextarea, searchButton, createTripButton, lrNumber);
+        CommonUtils.searchAndCreateTrip2(driver, laneElements, goWithNewTripLink, lrRadioButton, lrInputTextarea, searchButton, createTripButton, lrNumber);
         logger.info("Searched for LR and initiated trip creation: " + lrNumber);
     }
 
@@ -194,6 +194,23 @@ public class PlannerLanePageObjects {
 
         throw new RuntimeException("Unable to perform search due to repeated stale element issue.");
     }
+    public void searchForLrandCreateTripInPlannerLane2(List<String> lrList) throws InterruptedException {
+
+        String lrCsv = String.join(",", lrList);
+
+        CommonUtils.searchAndCreateTrip2(
+                driver,
+                laneElements,
+                goWithNewTripLink,
+                lrRadioButton,
+                lrInputTextarea,
+                searchButton,
+                createTripButton,
+                lrCsv
+        );
+
+        logger.info("Searched for LRs and created trip: " + lrCsv);
     }
+}
 
 

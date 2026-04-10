@@ -34,6 +34,9 @@ public class RecordDeliveryPage {
 
 	@FindBy(xpath="//table[@id='bulk_record_delivery_table']//input[@class='lr_select']")
 	WebElement checkBox;
+	@FindBy(xpath = "//input[@id='all_consignments']")
+	WebElement selectAllCheckBox;
+
 	private final By deliveredStatusCellBy =
 			By.xpath("//table//tbody/tr/td[@class='noprint']/a");
 
@@ -68,8 +71,12 @@ public class RecordDeliveryPage {
 		logger.info("Selected checkbox for consignment");
 
 	}
+	public void selectAllCheckBoxClick() {
 
+		selectAllCheckBox.click();
+		logger.info("Selected All checkbox for consignment");
 
+	}
 	public void clickOnSubmitButton() {
 
 		submitButton.click();

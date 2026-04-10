@@ -10,6 +10,8 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Random;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
 
 import configproperties.PropertiesFileReader;
 import org.apache.poi.ss.usermodel.Cell;
@@ -20,9 +22,22 @@ import org.apache.poi.ss.usermodel.Workbook;
 import org.apache.poi.xssf.usermodel.XSSFSheet;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 
+import java.util.HashSet;
+import java.util.Set;
+
 public class ExcelUtils {
 
-
+	/**
+	 * Reads data from a given Excel sheet and returns it as a List of Maps (header -> cell value).
+	 * <p>
+	 * USED IN: {@link utils.DataProviderManager} — called internally by {@link #getTestData(String, String)}
+	 * to supply test data for all TestNG @DataProvider methods across the framework.
+	 * </p>
+	 *
+	 * @param excelPath Path to the Excel (.xlsx) file
+	 * @param sheetName Name of the sheet to read
+	 * @return List of row data where each row is a Map of column header to cell value
+	 */
 	public static List<Map<String, String>> readExcel(String excelPath, String sheetName) throws IOException {
 		FileInputStream fis = new FileInputStream(excelPath);
 		XSSFWorkbook workbook = null;
@@ -71,7 +86,20 @@ public class ExcelUtils {
 		return dataList;
 	}
 
-	// wrap Map in Object[] for TestNG
+	/**
+	 * Wraps each Excel row (Map) into Object[] for TestNG @DataProvider consumption.
+	 * <p>
+	 * USED IN: {@link utils.DataProviderManager} — used by all @DataProvider methods, e.g.,
+	 * OBconsignmentData, pfizerConsignmentusingUpload, plannerData, challanData,
+	 * AsobCCusingufData, AsobPickupCusingUfData, IBpickupRqData, IBFTLConsignmentData,
+	 * FTLPlannerData, FTLChallanData, MllConsignmentData, MllPlannerData, MllChallanData,
+	 * IBPtlConsignmentData, IBptlPlannerData, IBPTLChallanData.
+	 * </p>
+	 *
+	 * @param path      Path to the Excel (.xlsx) file
+	 * @param sheetName Name of the sheet to read
+	 * @return 2D Object array where each element is a single-element array containing a row Map
+	 */
 	public static Object[][] getTestData(String path, String sheetName) throws IOException {
 		List<Map<String, String>> dataList = readExcel(path, sheetName);
 		System.out.println("Number of data rows read from Excel: " + dataList.size());
@@ -105,6 +133,16 @@ public class ExcelUtils {
 		return input == null ? "" : input.trim().replaceAll("\\u00A0", "").replaceAll("\\s+", " ");
 	}
 
+	/**
+	 * Randomly updates all invoice number values in the 'invoiceNumber' column of the first sheet.
+	 * Generates random integers (up to 1,000,000) for each data row.
+	 * <p>
+	 * USED IN: Currently not called from any active test class (standalone/utility method).
+	 * Can be used wherever a quick random numeric invoice number update is needed in any Excel file.
+	 * </p>
+	 *
+	 * @param excelFilePath Full path to the Excel file to update
+	 */
 	//This method for the any value update Randomly in excel sheet
 
 	public static void updateInvoiceNumber(String excelFilePath) throws IOException {
@@ -166,10 +204,41 @@ public class ExcelUtils {
 		columnGenerators.put("Eway Bill Number", () -> "EWBN2405" + getRandomNumber(100, 999));
 	}
 
+	/**
+	 * Returns a copy of the list of invoice numbers generated during the last {@link #updateExcel(String, String)} call.
+	 * <p>
+	 * USED IN:
+	 * <ul>
+	 *   <li>{@code testCases.ConsignmentCreationUsingUploadFile} — retrieves generated invoice numbers after upload file update</li>
+	 *   <li>{@code testCases.TMSOutBoundFileUpload} — retrieves generated invoice numbers after outbound upload file update</li>
+	 *   <li>{@code testCases.TMSPickupReqFileUpload} — referenced but currently commented out</li>
+	 * </ul>
+	 * </p>
+	 *
+	 * @return List of INV-prefixed invoice numbers generated in the last updateExcel run
+	 */
 	public static List<String> getGeneratedInvoiceNumbers() {
 		return new ArrayList<>(generatedInvoiceNumbers);
 	}
 
+	/**
+	 * Reads the input Excel file and generates new random values for columns:
+	 * "Delivery Number" (DN...), "Invoice Number" (INV...), "Inventory Reference" (INR...), "Eway Bill Number" (EWBN...).
+	 * Writes the updated data to the output file path (can be the same as input for in-place update).
+	 * Generated invoice numbers are stored in {@link #generatedInvoiceNumbers} and can be retrieved via
+	 * {@link #getGeneratedInvoiceNumbers()}.
+	 * <p>
+	 * USED IN:
+	 * <ul>
+	 *   <li>{@code testCases.ConsignmentCreationUsingUploadFile} — updates upload file before consignment creation via file upload</li>
+	 *   <li>{@code testCases.TMSOutBoundFileUpload} — updates upload file before outbound consignment file upload</li>
+	 *   <li>{@code testCases.TMSPickupReqFileUpload} — referenced but currently commented out</li>
+	 * </ul>
+	 * </p>
+	 *
+	 * @param inputFilePath  Path to the source Excel file
+	 * @param outputFilePath Path to write the updated Excel file (pass same path for in-place update)
+	 */
 	public static void updateExcel(String inputFilePath, String outputFilePath) throws IOException {
 		try (FileInputStream fis = new FileInputStream(inputFilePath);
 			 Workbook workbook = new XSSFWorkbook(fis)) {
@@ -225,6 +294,21 @@ public class ExcelUtils {
 		return new Random().nextInt((max - min) + 1) + min;
 	}
 
+	/**
+	 * Updates all sheets in the given Excel file in-place by generating new unique
+	 * "Delivery Number" (DLV...) and "Invoice Number" (INV...) values using an incrementing counter.
+	 * Rows without data are skipped. Returns the list of all generated invoice numbers.
+	 * <p>
+	 * USED IN:
+	 * <ul>
+	 *   <li>{@code testCases.FileUploadForMllConsignmentCreation} — updates MLL consignment upload file
+	 *       before file-based consignment creation, and returns invoice numbers for downstream validation</li>
+	 * </ul>
+	 * </p>
+	 *
+	 * @param filePath Path to the Excel file to update in-place
+	 * @return List of INV-prefixed invoice numbers generated and written into the file
+	 */
 	public static List<String> updateDeliveryAndInvoiceNumbersInPlace(String filePath) {
 		List<String> invoiceNumbers = new ArrayList<>();
 
@@ -323,19 +407,78 @@ public class ExcelUtils {
 		String generate();
 	}
 
+	/**
+	 * Convenience overload — updates a single consignment number and invoice number in the
+	 * assign-invoice Excel upload file. Delegates to {@link #updateConsignmentsAndInvoice(List, String)}.
+	 * <p>
+	 * USED IN:
+	 * <ul>
+	 *   <li>{@code testCases.AssignInvoiceFileUploadforPickupTest} — prepares the invoice upload file
+	 *       for a single consignment before performing the assign-invoice file upload action</li>
+	 *   <li>{@code testCases.TMSAssignInvoiceFileUploadTest_TestCase} — prepares the invoice upload file
+	 *       for a single consignment before performing the TMS assign-invoice file upload action</li>
+	 * </ul>
+	 * </p>
+	 *
+	 * @param consignmentValue The consignment number to write into the upload file
+	 * @param invoiceNumber    The invoice number to associate with the consignment
+	 */
 	public static void updateConsignmentAndInvoice(String consignmentValue, String invoiceNumber) {
+		List<String> consignmentValues = new ArrayList<>();
+		consignmentValues.add(consignmentValue);
+		updateConsignmentsAndInvoice(consignmentValues, invoiceNumber);
+	}
+
+	private static String generateUniqueInvoiceNumber(Set<String> usedInvoiceNumbers) {
+		String generatedInvoiceNumber;
+		do {
+			generatedInvoiceNumber = "INV" + CommonUtils.generateSixDigitNumber();
+		} while (usedInvoiceNumbers.contains(generatedInvoiceNumber));
+		usedInvoiceNumbers.add(generatedInvoiceNumber);
+		return generatedInvoiceNumber;
+	}
+	/**
+	 * Updates the assign-invoice Excel upload file with a list of consignment numbers and their
+	 * corresponding invoice numbers. Also fills in today's invoice date and a random invoice value.
+	 * If multiple consignments are provided, each row gets a unique auto-generated invoice number.
+	 * Clears all previous data rows before writing new data.
+	 * <p>
+	 * USED IN:
+	 * <ul>
+	 *   <li>{@code testCases.AssignInvoiceFileUploadforPickupTest} — via {@link #updateConsignmentAndInvoice(String, String)}
+	 *       for single-consignment invoice assignment</li>
+	 *   <li>{@code testCases.TMSAssignInvoiceFileUploadTest_TestCase} — via {@link #updateConsignmentAndInvoice(String, String)}
+	 *       for single-consignment invoice assignment</li>
+	 *   <li>{@code testCases.MultipleLrWithSingleTrip} — called directly with a list of LR numbers and
+	 *       null invoice (auto-generates unique invoice numbers per row for multi-LR trip assignment)</li>
+	 * </ul>
+	 * </p>
+	 *
+	 * @param consignmentValues List of consignment numbers to write into the upload file
+	 * @param invoiceNumber     Invoice number to use (ignored/auto-generated when multiple consignments are provided or when null/blank)
+	 * @return List of invoice numbers written into the file
+	 */
+	public static List<String> updateConsignmentsAndInvoice(List<String> consignmentValues, String invoiceNumber) {
+
 		String filePath = PropertiesFileReader.getProperty("upload.consignments.assign.invoice.file.path");
+		List<String> updatedInvoices = new ArrayList<>();
 		String sheetName = "Sheet1";
 
-		if ((consignmentValue == null || consignmentValue.trim().isEmpty()) &&
-				(invoiceNumber == null || invoiceNumber.trim().isEmpty())) {
-			System.out.println(" Both Consignment Number and Invoice Number are empty — skipping update.");
-			return;
+		if (consignmentValues == null || consignmentValues.isEmpty()) {
+			throw new IllegalArgumentException("Consignment list cannot be empty for invoice upload.");
+		}
+
+		boolean hasAtLeastOneConsignment = consignmentValues.stream()
+				.anyMatch(value -> value != null && !value.trim().isEmpty());
+
+		if (!hasAtLeastOneConsignment && (invoiceNumber == null || invoiceNumber.trim().isEmpty())) {
+			System.out.println("Both consignment numbers and invoice number are empty — skipping update.");
+			return updatedInvoices;
 		}
 
 		File file = new File(filePath);
 		if (!file.exists()) {
-			throw new RuntimeException(" Excel file not found at: " + filePath);
+			throw new RuntimeException("Excel file not found at: " + filePath);
 		}
 
 		try (FileInputStream fis = new FileInputStream(file);
@@ -343,74 +486,170 @@ public class ExcelUtils {
 
 			Sheet sheet = workbook.getSheet(sheetName);
 			if (sheet == null) {
-				throw new RuntimeException(" Sheet not found: " + sheetName);
+				throw new RuntimeException("Sheet not found: " + sheetName);
 			}
 
 			Row headerRow = sheet.getRow(0);
 			if (headerRow == null) {
-				throw new RuntimeException(" Header row missing in Excel!");
+				throw new RuntimeException("Header row missing in Excel!");
 			}
 
-			// 🔍 Find column indexes
 			int consignmentCol = -1;
 			int invoiceCol = -1;
+			int invoiceDateCol = -1;
+			int invoiceValueCol = -1;
 
 			for (Cell cell : headerRow) {
 				if (cell != null && cell.getCellType() == CellType.STRING) {
-					String header = cell.getStringCellValue().trim();
-					if (header.equalsIgnoreCase("Consignment Number")) {
+
+					String normalizedHeader = normalizeHeader(cell.getStringCellValue());
+
+					if (normalizedHeader.equals("consignmentnumber")) {
 						consignmentCol = cell.getColumnIndex();
-					} else if (header.equalsIgnoreCase("Invoice Number")) {
+					}
+					else if (normalizedHeader.equals("invoicenumber")) {
 						invoiceCol = cell.getColumnIndex();
+					}
+					else if (normalizedHeader.equals("invoicedate")) {
+						invoiceDateCol = cell.getColumnIndex();
+					}
+					else if (normalizedHeader.equals("invoicevalue")) {
+						invoiceValueCol = cell.getColumnIndex();
 					}
 				}
 			}
 
 			if (consignmentCol == -1 && invoiceCol == -1) {
-				throw new RuntimeException(" Neither 'Consignment Number' nor 'Invoice Number' columns found!");
+				throw new RuntimeException("Neither 'Consignment Number' nor 'Invoice Number' columns found!");
 			}
 
-			// ✅ Target row (row 1, below header)
+			// Clear previous data
+			for (int rowIndex = 1; rowIndex <= sheet.getLastRowNum(); rowIndex++) {
+
+				Row row = sheet.getRow(rowIndex);
+				if (row == null) continue;
+
+				if (consignmentCol != -1) {
+					Cell cell = row.getCell(consignmentCol);
+					if (cell != null) cell.setBlank();
+				}
+
+				if (invoiceCol != -1) {
+					Cell cell = row.getCell(invoiceCol);
+					if (cell != null) cell.setBlank();
+				}
+
+				if (invoiceDateCol != -1) {
+					Cell cell = row.getCell(invoiceDateCol);
+					if (cell != null) cell.setBlank();
+				}
+
+				if (invoiceValueCol != -1) {
+					Cell cell = row.getCell(invoiceValueCol);
+					if (cell != null) cell.setBlank();
+				}
+			}
+
+			String invoiceDate = LocalDate.now().format(DateTimeFormatter.ISO_LOCAL_DATE);
+			Random random = new Random();
+			Set<String> usedInvoiceNumbers = new HashSet<>();
+
 			int targetRowIndex = 1;
-			Row targetRow = sheet.getRow(targetRowIndex);
-			if (targetRow == null) {
-				targetRow = sheet.createRow(targetRowIndex);
-			}
 
-			//  Update Consignment Number
-			if (consignmentValue != null && !consignmentValue.trim().isEmpty() && consignmentCol != -1) {
-				Cell consignmentCell = targetRow.getCell(consignmentCol);
-				if (consignmentCell == null) {
-					consignmentCell = targetRow.createCell(consignmentCol, CellType.STRING);
+			for (String consignmentValue : consignmentValues) {
+
+				Row targetRow = sheet.getRow(targetRowIndex);
+
+				if (targetRow == null) {
+					targetRow = sheet.createRow(targetRowIndex);
 				}
-				consignmentCell.setCellValue(consignmentValue);
-				System.out.println("✅ Updated Consignment Number: " + consignmentValue);
-			}
 
-			//  Update Invoice Number
-			if (invoiceNumber != null && !invoiceNumber.trim().isEmpty() && invoiceCol != -1) {
-				Cell invoiceCell = targetRow.getCell(invoiceCol);
-				if (invoiceCell == null) {
-					invoiceCell = targetRow.createCell(invoiceCol, CellType.STRING);
+				String rowInvoiceNumber = invoiceNumber;
+
+				if (consignmentValues.size() > 1 || rowInvoiceNumber == null || rowInvoiceNumber.trim().isEmpty()) {
+					rowInvoiceNumber = generateUniqueInvoiceNumber(usedInvoiceNumbers);
 				}
-				invoiceCell.setCellValue(invoiceNumber);
-				System.out.println("✅ Updated Invoice Number: " + invoiceNumber);
+
+				updatedInvoices.add(rowInvoiceNumber);
+
+				// Consignment
+				if (consignmentCol != -1) {
+					Cell consignmentCell = targetRow.getCell(consignmentCol);
+					if (consignmentCell == null) {
+						consignmentCell = targetRow.createCell(consignmentCol, CellType.STRING);
+					}
+					consignmentCell.setCellValue(consignmentValue == null ? "" : consignmentValue.trim());
+				}
+
+				// Invoice Number
+				if (invoiceCol != -1) {
+					Cell invoiceCell = targetRow.getCell(invoiceCol);
+					if (invoiceCell == null) {
+						invoiceCell = targetRow.createCell(invoiceCol, CellType.STRING);
+					}
+					invoiceCell.setCellValue(rowInvoiceNumber);
+				}
+
+				// Invoice Date
+				if (invoiceDateCol != -1) {
+					Cell invoiceDateCell = targetRow.getCell(invoiceDateCol);
+					if (invoiceDateCell == null) {
+						invoiceDateCell = targetRow.createCell(invoiceDateCol, CellType.STRING);
+					}
+					invoiceDateCell.setCellValue(invoiceDate);
+				}
+
+				// Invoice Value
+				if (invoiceValueCol != -1) {
+					Cell invoiceValueCell = targetRow.getCell(invoiceValueCol);
+					if (invoiceValueCell == null) {
+						invoiceValueCell = targetRow.createCell(invoiceValueCol, CellType.NUMERIC);
+					}
+					invoiceValueCell.setCellValue(100 + random.nextInt(9900));
+				}
+
+				System.out.println(
+						"Updated row " + targetRowIndex +
+								" with Consignment Number: " + consignmentValue +
+								" and Invoice Number: " + rowInvoiceNumber
+				);
+
+				targetRowIndex++;
 			}
 
-			//  Save changes
 			try (FileOutputStream fos = new FileOutputStream(file)) {
 				workbook.write(fos);
 			}
 
-			System.out.println("📁 Excel updated successfully at: " + filePath);
+			System.out.println("Excel updated successfully at: " + filePath);
 
-		} catch (Exception e) {
-			e.printStackTrace();
-			System.out.println("❌ Error while updating Excel: " + e.getMessage());
 		}
-	}
-	//Revise Customer Charge file
+		catch (Exception e) {
 
+			e.printStackTrace();
+			System.out.println("Error while updating Excel: " + e.getMessage());
+			return updatedInvoices;
+		}
+
+		return updatedInvoices;
+	}
+	/**
+	 * Updates the bulk recompute customer charges Excel upload file with the given consignment (LR) number
+	 * and a randomly generated freight charge value (between 100 and 999).
+	 * Always writes to row index 1 (first data row) of "Sheet1".
+	 * <p>
+	 * USED IN:
+	 * <ul>
+	 *   <li>{@code testCases.TMSReviseCustomeChargesFileUploadTest} — prepares the bulk recompute customer
+	 *       charges upload file with the consignment number and a random freight charge before performing
+	 *       the revise customer charges file upload action. Returns the generated freight charge for
+	 *       downstream validation.</li>
+	 * </ul>
+	 * </p>
+	 *
+	 * @param consignmentValue The LR/consignment number to write into the "Number" column
+	 * @return The randomly generated freight charge value written into the file
+	 */
 	public static int updateLRandCharges(String consignmentValue) {
 
 		String filePath = PropertiesFileReader
@@ -472,5 +711,56 @@ public class ExcelUtils {
 		}
 
 		return randomFreight;
+	}
+
+	/**
+	 * Writes the generated LR/consignment number into the first column (column index 0)
+	 * of the first data row (row index 1) for the given upload Excel file.
+	 * This is a standalone helper and does not alter any existing update methods.
+	 *
+	 * @param filePath Path to the target Excel file
+	 * @param lrValue  Generated LR value to write
+	 */
+	public static void writeGeneratedLRToFirstColumn(String filePath, String lrValue) {
+		if (filePath == null || filePath.trim().isEmpty()) {
+			throw new IllegalArgumentException("Excel file path cannot be null/blank");
+		}
+		if (lrValue == null || lrValue.trim().isEmpty()) {
+			throw new IllegalArgumentException("LR value cannot be null/blank");
+		}
+
+		File file = new File(filePath);
+		if (!file.exists()) {
+			throw new RuntimeException("Excel file not found at: " + filePath);
+		}
+
+		try (FileInputStream fis = new FileInputStream(file);
+			 XSSFWorkbook workbook = new XSSFWorkbook(fis)) {
+
+			Sheet sheet = workbook.getSheetAt(0);
+			if (sheet == null) {
+				throw new RuntimeException("Sheet not found in file: " + filePath);
+			}
+
+			Row targetRow = sheet.getRow(1);
+			if (targetRow == null) {
+				targetRow = sheet.createRow(1);
+			}
+
+			Cell firstColumnCell = targetRow.getCell(0);
+			if (firstColumnCell == null) {
+				firstColumnCell = targetRow.createCell(0, CellType.STRING);
+			}
+			firstColumnCell.setCellValue(lrValue.trim());
+
+			try (FileOutputStream fos = new FileOutputStream(file)) {
+				workbook.write(fos);
+			}
+
+			System.out.println("LR written to first column successfully. File: " + filePath + ", LR: " + lrValue);
+
+		} catch (IOException e) {
+			throw new RuntimeException("Failed to write LR to first column for file: " + filePath, e);
+		}
 	}
 }
