@@ -176,14 +176,11 @@ public class MLLConsginmentCreationAndDeliveryTest extends BaseTest
 
 	        dashboardpage.searchinputField(lrvalue);
 	        ExtentTestManager.getTest().log(Status.INFO, "Searched LR in search field: <b><span style='color:green;'>" + lrvalue + "</span></b>");
-
 	        String tripNumber = consignmentpage.getTripNumberText();
 	        ExtentTestManager.getTest().log(Status.INFO, "Retrieved Trip Number: <b><span style='color:green;'>" + tripNumber + "</span></b>");
-
 	        Assert.assertNotNull(tripNumber, "Trip number should not be null");
 	        Assert.assertFalse(tripNumber.isEmpty(), "Trip number should not be empty");
 	        Assert.assertTrue(tripNumber.matches("M\\d+"), "Trip number should start with 'M' followed by digits");
-
 	        consignmentpage.clickTripNumber();
 	        ExtentTestManager.getTest().log(Status.INFO, "Clicked on Trip Number");
 	}

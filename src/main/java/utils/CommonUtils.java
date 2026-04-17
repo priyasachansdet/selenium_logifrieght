@@ -283,7 +283,6 @@ public class CommonUtils {
 		JavascriptExecutor js = (JavascriptExecutor) driver;
 		js.executeScript("document.body.style.zoom='" + zoomPercentage + "%'");
 	}
-
 	// search for the Lr and Create the Trip
 
 	public static void searchAndCreateTrip(WebDriver driver, List<WebElement> laneElements, WebElement goWithNewTrip,

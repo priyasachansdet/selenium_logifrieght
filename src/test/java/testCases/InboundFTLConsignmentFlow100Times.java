@@ -184,11 +184,11 @@ public class InboundFTLConsignmentFlow100Times extends BaseTest {
         ftlchallanPage = new FTLchallanPage(driver, logger);
 
         driver.navigate().refresh();
-        Thread.sleep(9000);
+        Thread.sleep(5000);
 
         trippage.clickOnEditVehicleCategory();
         trippage.selectVechileCatogory(data.get("vehicleCategory"));
-        Thread.sleep(8000);
+        Thread.sleep(3000);
         trippage.clickOntheChallan();
 
         ftlchallanPage.selectTransporter(data.get("Transporter"));

@@ -155,7 +155,7 @@ public class PlannerLanePageObjects {
     }
 
     public void searchForLrandCreateTripInPlannerLane(String lrNumber) throws InterruptedException {
-        CommonUtils.searchAndCreateTrip2(driver, laneElements, goWithNewTripLink, lrRadioButton, lrInputTextarea, searchButton, createTripButton, lrNumber);
+        CommonUtils.searchAndCreateTrip(driver, laneElements, goWithNewTripLink, lrRadioButton, lrInputTextarea, searchButton, createTripButton, lrNumber);
         logger.info("Searched for LR and initiated trip creation: " + lrNumber);
     }
 
