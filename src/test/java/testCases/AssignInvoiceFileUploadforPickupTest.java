@@ -167,7 +167,6 @@ public class AssignInvoiceFileUploadforPickupTest extends BaseTest {
         String filepath = PropertiesFileReader.getProperty("upload.consignments.assign.invoice.file.path");
         uploadpage.fileUpload(filepath);
         ExtentTestManager.getTest().log(Status.INFO, "File selected for upload: " + filepath);
-
         Thread.sleep(2000);
         uploadpage.clickUploadBtn();
         uploadpage.clickONstatusButton();
@@ -187,7 +186,6 @@ public class AssignInvoiceFileUploadforPickupTest extends BaseTest {
 
         boolean noError = uploadpage.handleErrorFileStatus();
         Assert.assertTrue(noError, "Error file should be empty");
-
         ExtentTestManager.getTest().log(Status.PASS, "✅ File upload verified successfully!");
         ExtentTestManager.getTest().log(Status.INFO,
                 "<b><span style='color:blue;'>Consignment Number:</span></b> " + consignmentValue +
@@ -355,5 +353,4 @@ public class AssignInvoiceFileUploadforPickupTest extends BaseTest {
 
 
 }
-
 

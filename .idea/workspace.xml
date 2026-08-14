@@ -7,21 +7,13 @@
     <list default="true" id="9a754fdd-80a6-472c-947a-918c6e51c856" name="Changes" comment="Assign Invoice task">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/Logifrieght.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/Logifrieght.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pageobjects/PlannerLanePageObjects.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pageobjects/PlannerLanePageObjects.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/utils/CommonUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/CommonUtils.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/InboundFTLConsignmentFlow100Times.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/InboundFTLConsignmentFlow100Times.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/MLLConsginmentCreationAndDeliveryTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/MLLConsginmentCreationAndDeliveryTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/RunInboundFTLFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/RunInboundFTLFactory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/AssignInvoiceFileUploadforPickupTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/AssignInvoiceFileUploadforPickupTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/testCases/BulkReconcileTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testCases/BulkReconcileTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/resources/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/config.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/credConfig.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/credConfig.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/test-classes/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/config.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/BulkReconcileTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/BulkReconcileTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/InboundFTLConsignmentFlow100Times.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/InboundFTLConsignmentFlow100Times.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/MLLConsginmentCreationAndDeliveryTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/MLLConsginmentCreationAndDeliveryTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/RunInboundFTLFactory.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/RunInboundFTLFactory.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/testCases/TMSReviseCustomeChargesFileUploadTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/testCases/TMSReviseCustomeChargesFileUploadTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testData/InboundFTLConsignmentData.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/testData/InboundFTLConsignmentData.xlsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/credConfig.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/credConfig.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/testData/OutboundLogifrieghtTestData.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/testData/OutboundLogifrieghtTestData.xlsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,6 +24,12 @@
     <persistenceIdMap>
       <entry key="_C:/Users/29601405/LogiFreight-TMS-_Web_Automation" value="31aiPNXZZohu2LC6xRXYKOym49H" />
     </persistenceIdMap>
+  </component>
+  <component name="CopilotUserSelectedModel">
+    <selectedModels>
+      <entry key="chat-panel" value="Claude Haiku 4.5" />
+      <entry key="agent-panel" value="Claude Haiku 4.5" />
+    </selectedModels>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -103,7 +101,7 @@
     &quot;TestNG.TMSReviseCustomeChargesFileUploadTest.executor&quot;: &quot;Run&quot;,
     &quot;git-widget-placeholder&quot;: &quot;I113__priya&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/29601405/copilot-workshop&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/29601405/LogiFreight-TMS-_Web_Automation&quot;,
     &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,

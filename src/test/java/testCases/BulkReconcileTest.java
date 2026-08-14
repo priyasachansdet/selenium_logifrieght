@@ -89,21 +89,17 @@ public class BulkReconcileTest extends BaseTest {
         consignmentpage.selectConsignee(data.get("ConsigneeFacility"));
         ExtentTestManager.getTest().log(Status.INFO, "Selected Consignee Facility: " + data.get("ConsigneeFacility"));
         Assert.assertNotNull(data.get("ConsigneeFacility"), "Consignee facility is null.");
-
         consignmentpage.clickServiceOption();
         ExtentTestManager.getTest().log(Status.INFO, "Clicked on Service Option dropdown");
         Thread.sleep(4000);
         consignmentpage.selectServiceOption(driver, data.get("ServiceOption"));
         ExtentTestManager.getTest().log(Status.INFO, "Selected Service Option: " + data.get("ServiceOption"));
         Assert.assertNotNull(data.get("ServiceOption"), "Service Option is null.");
-
         consignmentpage.selectDescription(data.get("DesSearchText"), data.get("Description"));
         ExtentTestManager.getTest().log(Status.INFO, "Selected Description: " + data.get("Description"));
         Assert.assertNotNull(data.get("Description"), "Description field is null.");
-
         consignmentpage.enterreferenceInputbox(data.get("Reference"));
         ExtentTestManager.getTest().log(Status.INFO, "Entered Reference: " + data.get("Reference"));
-
         consignmentpage.enterUnits(data.get("units"));
         ExtentTestManager.getTest().log(Status.INFO, "Entered Units: " + data.get("units"));
         Assert.assertTrue(Integer.parseInt(data.get("units")) > 0, "Units must be greater than zero.");
@@ -260,6 +256,7 @@ public class BulkReconcileTest extends BaseTest {
             driver.navigate().refresh();
             Thread.sleep(3000);
             ExtentTestManager.getTest().log(Status.INFO, "Page refresh " + i + " of 3 completed");
+
         }
 
         uploadpage.validateUploadResult(true);
